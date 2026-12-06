@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-05T19:18:00-03:00",
-"novos_nesta_coleta": 66,
+"atualizado": "2026-12-06T00:55:26-03:00",
+"novos_nesta_coleta": 24,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,6 +29,7 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
+"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -43,13 +44,225 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Diário Oficial (via Alesp)",
-"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-12-05",
+"h": "22:18",
+"t": "Motorista morre em acidente na Rodovia Marechal Rondon",
+"p": "Um motorista morreu na madrugada deste sábado (5) após um acidente envolvendo dois carros no quilômetro 532 da Rodovia Marechal Rondon (SP-300), em Araçatuba, no interior de São Paulo. A colisão ocorreu por volta das 0h40, no sentido leste da via. Conforme o registro da Polícia Militar Rodoviária (PMRv) e da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-morre-em-acidente-na-rodovia-marechal-rondon/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "22:18",
+"t": "Empresário perde mais de R$ 13 mil após cair no golpe do falso comprador",
+"p": "Um empresário de 28 anos sofreu um prejuízo de R$ 13.350 após cair no golpe do falso comprador em São José do Rio Preto, no noroeste paulista. O crime foi registrado como estelionato nesta sexta-feira (4), na Central de Flagrantes e Atendimentos da Polícia Civil. De acordo com o boletim de ocorrência, o contato…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/empresario-perde-mais-de-r-13-mil-apos-cair-no-golpe-do-falso-comprador/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "22:18",
+"t": "Justiça mantém presos 21 suspeitos de esquema milionário de lavagem de dinheiro",
+"p": "A Justiça decidiu manter presos neste sábado (5) todos os 21 suspeitos detidos durante duas operações policiais deflagradas na manhã de sexta-feira (4) para desarticular esquemas de lavagem de dinheiro ligados ao tráfico de drogas e ao crime organizado na região de Araçatuba, no interior de São Paulo. Entre os…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/justica-mantem-presos-21-suspeitos-de-esquema-milionario-de-lavagem-de-dinheiro/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "22:10",
+"t": "Homem sofre dois AVCs antes dos 20 anos, passa 8 anos em reabilitação e emociona ao realizar sonho de se tornar professor de educação física",
+"p": "Após dois AVCs antes dos 20 anos, Armando superou anos longe dos estudos, realizou o sonho de ser professor e agora cursa mestrado.",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/diario-mais/homem-sofre-dois-avcs-antes-dos-20-anos-passa-8-anos-em-reabilitacao-e-emociona-ao-realizar-sonho-de-se-tornar-professor-de-educacao-fisica/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "22:00",
+"t": "Uma correnteza de apenas 30 centímetros pode arrastar um carro e Defesa Civil de SP reforça orientações para proteger a população durante as chuvas",
+"p": "Correnteza, descargas elétricas e movimentação de terra estão entre as situações que exigem atenção dos moradores durante os temporais",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/uma-correnteza-de-apenas-30-centimetros-pode-arrastar-um-carro-e-defesa-civil-de-sp-reforca-orientacoes-para-proteger-a-populacao-durante-as-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "22:00",
+"t": "Justiça mantém presos 21 suspeitos de esquema milionário de lavagem de dinheiro",
+"p": "A Justiça decidiu manter presos neste sábado (5) todos os 21 suspeitos detidos durante duas operações policiais deflagradas na manhã de sexta-feira (4) para desarticular esquemas de lavagem de dinheiro ligados ao tráfico de drogas e ao crime organizado na região de Araçatuba, no interior de São Paulo. Entre os…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araçatuba"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/justica-mantem-presos-21-suspeitos-de-esquema-milionario-de-lavagem-de-dinheiro/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:58",
+"t": "Empresário perde mais de R$ 13 mil após cair no golpe do falso comprador",
+"p": "Um empresário de 28 anos sofreu um prejuízo de R$ 13.350 após cair no golpe do falso comprador em São José do Rio Preto, no noroeste paulista. O crime foi registrado como estelionato nesta sexta-feira (4), na Central de Flagrantes e Atendimentos da Polícia Civil. De acordo com o boletim de ocorrência, o contato…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/empresario-perde-mais-de-r-13-mil-apos-cair-no-golpe-do-falso-comprador/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:54",
+"t": "Motorista morre em acidente na Rodovia Marechal Rondon",
+"p": "Um motorista morreu na madrugada deste sábado (5) após um acidente envolvendo dois carros no quilômetro 532 da Rodovia Marechal Rondon (SP-300), em Araçatuba, no interior de São Paulo. A colisão ocorreu por volta das 0h40, no sentido leste da via. Conforme o registro da Polícia Militar Rodoviária (PMRv) e da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araçatuba"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-morre-em-acidente-na-rodovia-marechal-rondon/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:51",
+"t": "Acidente com ônibus rodoviário deixa quatro mortos e 23 feridos",
+"p": "Um grave acidente envolvendo um ônibus de viagem deixou pelo menos quatro pessoas mortas e outras 23 feridas na madrugada deste sábado (5) na BR-040, em Juiz de Fora, na Zona da Mata mineira. O veículo, operado pela viação Paraibuna, realizava o trajeto interestadual entre Niterói, no Rio de Janeiro, e o município…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Paraibuna"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/acidente-com-onibus-rodoviario-deixa-quatro-mortos-e-23-feridos/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:42",
+"t": "Lula passa por cirurgia nas pálpebras e retira lesão no braço em hospital de São Paulo",
+"p": "O presidente Luiz Inácio Lula da Silva submeteu-se a dois procedimentos médicos neste sábado (5), no Hospital Sírio-Libanês, na capital paulista. De acordo com informações oficiais, o chefe do Executivo realizou a retirada de uma lesão basocelular no braço direito e passou por uma blefaroplastia bilateral inferior,…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-hospital-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:40",
+"t": "Julgamento sobre escolas cívico-militares em SP é suspenso no STF após pedido de vista de Moraes",
+"p": "O julgamento no Supremo Tribunal Federal (STF) que analisa a validade do Programa Escola Cívico-Militar no estado de São Paulo foi suspenso neste sábado (5) após um pedido de vista apresentado pelo ministro Alexandre de Moraes. A ação avalia a constitucionalidade da Lei estadual 1.398/2024, que autoriza a atuação…",
+"tema": "Educação",
+"s": "alerta",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/julgamento-sobre-escolas-civico-militares-em-sp-e-suspenso-no-stf-apos-pedido-de-vista-de-moraes/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:04",
+"t": "Obras na orla de Santos já têm dia para parar em dezembro e serão retomadas no fim de janeiro",
+"p": "Obras na orla de Santos param em dezembro e retornam em janeiro. Faixa reversível organiza o trânsito durante a temporada de verão.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/santos/obras-na-orla-de-santos-ja-tem-dia-para-parar-em-dezembro-e-serao-retomadas-no-fim-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "21:00",
+"t": "Natal Iluminado 2026 transforma o Centro de São Paulo com shows, cortejos, circo e patinação no gelo em um fim de semana de atrações gratuitas para todas as idades",
+"p": "Apresentações de corais, atividades manuais, personagens natalinos e sessões de cinema ao ar livre fazem parte da programação",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/natal-iluminado-2026-transforma-o-centro-de-sao-paulo-com-shows-cortejos-circo-e-patinacao-no-gelo-em-um-fim-de-semana-de-atracoes-gratuitas-para-todas-as-idades/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "20:58",
+"t": "‘Natal Iluminado 2026’ tem sequência no Paço Municipal",
+"p": "O ‘Natal Iluminado 2026’ teve sequência na noite deste sábado (5) em Sorocaba. Desta vez, foi a etapa do ‘Natal no Paço’, que teve início às 17h com atrações artísticas com o Mundo Caramelo e personagens natalinos. Por volta das 19h, foi realizado o acendimento oficial das luzes no Paço Municipal marcando a…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/natal-iluminado-2026-tem-sequencia-no-paco-municipal/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "20:47",
+"t": "Governo de SP leva atendimento de ouvidoria à Praça da República neste domingo (6)",
+"p": "O Governo de São Paulo, por meio da Controladoria Geral do Estado (CGE SP), lança neste domingo (6) o Pode Falar, iniciativa de ouvidoria itinerante voltado à ampliação do acesso aos serviços de ouvidoria e ao incentivo à participação social. A primeira ação será realizada na Praça da República, durante a 1ª…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-leva-atendimento-de-ouvidoria-a-praca-da-republica-neste-domingo-6/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "19:26",
+"t": "Campinas tem menor temperatura máxima de dezembro em 26 anos",
+"p": "Termômetros não passaram de 20,6°C neste sábado (5); chuva continua no domingo, mas temperaturas devem voltar a subir",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tem-menor-temperatura-maxima-de-dezembro-em-26-anos/",
+"auto": true
+},
 {
 "d": "2026-12-05",
 "h": "19:15",
@@ -74,6 +287,20 @@
 ],
 "src": "Boqnews",
 "u": "https://www.boqnews.com/nacional/condominio-logistico-margem-direita-porto-de-santos/",
+"auto": true
+},
+{
+"d": "2026-12-05",
+"h": "19:05",
+"t": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+"p": "O presidente Luiz Inácio Lula da Silva passou por dois procedimentos médicos neste sábado (5), em São Paulo: a retirada de uma lesão basocelular no braço direito e uma blefaroplastia bilateral inferior (cirurgia plástica nas pálpebras inferiores). De acordo com boletim médico divulgado pelo Hospital Sírio-Libanês,…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
 "auto": true
 },
 {
@@ -55215,238 +55442,6 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/adolescente-suspeito-de-liderar-quadrilha-de-roubo-e-apreendido-em-escola",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:50",
-"t": "Defesa Civil mobiliza engenheiros e especialistas para investigar tremores e estrondos em Barretos",
-"p": "A Defesa Civil do Estado de São Paulo enviou, nesta terça-feira (17), uma equipe de engenheiros ao município de Barretos para auxiliar a administração municipal na apuração das causas dos estrondos e tremores de terra relatados recentemente pelos moradores. A força-tarefa busca dar uma resposta técnica e científica…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Barretos"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/defesa-civil-mobiliza-engenheiros-e-especialistas-para-investigar-tremores-e-estrondos-em-barretos/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:50",
-"t": "Polícias de SP e GO realizam operação contra suspeitos de aplicar golpe de R$ 70 mil da falsa central bancária",
-"p": "A Polícia Civil de São Paulo participou, na manhã desta quarta-feira (18), de uma operação integrada com a Polícia Civil de Goiás para desarticular uma quadrilha suspeita de aplicar o chamado golpe da falsa central bancária. As diligências ocorreram na capital paulista e mobilizaram agentes do Grupo Armado de…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/policias-de-sp-e-go-realizam-operacao-contra-suspeitos-de-aplicar-golpe-de-r-70-mil-da-falsa-central-bancaria/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:49",
-"t": "Prefeitura de Espírito Santo do Dourado-MG abre 39 vagas na Educação",
-"p": "A Prefeitura de Espírito Santo do Dourado, no estado de Minas Gerias, abriu um novo processo seletivo simplificado voltado à área da educação, com oportunidades para profissionais de nível médio e superior. Regido pelo edital nº 02/2026, o processo seletivo busca reforçar o atendimento na rede municipal por meio de…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Dourado"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeitura-de-espirito-santo-do-dourado-mg-abre-39-vagas-na-educacao/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:46",
-"t": "PM prende foragido da Justiça após tentativa de assalto com arma falsa em farmácia",
-"p": "Um homem de 38 anos, que estava foragido da Justiça, foi preso em flagrante na noite desta terça-feira (17) enquanto tentava assaltar uma farmácia no Jardim Leonidas Moreira, bairro localizado na zona oeste da capital paulista. A prisão foi efetuada por agentes da 3ª Companhia do 16º Batalhão de Polícia Militar…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/pm-prende-foragido-da-justica-apos-tentativa-de-assalto-com-arma-falsa-em-farmacia/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:41",
-"t": "Aos 92 anos, idosa é a única moradora de uma cidade e trabalha como prefeita, dona de bar e guardiã de 5 mil livros",
-"p": "Elsie Eiler, única moradora de Monowi, em Nebraska, ficou sozinha na cidade após a morte do marido, em 2004, e decidiu continuar cuidando do lugar onde viveu",
-"tema": "Política",
-"s": "alerta",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/aos-92-anos-idosa-e-a-unica-moradora-de-uma-cidade-e-trabalha-como-prefeita-dona-de-bar-e-guardia-de-5-mil-livros/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:30",
-"t": "Nova lei autoriza R$ 149,4 bilhões para aposentadorias, Bolsa Família e BPC, mas dinheiro não representa pagamento extra aos beneficiários",
-"p": "Uma nova lei sancionada pelo governo federal autorizou R$ 149,4 bilhões para reforçar o orçamento destinado a aposentadorias, pensões e programas sociais. O montante chama atenção pelo tamanho, mas não significa que aposentados, pensionistas ou beneficiários do Bolsa Família receberão dinheiro extra. Segundo…",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/nova-lei-autoriza-r-1494-bilhoes-para-aposentadorias-bolsa-familia-e-bpc-mas-dinheiro-nao-representa-pagamento-extra-aos-beneficiarios/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:23",
-"t": "UFSCar de Rio Preto recebe emenda parlamentar de Itamar Borges",
-"p": "Recursos destinados pelo deputado estadual serão utilizados na compra de equipamentos para o novo Laboratório de Ensino de Química e Biologia",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/ufscar-de-rio-preto-recebe-emenda-parlamentar-de-itamar-borges/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:18",
-"t": "Operação da Polícia Civil desarticula esquema de tráfico de drogas em Garça",
-"p": "Operação policial conjunta, deflagrada nesta quarta-feira, mobiliza equipes de segurança pública em Garça.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Garça"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/operacao-da-policia-civil-desarticula-esquema-de-trafico-de-drogas-em-garca/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:15",
-"t": "Calor de 36°C e temporais ameaçam São Paulo no feriado prolongado, enquanto chuva forte pode atingir diferentes regiões do estado",
-"p": "O feriado prolongado da Consciência Negra terá calor de até 36°C e risco de temporais em São Paulo. A previsão indica pancadas de chuva, descargas elétricas e possibilidade de vendavais entre sexta-feira (20/11) e domingo (22/11). Segundo o Meteored, a combinação de calor, umidade na atmosfera e uma área de baixa…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/calor-de-36c-e-temporais-ameacam-sao-paulo-no-feriado-prolongado-enquanto-chuva-forte-pode-atingir-diferentes-regioes-do-estado/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:14",
-"t": "Audiências discutem orçamento de R$ 2,2 bi e mudanças no zoneamento de Marília",
-"p": "Câmara discutiu orçamento de Marília para 2027, estimado em R$ 2,2 bilhões, além de mudanças no zoneamento da SP-333 e expansão urbana.",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/audiencias-discutem-orcamento-de-r-22-bi-e-mudancas-no-zoneamento-de-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:10",
-"t": "Veja como ficam os serviços públicos municipais no feriado do Dia da Consciência Negra",
-"p": "Foto: Bruno Monteiro Rodrigues O feriado do Dia da Consciência Negra, celebrado nesta sexta-feira (20), vai alterar a rotina de alguns dos serviços públicos oferecidos pelo Município. Os setores essenciais, como os atendimentos de urgências e emergências em unidades de saúde, seguem normalmente, sem alteração. Da…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/veja-como-ficam-os-servicos-publicos-municipais-no-feriado-do-dia-da-consciencia-negra/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:08",
-"t": "Dia da Consciência Negra: veja o que abre e fecha no feriado em Mogi das Cruzes",
-"p": "Prefeitura não terá expediente na sexta-feira (20), mas serviços essenciais, como saúde, segurança e coleta de lixo, funcionarão normalmente",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/alto-tiete/dia-da-consciencia-negra-veja-o-que-abre-e-fecha-no-feriado-em-mogi-das-cruzes/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:04",
-"t": "Pedido de CPI sobre área da Coopec é arquivado por falta de assinaturas",
-"p": "Requerimento apresentado por Renato Pupo reuniu quatro apoios, mas precisava de oito para tramitar na Câmara de Rio Preto",
-"tema": "Política",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/pedido-de-cpi-sobre-area-da-coopec-e-arquivado-por-falta-de-assinaturas/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:02",
-"t": "UNITEN transforma profissional em empreendedor",
-"p": "Oferecendo diversos cursos durante o ano, que atendem a diferentes segmentos profissionais, a Universidade do Trabalhador – UNITEN, ligada à Secretaria de Relações do Trabalho e Qualificação Profissional (Sert), da Prefeitura de Sorocaba, é mais que um local de aprendizado, é um espaço de transformação de vidas.…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/uniten-transforma-profissional-em-empreendedor/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:00",
-"t": "Dona da Brastemp e Consul busca geladeira velha de qualquer marca na sua casa de graça e oferece até 10% de desconto na compra de uma nova",
-"p": "Quem tem uma geladeira, freezer ou máquina de lavar sem uso em casa pode solicitar o recolhimento gratuito do equipamento por meio de um programa da Whirlpool, dona das marcas Brastemp e Consul. O serviço atende aparelhos de qualquer fabricante e está disponível em todos os municípios do Brasil. Além da…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/dona-da-brastemp-e-consul-busca-geladeira-velha-de-qualquer-marca-na-sua-casa-de-graca-e-oferece-ate-10-de-desconto-na-compra-de-uma-nova/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:00",
-"t": "Parques e bosques de Campinas são reabertos após redução das chuvas; veja quais",
-"p": "Todos os parques e bosques da cidade estão abertos à visitação nesta quarta-feira (18), após o acumulado de chuvas ficar abaixo de 80 mm em 72 horas",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/parques-e-bosques-de-campinas-sao-reabertos-apos-reducao-das-chuvas-veja-quais/",
-"auto": true
-},
-{
-"d": "2026-11-18",
-"h": "11:00",
-"t": "Novo sistema de Zona Azul começa a operar em Mongaguá",
-"p": "Júlio Koema/Prefeitura de Mongaguá O novo Sistema de Estacionamento Rotativo \"Zona Azul\" entrou oficialmente em operação nesta segunda-feira (16) em Mongaguá.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Mongaguá"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/novo-sistema-de-zona-azul-comeca-a-operar-em-mongagua/",
 "auto": true
 }
 ]
