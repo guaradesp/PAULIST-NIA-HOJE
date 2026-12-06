@@ -2,6 +2,526 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-06",
+"h": "10:26",
+"t": "Helicóptero cai e pega fogo no interior de SP; três vítimas sobrevivem",
+"p": "Acidente aconteceu em estrada que liga municípios de Gabriel Monteiro e Bilac, na região de Araçatuba. Vítimas foram encaminhadas a hospital",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Gabriel Monteiro",
+"Araçatuba"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/helicoptero-cai-e-pega-fogo-no-interior-de-sp-tres-vitimas-sobrevivem",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:20",
+"t": "Motorista fica ferida após acidente de trânsito no cruzamento de avenidas em Votuporanga",
+"p": "Uma motorista ficou ferida após um acidente de trânsito registrado na noite desta sexta-feira (4), no cruzamento das avenidas Nasser Marão e Deputado Áureo Ferreira, em Votuporanga, no noroeste paulista. A ocorrência mobilizou equipes policiais para o atendimento no local e controle do tráfego na região. Segundo o…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-fica-ferida-apos-acidente-de-transito-no-cruzamento-de-avenidas-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:20",
+"t": "Jovem é preso preventivamente suspeito de furtar celulares em comércios de Votuporanga",
+"p": "Um homem de 23 anos foi preso preventivamente pela Polícia Civil nesta sexta-feira (4), suspeito de cometer uma série de furtos em estabelecimentos comerciais de Votuporanga, no noroeste paulista. A captura foi efetuada por investigadores da Delegacia de Investigações Gerais (DIG) no bairro Vila América e integra…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/jovem-e-preso-preventivamente-suspeito-de-furtar-celulares-em-comercios-de-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:20",
+"t": "Motorista embriagado bate em caminhonete, ameaça populares com réplica de arma e acaba preso",
+"p": "Um acidente de trânsito registrado na tarde deste sábado (5) terminou na prisão de um motorista embriagado em Votuporanga, no noroeste paulista. O homem perdeu o controle da direção de um Volkswagen Gol bege e colidiu contra uma caminhonete branca que estava estacionada na via. Apesar do susto e dos estragos nos…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-embriagado-bate-em-caminhonete-ameaca-populares-com-replica-de-arma-e-acaba-preso/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:20",
+"t": "Homem procurado pela Justiça é preso por tráfico com 307 gramas de cocaína em Votuporanga",
+"p": "Uma ação da Polícia Militar resultou na prisão de um homem procurado pela Justiça e na apreensão de 307 gramas de cocaína na tarde deste sábado (5), em Votuporanga, no noroeste paulista. Durante a abordagem, os policiais também recolheram uma balança de precisão utilizada para pesar e fracionar o entorpecente…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-procurado-pela-justica-e-preso-por-trafico-com-307-gramas-de-cocaina-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:20",
+"t": "Abertura do Natal reúne famílias e ilumina a Praça da Matriz em Macedônia",
+"p": "Mesmo com o tempo instável, a população de Macedônia, no noroeste paulista, compareceu em peso à Praça da Matriz na noite deste sábado (5) para acompanhar a abertura oficial das festividades natalinas do município. A programação festiva marcou o tradicional acender das luzes e transformou o espaço público em um…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/abertura-do-natal-reune-familias-e-ilumina-a-praca-da-matriz-em-macedonia/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:12",
+"t": "Abertura do Natal reúne famílias e ilumina a Praça da Matriz em Macedônia",
+"p": "Mesmo com o tempo instável, a população de Macedônia, no noroeste paulista, compareceu em peso à Praça da Matriz na noite deste sábado (5) para acompanhar a abertura oficial das festividades natalinas do município. A programação festiva marcou o tradicional acender das luzes e transformou o espaço público em um…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/abertura-do-natal-reune-familias-e-ilumina-a-praca-da-matriz-em-macedonia/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:07",
+"t": "Homem procurado pela Justiça é preso por tráfico com 307 gramas de cocaína em Votuporanga",
+"p": "Uma ação da Polícia Militar resultou na prisão de um homem procurado pela Justiça e na apreensão de 307 gramas de cocaína na tarde deste sábado (5), em Votuporanga, no noroeste paulista. Durante a abordagem, os policiais também recolheram uma balança de precisão utilizada para pesar e fracionar o entorpecente…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-procurado-pela-justica-e-preso-por-trafico-com-307-gramas-de-cocaina-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:05",
+"t": "Motorista embriagado bate em caminhonete, ameaça populares com réplica de arma e acaba preso",
+"p": "Um acidente de trânsito registrado na tarde deste sábado (5) terminou na prisão de um motorista embriagado em Votuporanga, no noroeste paulista. O homem perdeu o controle da direção de um Volkswagen Gol bege e colidiu contra uma caminhonete branca que estava estacionada na via. Apesar do susto e dos estragos nos…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-embriagado-bate-em-caminhonete-ameaca-populares-com-replica-de-arma-e-acaba-preso/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:02",
+"t": "Jovem é preso preventivamente suspeito de furtar celulares em comércios de Votuporanga",
+"p": "Um homem de 23 anos foi preso preventivamente pela Polícia Civil nesta sexta-feira (4), suspeito de cometer uma série de furtos em estabelecimentos comerciais de Votuporanga, no noroeste paulista. A captura foi efetuada por investigadores da Delegacia de Investigações Gerais (DIG) no bairro Vila América e integra…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/jovem-e-preso-preventivamente-suspeito-de-furtar-celulares-em-comercios-de-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "10:01",
+"t": "Motorista fica ferida após acidente de trânsito no cruzamento de avenidas em Votuporanga",
+"p": "Uma motorista ficou ferida após um acidente de trânsito registrado na noite desta sexta-feira (4), no cruzamento das avenidas Nasser Marão e Deputado Áureo Ferreira, em Votuporanga, no noroeste paulista. A ocorrência mobilizou equipes policiais para o atendimento no local e controle do tráfego na região. Segundo o…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-fica-ferida-apos-acidente-de-transito-no-cruzamento-de-avenidas-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:59",
+"t": "Idoso sai de casa e encontra residência furtada ao retornar em Marília",
+"p": "Imagens de câmeras de segurança foram entregues à polícia para investigação.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/idoso-sai-de-casa-e-encontra-residencia-furtada-ao-retornar-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:56",
+"t": "Golpe de falso curso de R$ 2,99 causa prejuízo de R$ 3 mil a idosa em Marília",
+"p": "Caso está sendo investigado pela Polícia Civil de Marília Mulher de 67 anos recebeu oferta por chamada de vídeo no WhatsApp e identificou transferências bancárias não autorizadas.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/golpe-de-falso-curso-de-r-299-causa-prejuizo-de-r-3-mil-a-idosa-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:56",
+"t": "Empresário denuncia funcionário por suspeita de falsificar oito atestados odontológicos",
+"p": "Um empresário de 58 anos procurou a Polícia Civil nesta sexta-feira (4) para denunciar um funcionário, de 25, por suspeita de falsidade ideológica após identificar indícios de fraude em oito atestados odontológicos entregues para abonar faltas no trabalho, em São José do Rio Preto, no noroeste paulista. Conforme o…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/empresario-denuncia-funcionario-por-suspeita-de-falsificar-oito-atestados-odontologicos/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:54",
+"t": "Treinador esportivo registra boletim de ocorrência por injúria e ameaça contra avó de aluno",
+"p": "Um professor e treinador esportivo de 52 anos procurou a Polícia Civil nesta sexta-feira (4) para registrar um boletim de ocorrência por injúria e ameaça contra a avó de um de seus alunos, em São José do Rio Preto, no noroeste paulista. O desentendimento ocorreu na tarde do dia 25 de novembro, durante uma atividade […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/treinador-esportivo-registra-boletim-de-ocorrencia-por-injuria-e-ameaca-contra-avo-de-aluno/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:54",
+"t": "Homem sem identificação é encontrado morto em terreno baldio",
+"p": "Um homem ainda não identificado foi encontrado morto na tarde desta sexta-feira (4), em um terreno baldio localizado na Rua Bernardino de Campos, próximo a uma igreja, no bairro Vila Maceno, em São José do Rio Preto, no noroeste paulista. A ocorrência foi registrada pela Polícia Civil como morte suspeita e encontro…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-sem-identificacao-e-encontrado-morto-em-terreno-baldio/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:51",
+"t": "Inmet dispara alerta de risco de vento de até 100 km/h e chuva de granizo em SP",
+"p": "",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372672/inmet-dispara-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:49",
+"t": "Obituário | Falecimentos registrados neste domingo (6/12) em Marília e região",
+"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região neste domingo, dia 6 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-neste-domingo-6-12-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:47",
+"t": "Feira natalina da Escola do Trabalho começa terça-feira em Taubaté",
+"p": "Mostra na unidade Jabuticabeiras II segue até 19 de dezembro, com produtos artesanais e horário ampliado em alguns dias.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Taubaté"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/feira-natalina-escola-trabalho-taubate-8-dezembro-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:46",
+"t": "Feriado de 8 de dezembro altera serviços públicos em Jacareí; veja o que abre",
+"p": "Prefeitura decretou ponto facultativo na segunda-feira (7) e feriado municipal na terça (8); veja o atendimento de saúde, parques e demais serviços.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Jacareí"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/jacarei-feriado-dia-padroeira-servicos-2026.html",
+"auto": true,
+"org": "Prefeitura"
+},
+{
+"d": "2026-12-06",
+"h": "09:42",
+"t": "Campanha de Natal deve presentear 5 mil crianças em situação de vulnerabilidade em Jundiaí",
+"p": "Foto: Prefeitura de Jundiaí Mais de 25 instituições já receberam brinquedos, e moradores ainda podem contribuir com a campanha em pontos de arrecadação espalhados pela cidade.",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/primeira-entrega-campanha-de-natal-em-jundiai/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:32",
+"t": "Inmet alerta para tempestade e vento de até 100 km/h em SP neste domingo",
+"p": "Alerta laranja abrange quase todo o estado de SP. Na capital, domingo (6/12) deve ser de chuva e temperaturas baixas para a época do ano",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/inmet-alerta-para-tempestade-e-vento-de-ate-100-km-h-em-sp-neste-domingo",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:31",
+"t": "Confira a previsão do tempo para Marília neste domingo (6/12)",
+"p": "Dia deve ser marcado por chuva em diferentes períodos.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-neste-domingo-6-12/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "09:28",
+"t": "Bertioga regulamenta estacionamento rotativo em Zona Azul e Zona Verde",
+"p": "Cobrança funciona das 7h às 19h com prazo de 72 horas para regularização e regras para vagas exclusivas; confira os valores",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/bertioga/bertioga-regulamenta-estacionamento-rotativo-em-zona-azul-e-zona-verde.html",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "08:44",
+"t": "Santos ganha concorrência por contratação de Ganso",
+"p": "FOTO: LUCAS MERÇON / FLUMINENSE F.C. Próprio Tricolor tem interesse em renovar o contrato com o jogador",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/santos-ganha-concorrencia-por-contratacao-de-ganso/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "08:15",
+"t": "Quem pretende usar ar-condicionado no verão precisa tomar 3 cuidados antes da chegada do calor intenso para evitar desperdício de energia, problemas no equipamento e manutenção de última hora",
+"p": "Filtros sujos e falta de manutenção podem comprometer o desempenho do equipamento e pesar no orçamento doméstico",
+"tema": "Contas públicas",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/estilo-de-vida/quem-pretende-usar-ar-condicionado-no-verao-precisa-tomar-3-cuidados-antes-da-chegada-do-calor-intenso-para-evitar-desperdicio-de-energia-problemas-no-equipamento-e-manutencao-de-ultima-hora/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "08:00",
+"t": "Campinas terá domingo de chuva e risco de temporais",
+"p": "Instabilidades devem persistir neste domingo (6), com possibilidade de chuva forte, raios, ventos e granizo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tera-domingo-de-chuva-e-risco-de-temporais/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "07:23",
+"t": "Prefeitura inicia manutenção em parque de Ribeirão",
+"p": "Passarela danificada por vendaval será recuperada, e parque também terá substituição de bancos e reparos na pista de skate",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/prefeitura-inicia-manutencao-em-parque-de-ribeirao/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "07:04",
+"t": "Secretário fala em ano de ‘entrega’ ao analisar 2027 em São Caetano",
+"p": "Pio Mielo afirma que prefeito Tite saneou contas públicas e tem condições de executar programa de governo",
+"tema": "Política",
+"s": "entregue",
+"c": [
+"São Caetano do Sul"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372653/secretario-fala-em-ano-de-entrega-ao-analisar-2027-em-sao-caetano",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "07:02",
+"t": "Tarot do dia: previsão para os 12 signos em 06/12/2026",
+"p": "As previsões do tarot revelam que o domingo será marcado por mudanças de perspectiva, reflexões emocionais e oportunidades de fortalecer relações importantes. As cartas “Roda da Fortuna”, “A Justiça” e “A Força” reforçam a ideia de que nem sempre é possível controlar os acontecimentos, mas geralmente dá para…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/tarot-do-dia-previsao-para-os-12-signos-em-06-12-2026/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "06:55",
+"t": "Inscrições abertas para o Prêmio ODS Saúde do Litoral",
+"p": "*Por Fábio Tsubuco Já estão abertas as inscrições para o Prêmio ODS Saúde Litoral Paulista 2026, iniciativa que tem como objetivo reconhecer e dar visibilidade a projetos e ações desenvolvidos pelos setores público e privado que contribuam para o avanço da Agenda 2030 da Organização das Nações Unidas (ONU) e para a…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/inscricoes-abertas-para-o-premio-ods-saude-do-litoral/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "06:14",
+"t": "Contrato de semáforos inteligentes chega a R$ 20,8 milhões",
+"p": "Prefeitura publica rerratificação do contrato do ITS 1 no Diário Oficial, aponta conclusão da fibra óptica no Corredor Norte-Sul e confirma que etapas 2 e 3 seguem suspensas",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/nevio-archibald/contrato-de-semaforos-inteligentes-chega-a-r-208-milhoes/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "06:00",
+"t": "Sessão de ‘Folclórica’ em Santos muda de data e será realizada no Cine Roxy",
+"p": "Divulgação Exibição da animação brasileira, inicialmente prevista para a Concha Acústica, foi transferida para 14 de dezembro devido à previsão de chuva.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/1077-fm/sessao-de-folclorica-em-santos-muda-de-data-e-sera-realizada-no-cine-roxy/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "04:18",
+"t": "Julgamento sobre escolas cívico-militares em SP é suspenso no STF após pedido de vista de Moraes",
+"p": "O julgamento no Supremo Tribunal Federal (STF) que analisa a validade do Programa Escola Cívico-Militar no estado de São Paulo foi suspenso neste sábado (5) após um pedido de vista apresentado pelo ministro Alexandre de Moraes. A ação avalia a constitucionalidade da Lei estadual 1.398/2024, que autoriza a atuação…",
+"tema": "Educação",
+"s": "alerta",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/julgamento-sobre-escolas-civico-militares-em-sp-e-suspenso-no-stf-apos-pedido-de-vista-de-moraes/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "04:18",
+"t": "Lula passa por cirurgia nas pálpebras e retira lesão no braço em hospital de São Paulo",
+"p": "O presidente Luiz Inácio Lula da Silva submeteu-se a dois procedimentos médicos neste sábado (5), no Hospital Sírio-Libanês, na capital paulista. De acordo com informações oficiais, o chefe do Executivo realizou a retirada de uma lesão basocelular no braço direito e passou por uma blefaroplastia bilateral inferior,…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-hospital-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "04:18",
+"t": "Acidente com ônibus rodoviário deixa quatro mortos e 23 feridos",
+"p": "Um grave acidente envolvendo um ônibus de viagem deixou pelo menos quatro pessoas mortas e outras 23 feridas na madrugada deste sábado (5) na BR-040, em Juiz de Fora, na Zona da Mata mineira. O veículo, operado pela viação Paraibuna, realizava o trajeto interestadual entre Niterói, no Rio de Janeiro, e o município…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Paraibuna"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/acidente-com-onibus-rodoviario-deixa-quatro-mortos-e-23-feridos/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "04:13",
+"t": "‘Por Você’: Bela enfrenta Aroldo na Justiça, acolhe Samuca e cogita deixar o hospital; veja o resumo de 7 a 12 de dezembro",
+"p": "A atriz Sheron Menezzes posa em praia do Rio de Janeiro para foto da novela da Globo",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/variedades/por-voce-bela-enfrenta-aroldo-na-justica-acolhe-samuca-e-cogita-deixar-o-hospital-veja-o-resumo-de-7-a-12-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "02:15",
+"t": "Chuvas em SP: “Estamos sentados em uma bomba-relógio”, diz especialista",
+"p": "População da periferia paulista é a que mais sofre em dias de chuvas e o modelo foi aplicado em todo o Brasil",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/chuvas-em-sp-estamos-sentados-em-uma-bomba-relogio-diz-especialista",
+"auto": true
+},
+{
 "d": "2026-12-05",
 "h": "22:18",
 "t": "Motorista morre em acidente na Rodovia Marechal Rondon",
