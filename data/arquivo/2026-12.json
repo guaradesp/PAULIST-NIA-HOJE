@@ -3,6 +3,122 @@
 "itens": [
 {
 "d": "2026-12-06",
+"h": "22:30",
+"t": "Rodovia de São Paulo tem velocidade reduzida após deslizamento de terra",
+"p": "Deslizamento foi registrado na Rodovia Paulo Virgílio (SP-171) às 4h56 deste domingo, no quilômetro 4,5",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/rodovia-de-sao-paulo-tem-velocidade-reduzida-apos-deslizamento-de-terra",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "22:24",
+"t": "Confira as datas de pagamento do IPVA com início a partir de janeiro",
+"p": "Motoristas que pagarem em parcela única em janeiro terão desconto de 3% sobre o valor do imposto. O mesmo vale para quem for parcelar em até 5 vezes. A outra opção é parcela única - sem desconto - em fevereiro.",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/nacional/datas-do-ipva-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "22:13",
+"t": "Em 6 dias, São Paulo acumulou 10% do esperado de chuvas para dezembro",
+"p": "São Paulo já recebeu volume de 19,7 dos 184 milímetros de chuva esperados para todo o mês de dezembro, diz CGE",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/em-6-dias-sao-paulo-acumulou-10-do-esperado-de-chuvas-para-dezembro",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "21:43",
+"t": "‘Quem Ama Cuida’: Adriana visita Diná no hospital, expulsa Pilar de casa e avança contra inimigos; veja o resumo de 7 a 12 de dezembro",
+"p": "A atriz Leticia Colin encena para a novela da Globo",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/quem-ama-cuida-adriana-visita-dina-no-hospital-expulsa-pilar-de-casa-e-avanca-contra-inimigos-veja-o-resumo-de-7-a-12-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "21:02",
+"t": "Estação da CPTM em Mauá terá ação gratuita de saúde e bem-estar nesta quarta-feira (9)",
+"p": "Atividade será realizada das 9h às 16h e oferecerá aferição de pressão arterial, orientações sobre prevenção ao HIV e outras ISTs",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372742/estacao-da-cptm-em-maua-tera-acao-gratuita-de-saude-e-bem-estar-nesta-quarta-feira-9-",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "21:00",
+"t": "Com a chegada de dias de chuva, Defesa Civil reforça orientações importantes para evitar alagamentos, acidentes e situações de risco dentro e fora de casa",
+"p": "Calhas limpas, documentos organizados e atenção aos sinais de perigo ajudam a prevenir ocorrências durante temporais",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/com-a-chegada-de-dias-de-chuva-defesa-civil-reforca-orientacoes-importantes-para-evitar-alagamentos-acidentes-e-situacoes-de-risco-dentro-e-fora-de-casa/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "19:42",
+"t": "Imigrantes tem trecho de lentidão no sentido São Paulo na noite deste domingo (6)",
+"p": "Excesso de veículos concentrados no quilômetros 51 e 53 da rodovia",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4372735/imigrantes-tem-trecho-de-lentidao-no-sentido-sao-paulo-na-noite-deste-domingo-6-",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "19:30",
+"t": "AEIA realiza Praia Limpa, Oceano Protegido em Itanhaém",
+"p": "*Por Fábio Tsubuco A Associação de Engenheiros e Arquitetos de Itanhaém (AEAI) realiza, no dia 12 de dezembro,, a 3ª edição do evento “Praia Limpa, Oceano Protegido”, uma iniciativa voltada à conscientização ambiental, à educação sustentável e à mobilização da sociedade para a preservação dos ecossistemas…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Itanhaém"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/aeia-realiza-praia-limpa-oceano-protegido-em-itanhaem/",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "19:10",
+"t": "Ayrton Senna: “Sinto realmente pena da maioria das crianças de hoje que, por falta de espaço e, principalmente de segurança, não podem aproveitar a melhor fase da vida”",
+"p": "Em entrevista antiga, Ayrton Senna fez uma reflexão sobre a liberdade na infância e as mudanças na vida das crianças.",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/esportes/ayrton-senna-sinto-realmente-pena-da-maioria-das-criancas-de-hoje-que-por-falta-de-espaco-e-principalmente-de-seguranca-nao-podem-aproveitar-a-melhor-fase-da-vida/",
+"auto": true
+},
+{
+"d": "2026-12-06",
 "h": "18:00",
 "t": "Maior complexo materno-infantil da Baixada é inaugurado em São Vicente",
 "p": "Governo de SP/Caiuá Maia Unidade tem mais de 90 leitos e capacidade para realizar 1,5 mil partos por ano.",
@@ -91,6 +207,20 @@
 ],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/seguranca/adolescente-e-apreendido-apos-roubo-de-pulseira-em-sao-vicente.html",
+"auto": true
+},
+{
+"d": "2026-12-06",
+"h": "16:33",
+"t": "Bolsonaro pode ter pena reduzida com Lei da Dosimetria",
+"p": "Bolsonaro: STF formou maioria para validar Lei da Dosimetria que pode reduzir a pena e antecipar a progressão de regime",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/bolsonaro-pode-ter-pena-reduzida-com-lei-da-dosimetria/",
 "auto": true
 },
 {
