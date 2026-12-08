@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-08T01:25:58-03:00",
-"novos_nesta_coleta": 101,
+"atualizado": "2026-12-08T13:41:43-03:00",
+"novos_nesta_coleta": 87,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,6 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -44,9 +43,1115 @@
 {
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-12-08",
+"h": "13:36",
+"t": "Região segue com mais de mil fora de casa após chuvas",
+"p": "Piracicaba e Capivari mantêm abrigos para famílias afetadas pelas enchentes; rios seguem acima da cota de inundação",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Piracicaba"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/piracicaba/regiao-segue-com-mais-de-mil-fora-de-casa-apos-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "13:20",
+"t": "Governo de São Paulo autoriza reajuste de 4,05% na tarifa de gás canalizado",
+"p": "Mudança aprovada pela Arsesp passa a valer na próxima quinta-feira (10/12). Valor está abaixo da inflação, de 4,63%",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/governo-de-sao-paulo-autoriza-reajuste-de-405-na-tarifa-de-gas-canalizado",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "13:19",
+"t": "Super Estágios abre vagas para estudantes do ensino médio em Jundiaí e região; saiba mais",
+"p": "Foto: Divulgação Oportunidades contam com dois horários de atuação em empresas parceiras; interessados podem realizar o cadastro gratuito pela internet.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/empregos/vagas-estagio-ensino-medio-jundiai-2/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "13:15",
+"t": "Teleféricos em SP podem sair do papel após gestão Nunes criar grupo de trabalho com prazo de 90 dias para avaliar projeto estimado em R$ 2,84 bilhões",
+"p": "A Prefeitura de São Paulo criou um grupo de trabalho para estudar a implantação de teleféricos como alternativa de transporte público na capital paulista. Por meio de uma portaria publicada no Diário Oficial desta terça-feira (8/12), a gestão do prefeito Ricardo Nunes (MDB) oficializou a medida. Os integrantes…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/telefericos-em-sp-podem-sair-do-papel-apos-gestao-nunes-criar-grupo-de-trabalho-com-prazo-de-90-dias-para-avaliar-projeto-estimado-em-r-284-bilhoes/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "13:14",
+"t": "Jovens de até 19 anos podem se vacinar contra HPV em todas as UBSs de Caraguatatuba",
+"p": "Imunização é gratuita para meninas e meninos de 9 a 14 anos e outros públicos; estratégia para jovens de 15 a 19 anos segue até 30 de dezembro",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Caraguatatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/saude/jovens-de-ate-19-anos-podem-se-vacinar-contra-hpv-em-todas-as-ubss-de-caraguatatuba.html",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "13:02",
+"t": "Confira o que as marcas precisam rever no posicionamento para 2027",
+"p": "O fim de ano costuma ser o momento em que as empresas fecham metas, revisam orçamentos e desenham o planejamento de 2027. Nesse balanço, o posicionamento da marca muitas vezes fica de fora, como se tivesse sido definido de uma vez por todas. Para Nathalie Nasrallah, especialista em estratégia de mídia e marketing,…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/confira-o-que-as-marcas-precisam-rever-no-posicionamento-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:59",
+"t": "Após vendaval e novo apagão, Nunes volta a mirar Enel: \"Não tem condições\"",
+"p": "O prefeito de São Paulo reconheceu a força da ventania que atingiu a cidade, porém destacou que “não justifica” falhas na operação",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/apos-vendaval-e-novo-apagao-nunes-volta-a-mirar-enel-nao-tem-condicoes",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:53",
+"t": "Salva-vidas de 67 anos passa décadas usando fósseis de animais pré-históricos como decoração e polícia apreende cerca de 600 peças em país vizinho ao Brasil",
+"p": "O que começou como uma paixão pela paleontologia terminou em uma investigação judicial na Argentina. Um salva-vidas e engenheiro de 67 anos passou décadas colecionando fósseis de animais pré-históricos e utilizava parte das peças como decoração em seu apartamento. Confira fotos de um fóssil de T. rex realizada pela…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/salva-vidas-de-67-anos-passa-decadas-usando-fosseis-de-animais-pre-historicos-como-decoracao-e-policia-apreende-cerca-de-600-pecas-em-pais-vizinho-ao-brasil/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:51",
+"t": "Encontro de Violão é atração no CEU das Artes do Paineiras nesta quarta-feira (9)",
+"p": "Os munícipes poderão participar, nesta quarta-feira (9), a partir das 17h, de uma edição especial do Encontro de Violão, no Centro de Esportes e Artes Unificado “Professor Flávio Vespasiano Di Giorgi” (CEU das Artes), no Parque das Laranjeiras. A atração é gratuita e aberta ao público. Promovido pela Prefeitura de…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/encontro-de-violao-e-atracao-no-ceu-das-artes-do-paineiras-nesta-quarta-feira-9/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:50",
+"t": "Estado anuncia R$10,5 milhões para três novas UBSs em São Vicente",
+"p": "Governador Tarcísio de Freitas confirmou os repasses durante a inauguração do Hospital MÃE na Baixada Santista; unidades atenderão quatro bairros",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"São Vicente"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/saovicente/estado-anuncia-r105-milhoes-para-tres-novas-ubss-em-sao-vicente.html",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:48",
+"t": "SP: cientistas temem projeto que muda financiamento de instituções",
+"p": "Um projeto em tramitação na Assembleia Legislativa do Estado de São Paulo (Alesp) tem mobilizado cientistas e entidades da área diante da possibilidade de redução da autonomia financeira de instituições públicas científicas do estado. O PL 928/2026 prevê a extinção de 43 fundos de despesas ligados a instituições…",
+"tema": "Política",
+"s": "anunciado",
+"c": [],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:41",
+"t": "Cientistas usam drones com câmeras térmicas para localizar cobras escondidas em florestas com árvores de até 40 metros e registram 20 ocorrências",
+"p": "Encontrar serpentes camufladas entre folhas, galhos e troncos pode ser uma tarefa difícil até para pesquisadores experientes. Na Austrália, cientistas testaram uma tecnologia que promete facilitar esse trabalho: drones equipados com câmeras térmicas. Os equipamentos sobrevoaram áreas de floresta e identificaram 20…",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/cientistas-usam-drones-com-cameras-termicas-para-localizar-cobras-escondidas-em-florestas-com-arvores-de-ate-40-metros-e-registram-20-ocorrencias/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:38",
+"t": "IA desenvolvida pela ArthWind, empresa do ecossistema do PTS, transforma inspeções de pás eólicas e conquista prêmio de inovação",
+"p": "Fotos: Divulgação Tecnologia Millennium foi reconhecida como Melhor Projeto em Inteligência Artificial no Wind O&M Awards 2026; solução reduz em 66% o tempo de inspeção por turbina e acelera decisões de manutenção Uma tecnologia de inteligência artificial (IA) desenvolvida pela ArthWind Technologies, empresa…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/ia-desenvolvida-pela-arthwind-empresa-do-ecossistema-do-pts-transforma-inspecoes-de-pas-eolicas-e-conquista-premio-de-inovacao/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:34",
+"t": "Donetti entrega última Medalha João Ramalho do ano em Santo André",
+"p": "Honraria reconheceu profissionais da segurança pública e cidadãos que contribuem para a proteção da sociedade",
+"tema": "Geral",
+"s": "entregue",
+"c": [
+"João Ramalho",
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373079/donetti-entrega-ultima-medalha-joao-ramalho-do-ano-em-santo-andre",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:31",
+"t": "Homem leva filhos ao Beto Carrero, ouve buzina de caminhão durante show e cai no choro ao lembrar do pai",
+"p": "O que era para ser um passeio em família se transformou em um momento de emoção para o influenciador digital Cristian Losch. Durante uma visita ao Beto Carrero World, em Penha, Santa Catarina, ele se emocionou e caiu no choro ao assistir ao espetáculo Hot Wheels Epic. O motivo, no entanto, não foram as manobras […]",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/homem-leva-filhos-ao-beto-carrero-ouve-buzina-de-caminhao-durante-show-e-cai-no-choro-ao-lembrar-do-pai/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:27",
+"t": "Prefeitura de São Paulo apresenta balanço de R$ 19 bilhões em obras e prevê investimentos de R$ 20,6 bilhões para 2027",
+"p": "A Prefeitura de São Paulo apresentou, neste mês de dezembro, o balanço do Programa Melhoramentos de São Paulo, que reúne 59 grandes empreendimentos de infraestrutura urbana. Com investimentos de aproximadamente R$ 19 bilhões, a iniciativa contempla obras de mobilidade, drenagem e requalificação urbana, com…",
+"tema": "Transporte",
+"s": "anunciado",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/prefeitura-de-sao-paulo-apresenta-balanco-de-r-19-bilhoes-em-obras-e-preve-investimentos-de-r-206-bilhoes-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:17",
+"t": "Apostas de São Bernardo e Mauá faturam na Dupla Sena e Dia de Sorte",
+"p": "No concurso 1366 da Dia de Sorte, um apostador de São Bernardo acertou 6 dezenas e garantiu um prêmio de R$ 7.821,10",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mauá",
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373074/apostas-de-sao-bernardo-e-maua-faturam-na-dupla-sena-e-dia-de-sorte",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:11",
+"t": "Nômade do PCC: foragido do Paraná que aplicou golpes em série é preso em SP",
+"p": "Entre os presos está Davi Barbosa de Lima que, segundo a Polícia Civil, ocupava posição de liderança do PCC no Paraná",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/nomade-do-pcc-foragido-do-parana-que-aplicou-golpes-em-serie-e-preso-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:08",
+"t": "Ciclone se forma nesta quarta e coloca Sul, Sudeste e Centro Oeste em alerta de chuva de 250 mm, vento de 70 km/h e granizo",
+"p": "Um segundo ciclone se forma nesta quarta (9) e o INMET alerta para chuva de até 100 mm por dia, ventos de 70 km/h e granizo no Sul. Os acumulados da semana podem chegar a 250 mm no oeste de RS, SC e PR, com risco de alagamentos e queda de árvores.",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/ciclone-se-forma-nesta-quarta-e-coloca-sul-sudeste-e-centro-oeste-em-alerta-de-chuva-de-250-mm-vento-de-70-km-h-e-granizo/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "12:04",
+"t": "Homem ameaça explodir veículo na Esplanada dos Ministérios e mobiliza forças de segurança; Itamaraty é evacuado",
+"p": "Uma ameaça de explosão mobilizou as forças de segurança do Distrito Federal na manhã desta terça-feira (8), na Esplanada dos Ministérios, em Brasília. Segundo informações apuradas pelo Metrópoles, um homem ameaça explodir um veículo nas proximidades do Palácio do Itamaraty, sede do Ministério das Relações…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/homem-ameaca-explodir-veiculo-na-esplanada-dos-ministerios-e-mobiliza-forcas-de-seguranca-itamaraty-e-evacuado/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:46",
+"t": "Garrafas plásticas e cabeça de boneca: Rio Tietê acumula lixo após vendaval",
+"p": "Resíduos foram flagrados após nível da água abaixar. Região foi atingida por temporais ao longo do final de semana",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/garrafas-plasticas-e-cabeca-de-boneca-rio-tiete-acumula-lixo-apos-vendaval",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:46",
+"t": "Idosa sofre hemorragia após ataque de pitbull e é socorrida pela Polícia Militar em Mirassol",
+"p": "Mulher de 77 anos foi encontrada caída dentro de casa com graves ferimentos nos braços. Policiais precisaram conter o animal para realizar o resgate e estancar a hemorragia. Uma idosa de 77 anos ficou gravemente ferida após ser atacada por um cão da raça pitbull dentro da própria residência, na tarde do último…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Mirassol"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/idosa-sofre-hemorragia-apos-ataque-de-pitbull-e-e-socorrida-pela-policia-militar-em-mirassol/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:42",
+"t": "Nordeste nos Bairros chega ao Indaiá com três dias de shows em Bertioga",
+"p": "Evento terá apresentações musicais gratuitas entre sexta-feira (11) e domingo (13), com programação de artistas regionais e novo endereço no bairro",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/bertioga/nordeste-nos-bairros-chega-ao-indaia-com-tres-dias-de-shows-em-bertioga.html",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:40",
+"t": "Concursos em São Paulo reúnem milhares de vagas e salários de até R$ 12 mil com inscrições abertas em dezembro e oportunidades para 2027",
+"p": "Quem pretende ingressar no serviço público ainda encontra oportunidades com inscrições abertas em dezembro de 2026. Há concursos em diferentes regiões do país, com vagas para níveis fundamental, médio, técnico e superior, além de salários que ultrapassam R$ 12 mil. Em São Paulo, os processos seletivos contemplam…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/concursos-em-sao-paulo-reunem-milhares-de-vagas-e-salarios-de-ate-r-12-mil-com-inscricoes-abertas-em-dezembro-e-oportunidades-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:36",
+"t": "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias",
+"p": "Equipes da Defesa Civil de São Paulo monitoram a evolução das ocorrências nos municípios atingidos por chuvas e ventanias nessa segunda-feira (7). Até as 19h11, mais de 30 alertas foram emitidos para a população. De acordo com o Relatório Técnico-Operacional da Operação El Niño da Defesa Civil, há 2.409 desalojados…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-monitora-prejuizos-causados-por-chuvas-e-ventanias",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:30",
+"t": "Santa Casa de Fernandópolis abre processo seletivo com vagas para diferentes áreas e níveis de escolaridade",
+"p": "A Santa Casa de Fernandópolis divulgou o Edital nº 056/2026, abrindo um novo processo seletivo para a contratação de profissionais em diversas funções administrativas, operacionais e da área da saúde. As inscrições são gratuitas e devem ser realizadas exclusivamente pela internet entre esta terça-feira (8) e a…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/santa-casa-de-fernandopolis-abre-processo-seletivo-com-vagas-para-diferentes-areas-e-niveis-de-escolaridade/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:27",
+"t": "Câmara aprova R$ 3,8 milhões para reforma de praças em Ribeirão",
+"p": "Recurso federal foi liberado pela Câmara em sessão ordinária nesta segunda-feira (7) para requalificação de espaços públicos na cidade",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/camara-aprova-38-milhoes-para-reforma-de-pracas-em-ribeirao/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:25",
+"t": "Saúde de Jales reforça alerta contra a dengue diante do aumento das chuvas e do calor",
+"p": "Com o avanço do período chuvoso e a elevação das temperaturas, a Secretaria Municipal de Saúde de Jales reforçou o alerta à população para intensificar o combate ao mosquito Aedes aegypti, transmissor da dengue, zika e chikungunya. A combinação entre o clima quente e o acúmulo de água acelera o ciclo de reprodução…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Jales"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/saude-de-jales-reforca-alerta-contra-a-dengue-diante-do-aumento-das-chuvas-e-do-calor/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:24",
+"t": "ROMU prende homem por tráfico de drogas durante patrulhamento em Itapeva",
+"p": "Um homem foi preso em flagrante por tráfico de drogas na manhã de domingo (7), em Itapeva. A prisão foi realizada por uma equipe da Ronda Ostensiva Municipal (ROMU), da Guarda Civil Municipal (GCM). De acordo com a corporação, durante patrulhamento preventivo, os agentes tentaram abordar um indivíduo que, ao…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Itapeva"
+],
+"src": "Jornal Ita News",
+"u": "https://jornalitanews.com.br/romu-trafico/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:24",
+"t": "Alunos da rede municipal de Ouroeste visitam Zoológico de São Paulo como prêmio por desempenho escolar",
+"p": "Um grupo de 73 estudantes dos 5º anos da Escola Municipal de Ensino Fundamental (EMEF) Maria Armida de Godoi, em Ouroeste, participou de uma viagem pedagógica ao Zoológico de São Paulo. Acompanhadas por 13 profissionais da educação, as crianças vivenciaram um dia dedicado ao aprendizado prático, ao contato com a…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São Paulo",
+"Ouroeste"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/alunos-da-rede-municipal-de-ouroeste-visitam-zoologico-de-sao-paulo-como-premio-por-desempenho-escolar/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:22",
+"t": "Ditador vivo mais temido do mundo viaja em trem blindado com escritório, sofás cor-de-rosa e estampa de zebra, 15 vagões e duas Mercedes 100% seguras",
+"p": "O líder norte-coreano Kim Jong-un desembarcou em Pequim nesta terça-feira (1º) a bordo de seu tradicional trem blindado verde. Ele faz uma visita de Estado com o transporte que os dirigentes do país utilizam há décadas. A composição garante segurança, conforto e espaço suficiente para toda a comitiva. Além disso, a…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/ditador-vivo-mais-temido-do-mundo-viaja-em-trem-blindado-com-escritorio-sofas-cor-de-rosa/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:21",
+"t": "Prefeitura de Mira Estrela divulga programação oficial das festividades de fim de ano de 2026",
+"p": "A Prefeitura de Mira Estrela divulgou o cronograma oficial das festividades de fim de ano de 2026, marcando o início da temporada natalina no município. A abertura das celebrações ocorreu com a tradicional cerimônia de acendimento das luzes de Natal, dando o pontapé inicial para uma agenda cultural voltada aos…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prefeitura-de-mira-estrela-divulga-programacao-oficial-das-festividades-de-fim-de-ano-de-2026-2/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:21",
+"t": "Natal Iluminado de Registro reúne roteiro de luzes e show de Luiza Possi",
+"p": "Natal Iluminado 2026",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Registro"
+],
+"src": "Prefeitura de Registro",
+"u": "https://registro.sp.gov.br/natal-iluminado-de-registro-reune-roteiro-de-luzes-e-show-de-luiza-possi/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:18",
+"t": "Duas Pontes realiza audiência pública para definir Plano Municipal de Cultura e recursos da Lei Aldir Blanc",
+"p": "A Prefeitura de São João das Duas Pontes, por meio da Secretaria de Esportes, Lazer, Cultura e Turismo, promoveu no último dia 2 de dezembro uma consulta e audiência pública voltada ao setor cultural do município. O encontro foi sediado no Centro Cultural da cidade e reuniu artistas, produtores culturais e…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São João das Duas Pontes"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/duas-pontes-realiza-audiencia-publica-para-definir-plano-municipal-de-cultura-e-recursos-da-lei-aldir-blanc/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:17",
+"t": "Sete escolas municipais de Jales recebem Prêmio Excelência Educacional do Governo de SP",
+"p": "Sete unidades da rede municipal de ensino de Jales foram contempladas com o Prêmio Excelência Educacional, promovido pelo Governo do Estado de São Paulo por meio do Programa Alfabetiza Juntos SP. A honraria reconhece o desempenho das escolas no Sistema de Avaliação de Rendimento Escolar do Estado de São Paulo…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Jales"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/sete-escolas-municipais-de-jales-recebem-premio-excelencia-educacional-do-governo-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:08",
+"t": "O que a Justiça levou em consideração para conceder semiaberto a Robinho",
+"p": "A Justiça de São Paulo autorizou, no domingo, 6 de dezembro de 2026, a progressão do ex-jogador Robinho para o regime semiaberto",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/o-que-a-justica-levou-em-consideracao-para-conceder-semiaberto-a-robinho",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:00",
+"t": "Praça da Independência, em Santos, deve ser entregue até sexta, diz Prefeitura",
+"p": "Raimundo Rosa/PMS A revitalização da Praça da Independência, no Gonzaga, em Santos, chegou a 90% de execução e deve ser concluída até sexta-feira (11).",
+"tema": "Política",
+"s": "entregue",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/praca-da-independencia-em-santos-deve-ser-entregue-ate-sexta-diz-prefeitura/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:00",
+"t": "Navio permanece retido em Santos após Corazul cancelar temporada",
+"p": "Reprodução A embarcação está na região de fundeio do Porto de Santos, no litoral de São Paulo, e foi proibida pela Justiça de deixar o país.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo",
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/porto-e-negocios/navio-permanece-retido-em-santos-apos-corazul-cancelar-temporada/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "11:00",
+"t": "Guarujá conclui obra de R$ 1,7 milhão na ligação entre Pitangueiras e Enseada",
+"p": "Divulgação Intervenção no Morro do Maluf incluiu novo deck, iluminação, bancos, adequações na ciclovia e melhorias de acessibilidade.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Pitangueiras",
+"Guarujá"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/guaruja-conclui-obra-de-r-17-milhao-na-ligacao-entre-pitangueiras-e-enseada/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:55",
+"t": "PTS recebe professor da FIA Business School para palestra gratuita sobre competitividade e rentabilidade empresarial",
+"p": "Encontro em Sorocaba, no dia 9 de dezembro, reunirá empresários e gestores para discutir estratégias comerciais, precificação e geração de resultados; inscrições estão abertas Como aumentar a competitividade, melhorar as margens de lucro e transformar decisões comerciais em resultados financeiros sustentáveis?…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/pts-recebe-professor-da-fia-business-school-para-palestra-gratuita-sobre-competitividade-e-rentabilidade-empresarial/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:53",
+"t": "Seis armadilhas do emagrecimento que devem ficar para trás em 2026",
+"p": "Água com sal, receitas que imitam medicamentos e canetas clandestinas estão entre as práticas perigosas. Médico alerta para os riscos de promessas milagrosas e da perda de peso sem acompanhamento profissional.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/etc/seis-armadilhas-do-emagrecimento-que-devem-ficar-para-tras-em-2026/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:46",
+"t": "Pai e filha ficam feridos após caminhonete capotar em rodovia",
+"p": "Pai e filha foram socorridos na manhã desta terça-feira (8), na rodovia Mário Donegá, entre Dumont e Ribeirão Preto",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/pai-e-filha-ficam-feridos-apos-caminhonete-capotar-em-rodovia/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:45",
+"t": "Dani Alonso e Capitão Augusto preparam anúncio de investimento no HC Famema",
+"p": "Recursos de emendas parlamentares serão destinados à reforma de imóvel e projeto deve beneficiar 62 municípios.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/dani-alonso-e-capitao-augusto-preparam-anuncio-de-investimento-no-hc-famema/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:44",
+"t": "Caminhoneiro é preso com pistola carregada na Rodovia Washington Luís",
+"p": "Um caminhoneiro foi preso em flagrante na noite desta segunda-feira (7) durante uma ação de fiscalização realizada por equipes do Tático Ostensivo Rodoviário (TOR) na Rodovia Washington Luís (SP-310), no trecho pertencente ao município de Uchoa, a cerca de 31 quilômetros de São José do Rio Preto. O motorista…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Uchoa"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/caminhoneiro-e-preso-com-pistola-carregada-na-rodovia-washington-luis/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:44",
+"t": "Motorista que gravou queda de helicóptero diz que parou para filmar por curiosidade",
+"p": "A queda de um helicóptero com três pessoas a bordo assustou moradores e motoristas na tarde deste domingo (6) na Estrada Vicinal Rosa Panerari Lolli, via que conecta os municípios de Gabriel Monteiro e Bilac, na região de Araçatuba. A aeronave realizava serviços técnicos de manutenção na rede elétrica quando…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Gabriel Monteiro",
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/motorista-que-gravou-queda-de-helicoptero-diz-que-parou-para-filmar-por-curiosidade/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:44",
+"t": "Chuva forte provoca desabamento de muro e faz represas transbordarem na região",
+"p": "As fortes chuvas registradas na segunda-feira (7) provocaram transtornos em Cedral e em outros municípios da região de São José do Rio Preto. Em Cedral, o muro de um imóvel desabou sobre um veículo, enquanto no bairro Estância Trevo a força da enxurrada arrastou parte do asfalto e abriu crateras nas vias. Apesar…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Cedral"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/chuva-forte-provoca-desabamento-de-muro-e-faz-represas-transbordarem-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:43",
+"t": "MPSP estabelece recomendações ambientais para data centers até janeiro",
+"p": "O Ministério Público do Estado de São Paulo (MPSP) deve definir, até janeiro, um conjunto de recomendações ambientais para orientar a implantação de data centers no estado.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:36",
+"t": "Especialista avalia ataques hackers e risco de uma possível pandemia cibernética",
+"p": "Professor da Universidade de Mogi das Cruzes (UMC) analisa como a interdependência tecnológica, os avanços da inteligência artificial e a concentração de serviços digitais ampliam o perigo de falhas sistêmicas em escala global",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/acao-em-rede/especialista-avalia-ataques-hackers-e-risco-de-uma-possivel-pandemia-cibernetica/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:34",
+"t": "Obituário | Falecimentos registrados nesta terça-feira (8/12) em Marília e região",
+"p": "Falecimentos registrados em Marília e região Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta terça-feira, dia 8 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-terca-feira-8-12-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:28",
+"t": "Natal Encantado terá Papai Noel e música no Emissário de Santos",
+"p": "Evento será realizado nos dias 12 e 13 de dezembro, com programação gratuita, atrações musicais, produtos artesanais e atividades para toda a família",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/etc/natal-encantado-tera-papai-noel-e-musica-no-emissario-de-santos/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:26",
+"t": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
+"p": "O Projeto Mais Médicos Especialistas (PMM-E) bateu a marca de 2.036 profissionais em atuação em 730 estabelecimentos do SUS localizadas em regiões historicamente desassistidas em 425 municípios dos 26 estados mais o Distrito Federal.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/vida/sus-mais-medicos-especialistas-supera-meta-e-chega-a-2-036-contratos/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:13",
+"t": "Caminhoneiro é preso com pistola municiada na Washington Luís",
+"p": "Um caminhoneiro foi preso na noite desta segunda-feira (7/12) durante uma fiscalização do Tático Ostensivo Rodoviário (TOR), na Rodovia Washington Luís (SP-310), em Uchoa, a 31 km de Rio Preto. Ele transportava uma pistola calibre .380, municiada com 15 cartuchos, sem autorização para o porte. A abordagem ocorreu…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Uchoa",
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/caminhoneiro-e-preso-com-pistola-municiada-na-washington-luis/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:13",
+"t": "Chuva cancela etapa final, e patinadora de Rio Preto deve ser campeã paulista",
+"p": "A patinadora de Rio Preto, Joana Caroline Tavares Melo, de 13 anos, deve conquistar o título paulista de Roller Freestyle em 2026. A terceira e última etapa do circuito, marcada para domingo (6/12), em Guarulhos, foi cancelada por causa da chuva. A classificação será definida pela soma dos pontos das duas etapas…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Guarulhos",
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/chuva-cancela-etapa-final-e-patinadora-de-rio-preto-deve-ser-campea-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:12",
+"t": "GCM apreende mais de 4 mil porções de drogas e identifica quatro ‘casas-bomba’ em Itaquá",
+"p": "Operações entre quinta-feira (3) e domingo (6) também resultaram na apreensão de um revólver, no recolhimento de cinco veículos e na prisão de dois suspeitos de aplicar golpes pela internet",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Itaquaquecetuba"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/gcm-apreende-mais-de-4-mil-porcoes-de-drogas-e-identifica-quatro-casas-bomba-em-itaqua/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:02",
+"t": "Ponto de ônibus é atingido por deslizamento após chuvas",
+"p": "Abrigo no Jardim do Lago II foi atingido após as chuvas; Prefeitura e Emdec vão vistoriar o local para avaliar os danos",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/ponto-de-onibus-e-atingido-por-terra-apos-chuvas-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:02",
+"t": "Governo amplia renegociação de dívida rural; entenda",
+"p": "Norma inclui produtores afetados por eventos climáticos extremos",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/governo-amplia-renegociacao-de-divida-rural-entenda/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:00",
+"t": "Defesa Civil alerta para chuva de até 65 mm na Baixada Santista até quinta",
+"p": "Divulgação A Defesa Civil de São Paulo alerta para a previsão de chuva entre esta terça-feira (8) e quinta-feira (10) em diferentes regiões paulistas.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/defesa-civil-alerta-para-chuva-de-ate-65-mm-na-baixada-santista-ate-quinta/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "10:00",
+"t": "Edifício em SV pode ser desocupado após nova cratera: ‘400 vidas em risco’",
+"p": "Santa Cecília TV A Defesa Civil de São Vicente admitiu a possibilidade de desocupação do Edifício Solaris, na Vila Valença, após uma nova vistoria.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/edificio-em-sv-pode-ser-desocupado-apos-nova-cratera-400-vidas-em-risco/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:58",
+"t": "Editorial: Emendas impositivas em Mogi, uma decisão que exige clareza sobre origem dos recursos e fiscalização",
+"p": "A partir de agora, os 23 vereadores de Mogi poderão indicar destinação de recursos e a Prefeitura será obrigada a executá-los",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/mogi/editorial-emendas-impositivas-em-mogi-uma-decisao-que-exige-clareza-sobre-origem-dos-recursos-e-fiscalizacao/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:55",
+"t": "Governo britânico barra menores de 16 em redes sociais e exige checagem de idade",
+"p": "Foto: Depositphotos Nova legislação entra em vigor em maio de 2027, prevê restrições a plataformas com feeds infinitos e estabelece fundo milionário para fiscalização",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/noticias/governo-britanico-barra-menores-redes-sociais-checagem-idade/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:49",
+"t": "Chuva cancela etapa final, e patinadora de Rio Preto deve ser campeã paulista",
+"p": "Joana Caroline Tavares Melo lidera a classificação após duas etapas; resultado será confirmado com a soma dos pontos",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/chuva-cancela-etapa-final-e-patinadora-de-rio-preto-deve-ser-campea-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:44",
+"t": "Mulher é investigada por furto de botijões de gás após desavença em Jafa",
+"p": "Polícia Militar recuperou um dos objetos subtraídos, avaliado em aproximadamente R$ 435.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/mulher-e-investigada-por-furto-de-botijoes-de-gas-apos-desavenca-em-jafa/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:43",
+"t": "Equipe da GCM de Guarujá captura foragido da justiça por envolvimento no sequestro de um casal",
+"p": "O homem procurado foi um dos envolvidos no sequestro de um casal, no dia 20 de novembro, onde um carro havia sido roubado e os ocupantes do veículo foram feitos reféns",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/equipe-da-gcm-de-guaruja-captura-foragido-da-justica-por-envolvimento-no-sequestro-de-um-casal/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:38",
+"t": "Juventus apresenta propostas para retomar obra em estádio tombado",
+"p": "Obras no estádio do Juventus, na Rua Javari, estão embargadas desde novembro. Clube cita participação no Paulista para seguir com obras",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/lona-degraus-e-restauro-juventus-apresenta-opcoes-para-obra-em-estadio",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:34",
+"t": "Previsão do tempo em Santos aponta queda na chuva e calor nesta semana",
+"p": "Instabilidades diminuem a partir desta terça-feira (8) na Baixada Santista, enquanto a maré segue sem alertas pelos próximos três dias",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/santos/previsao-do-tempo-em-santos-aponta-queda-na-chuva-e-calor-nesta-semana.html",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:28",
+"t": "São Paulo sedia edição de 10 anos do Festival Revita Prates",
+"p": "Pioneiro, o Festival Revita Prates , que coloca a arte, a cultura e a sensação de pertencimento a serviço da proteção à saúde mental, chega este ano à décima edição. As atividades são gratuitas e ocorrem na próxima sexta-feira (11), no Complexo Prates, em São Paulo. A primeira atividade é de zeladoria e urbanismo,…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sao-paulo-sedia-edicao-de-10-anos-do-festival-revita-prates",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:18",
+"t": "Furto em ônibus deixa idosa sem documentos e cartões em Marília",
+"p": "Fachada CPJ - Maycon Oliveira/Marília Notícia Vítima de 63 anos teve documentos pessoais, dinheiro e cartões levados durante viagem em coletivo.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/furto-em-onibus-deixa-idosa-sem-documentos-e-cartoes-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:13",
+"t": "Unimar reúne alunos do ensino médio de Marília e região em evento científico",
+"p": "Terceira edição do Inova Ciência contou com a apresentação de pesquisas desenvolvidas por estudantes das redes pública e privada.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/unimar-reune-alunos-do-ensino-medio-de-marilia-e-regiao-em-evento-cientifico/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:08",
+"t": "Pai é preso por atirar contra as filhas durante discussão familiar",
+"p": "Pai atirou na direção das filhas de 22 e 27 anos, atingindo uma delas de raspão; ele foi preso e jovem ferida foi encaminhada a um hospital",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pai-e-preso-por-atirar-contra-as-filhas-durante-discussao-familiar",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:05",
+"t": "Chuvas deixam mais de 300 desabrigados em 13 cidades",
+"p": "Levantamento aponta desabrigados e desalojados; Tarcísio visita Capivari nesta terça-feira (8) após as chuvas.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/chuvas-mais-de-300-desabrigados-em-13-cidades/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "09:00",
+"t": "Festival da Meritocracia é destaque na EE Prof. Oswaldina Santos, em Apiaí",
+"p": "A Escola Estadual Prof. Oswaldina Santos, localizada no Distrito de Lageado, em Apiaí (SP), realizou, no dia 28 de novembro, o Festival da Meritocracia, marcado por momentos de emoção, reconhecimento e celebração. O evento contou com a entrega de certificados e medalhas aos estudantes que se destacaram pelo…",
+"tema": "Educação",
+"s": "entregue",
+"c": [
+"Apiaí"
+],
+"src": "Jornal Ita News",
+"u": "https://jornalitanews.com.br/festival-meritocracia-apiai/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "08:50",
+"t": "Acusado de provocar morte de gata atacada por cães é preso em Marília",
+"p": "Crime no Jardim Parati foi registrado por câmeras de segurança, fundamentais para identificação do autor.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/acusado-de-provocar-morte-de-gata-atacada-por-caes-e-preso-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "08:44",
+"t": "Jundiaí segue sob alerta de tempestade nesta terça-feira (8); veja a previsão até sábado",
+"p": "Foto: Prefeitura de Jundiaí Previsão indica temperaturas de até 28°C, pancadas de chuva e possibilidade de granizo; quarta-feira (9) deve ser de maior atenção.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/alerta-tempestade-jundiai-8-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "08:36",
+"t": "Shopping traz encontros musicais na programação de Natal",
+"p": "Shopping de Ribeirão Preto promove encontros musicais de Natal no domingo (13) e na terça (15), com entrada gratuita",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/shopping-traz-encontros-musicais-na-programacao-de-natal/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "07:58",
+"t": "Adolescente de 16 anos é baleado na boca em Rio Preto",
+"p": "Vítima ficou com projétil alojado na boca e foi internada no Hospital de Base",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/adolescente-de-16-anos-e-baleado-na-boca-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "07:52",
+"t": "Temporais ainda podem atingir o interior de SP nesta terça",
+"p": "Campinas tem previsão de máxima de 27 °C; chuvas devem persistir até quarta-feira (9), com risco de raios e ventos",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/temporais-ainda-podem-atingir-o-interior-de-sp-nesta-terca/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "07:50",
+"t": "Dia da Padroeira: veja programação de missas em Campinas",
+"p": "Celebrações em homenagem a Nossa Senhora da Conceição terão quatro missas na Catedral Metropolitana e procissão",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/dia-da-padroeira-veja-programacao-de-missas-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "07:43",
+"t": "Prefeitura cria grupo de estudo para instalação de teleféricos em SP",
+"p": "Estudos terão como prioridade a Brasilândia, na zona norte de SP, mas também devem contemplar projetos para a região do Jabaquara",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-cria-grupo-de-estudo-para-implantacao-de-telefericos-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "07:00",
+"t": "Inmet mantém alerta de chuva, ventos fortes e granizo na região",
+"p": "Previsão indica acumulados de chuva superiores a 90 milímetros até sexta-feira (11), com possibilidade de novos temporais em áreas de SP",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-mantem-alerta-de-chuva-ventos-fortes-e-granizo-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-08",
+"h": "02:30",
+"t": "Morte, falta de luz e desabamentos: chuva deixa caos espalhado por SP",
+"p": "Devido às fortes chuvas, uma mulher foi encontrada morta no interior, centenas de árvores caíram e parte de uma casa desabou na Grande SP",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/morte-falta-de-luz-e-desabamentos-chuva-deixa-caos-espalhado-por-sp",
+"auto": true
+},
 {
 "d": "2026-12-08",
 "h": "00:02",
@@ -54270,1187 +55375,6 @@
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/operacao-da-policia-civil-prende-tres-suspeitos-de-roubar-motos-de-luxo/",
 "auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:48",
-"t": "Vinicius autoriza obras de R$ 10,7 milhões na avenida Yusaburo Sasazaki",
-"p": "Prefeitura autorizou procedimentos para execução das melhorias no Distrito Industrial Santo Barion, na zona norte de Marília.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/vinicius-autoriza-obras-de-r-107-milhoes-na-avenida-yusaburo-sasazaki/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:48",
-"t": "Seduc-SP abre concurso com 5.000 vagas efetivas para professores e processo para temporários",
-"p": "A Secretaria da Educação do Estado de São Paulo (Seduc-SP) publicou nesta quinta-feira (19), no Diário Oficial do Estado, o edital do novo concurso público para contratar 5.000 professores efetivos do Ensino Fundamental e do Ensino Médio. As inscrições começam às 16h do dia 26 de novembro de 2026 e seguem abertas…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/seduc-sp-abre-concurso-com-5-000-vagas-efetivas-para-professores-e-processo-para-temporarios/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:40",
-"t": "Ex-candidato a vereador preso por suspeita de matar namorada defendia combate às desigualdades e incentivo ao skate em Taboão da Serra",
-"p": "O ex-candidato a vereador Marcelo Cunha Massari, de 51 anos, foi preso em flagrante na quarta-feira (18/11). Suspeito de envolvimento na morte da namorada, Bianca Karolayne Garbo, de 25, apresentou-se aos eleitores de Taboão da Serra, em 2024, como defensor do combate às desigualdades sociais e também de…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Taboão da Serra"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/ex-candidato-a-vereador-preso-por-suspeita-de-matar-namorada-defendia-combate-as-desigualdades-e-incentivo-ao-skate-em-taboao-da-serra/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:37",
-"t": "Mega-Sena sorteia prêmio acumulado de R$ 40 milhões nesta quinta-feira (19)",
-"p": "Apostas para o concurso 3.088 podem ser feitas até as 20h; sorteio ocorre a partir das 21h, em São Paulo",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369660/mega-sena-sorteia-premio-acumulado-de-rs-40-milhoes-nesta-quinta-feira-19-",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:35",
-"t": "Confira a previsão do tempo para Marília nesta quinta-feira (19/11)",
-"p": "Dia terá elevação das temperaturas, queda da umidade e aumento da probabilidade de chuva; veja a previsão.",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-nesta-quinta-feira-19-11/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:32",
-"t": "Lula assina decreto que regulamenta jornada 5×2 nesta quinta-feira",
-"p": "Documento estabelece o início da implementação da nova escala em 16 de dezembro; presidente também sugeriu ajustes no decreto",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/lula-assina-decreto-que-regulamenta-jornada-5x2-nesta-quinta-feira/",
-"auto": true,
-"org": "Prefeitura"
-},
-{
-"d": "2026-11-19",
-"h": "09:32",
-"t": "20 de novembro: confira o Abre e Fecha da Prefeitura no feriado nacional de Consciência Negra",
-"p": "Foto: Prefeitura de Jundiaí Serviços administrativos e unidades de saúde terão alterações no atendimento nesta sexta-feira (20); parques, centros esportivos e coleta de lixo funcionam normalmente",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/abre-e-fecha-jundiai-feriado-consciencia-negra-2026/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:32",
-"t": "Jundiaí tem maior acumulado de chuva do estado de SP em período de 12 horas",
-"p": "Foto: Prefeitura de Jundiaí Temporal atingiu a cidade na tarde de quarta-feira (18), provocando alagamentos, quedas de árvores e problemas em semáforos; Defesa Civil não registrou vítimas.",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-tem-maior-acumulado-de-chuva-do-estado-de-sp-em-periodo-de-12-horas/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:32",
-"t": "Confira as ofertas de emprego no PAT Marília nesta quinta-feira (19/11)",
-"p": "Seleção contempla diferentes níveis de escolaridade e experiência, com oportunidades nos setores industrial, comercial e de serviços.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/confira-as-ofertas-de-emprego-no-pat-marilia-nesta-quinta-feira-19-11/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:30",
-"t": "13º salário pode render mais em 2026 com nova regra do Imposto de Renda, mas nem todos os trabalhadores terão o mesmo benefício",
-"p": "O pagamento do 13º salário de 2026 está se aproximando e milhões de trabalhadores poderão receber um valor líquido maior neste ano. Isso porque a nova regra do Imposto de Renda (IR) ampliou a faixa de isenção e reduziu a cobrança para parte dos contribuintes. Nova regra muda isenção A mudança beneficia…",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/13o-salario-pode-render-mais-em-2026-com-nova-regra-do-imposto-de-renda-mas-nem-todos-os-trabalhadores-terao-o-mesmo-beneficio/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:28",
-"t": "Motociclista morre em acidente com ônibus em Ribeirão Preto",
-"p": "Acidente aconteceu na noite desta quarta-feira (18), no Paulo Gomes Romeo; motociclista morreu no local do acidente",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motociclista-morre-em-acidente-com-onibus-em-ribeirao-preto/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:15",
-"t": "Homem invade e depreda UBS Ferrazópolis, em São Bernardo",
-"p": "O homem foi identificado pela Polícia Militar e encaminhado ao 1º DP (Distrito Policial) do município",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369654/homem-invade-e-depreda-ubs-ferrazopolis-em-sao-bernardo",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:15",
-"t": "Cinema público à beira-mar no litoral entra na reta final das obras de modernização e tem previsão de reabertura",
-"p": "O Cine Arte Posto 4, considerado o único cinema público, fixo e permanente à beira-mar do Brasil, segue com suas obras de revitalização avançando em Santos. Com um investimento de R$ 286 mil, viabilizado por meio do Orçamento Participativo 2025, os serviços começaram em agosto. Entre as melhorias estão novas…",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/tradicional-cinema-a-beira-mar-do-litoral-avanca-as-obras-e-tem-previsao-de-reabertura/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "09:00",
-"t": "Justiça de Jales condena homem a regime fechado por arrombar casa da tia e furtar roupas de grife em Santa Albertina",
-"p": "A 2ª Vara Criminal da Comarca de Jales condenou Evandro Aparecido Garcia à pena de três anos de reclusão, em regime inicial fechado, além do pagamento de 15 dias-multa, pelo crime de furto qualificado pelo rompimento de obstáculo. Na mesma sentença, assinada pelo juiz Fabrício Augusto Dias nesta terça-feira (17), o…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Santa Albertina",
-"Jales"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-jales-condena-homem-a-regime-fechado-por-arrombar-casa-da-tia-e-furtar-roupas-de-grife-em-santa-albertina/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:58",
-"t": "Polícia descobre central clandestina com chips falsificados usados em golpes em Santa Isabel",
-"p": "Um homem, apontado como responsável pelo local, foi preso durante a operação; estrutura contava com milhares de chips e 700 mini modems 4G, segundo a polícia",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Santa Isabel"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/alto-tiete/policia-descobre-central-clandestina-com-chips-falsificados-usados-em-golpes-em-santa-isabel/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:57",
-"t": "Prefeitura de Sorocaba oferece gratuitamente sorvete a passageiros do transporte coletivo",
-"p": "Fotos: Michelle Alves/Secom A Prefeitura de Sorocaba está disponibilizando, desde quarta-feira (18), sempre das 12h às 14h, sorvete gratuito aos usuários da Linha 101 (Rodoviária/Praça Nove de Julho) do transporte coletivo, no Ônibus Cremosão. A ação foi viabilizada em parceria com a iniciativa privada, por meio de…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-oferece-gratuitamente-sorvete-a-passageiros-do-transporte-coletivo/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:56",
-"t": "Justiça de Jales condena jovem por desviar R$ 12,2 mil de cartões da própria avó para apostar em cassinos virtuais",
-"p": "A 2ª Vara Criminal da Comarca de Jales condenou Lucas Eduardo Modolo Ventramelli à pena de três anos e quatro meses de reclusão, em regime inicial aberto, além do pagamento de 16 dias-multa e indenização mínima de R$ 12.279,35 à vítima, pelo crime de furto qualificado mediante fraude em continuidade delitiva. A…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Jales"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-jales-condena-jovem-por-desviar-r-122-mil-de-cartoes-da-propria-avo-para-apostar-em-cassinos-virtuais/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:54",
-"t": "Justiça de Paulo de Faria condena homem a regime semiaberto por furto de peças de irrigação avaliadas em R$ 18,4 mil",
-"p": "A Vara Única da Comarca de Paulo de Faria condenou Ailton da Cruz Menezes à pena de dois anos e quatro meses de reclusão, em regime inicial semiaberto, além do pagamento de 11 dias-multa, pelo crime de furto qualificado mediante concurso de pessoas. A sentença, assinada pelo juiz Luan Casagrande e disponibilizada…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Paulo de Faria"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-paulo-de-faria-condena-homem-a-regime-semiaberto-por-furto-de-pecas-de-irrigacao-avaliadas-em-r-184-mil/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:51",
-"t": "Justiça de Rio Preto condena homem por furto de celular na Vila Imperial",
-"p": "A 4ª Vara Criminal da Comarca de São José do Rio Preto condenou Igor Emanuel de Paiva à pena de um ano de reclusão, em regime inicial aberto, e ao pagamento de 10 dias-multa pelo crime de furto simples. A sentença, assinada pelo juiz Lucas Eduardo Steinle Camargo e disponibilizada nesta segunda-feira (16),…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-rio-preto-condena-homem-por-furto-de-celular-na-vila-imperial/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:51",
-"t": "Idoso é preso por posse ilegal de arma após ser flagrado com objetos furtados de barcaça em Aparecida d’Oeste",
-"p": "Um homem de 66 anos foi preso pela Polícia Militar em Aparecida d’Oeste após os agentes localizarem uma espingarda irregular e materiais furtados em sua residência. A ocorrência teve início quando a equipe foi acionada via telefone 190 para atender a um relato de furto registrado na área de lazer do município, na…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Aparecida d'Oeste",
-"Aparecida"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/idoso-e-preso-por-posse-ilegal-de-arma-apos-ser-flagrado-com-objetos-furtados-de-barcaca-em-aparecida-doeste/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:50",
-"t": "Justiça de Rio Preto condena homem a prestação de serviços por tentativa de furto de carro com chave micha",
-"p": "A 1ª Vara Criminal da Comarca de São José do Rio Preto condenou Alex Dias Oliveira à pena de um ano de reclusão, em regime inicial aberto, e ao pagamento de cinco dias-multa por tentativa de furto qualificado pelo emprego de chave falsa. A decisão, proferida pela juíza Luciana Cassiano Zamperlini Cochito nesta…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-rio-preto-condena-homem-a-prestacao-de-servicos-por-tentativa-de-furto-de-carro-com-chave-micha/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:48",
-"t": "Justiça de Mirassol condena tatuador por furto noturno de TV e objetos em residência",
-"p": "A 2ª Vara da Comarca de Mirassol condenou o tatuador Dhiego Rodrigues Gonzales a um ano e quatro meses de reclusão, em regime inicial aberto, além do pagamento de 13 dias-multa e indenização mínima de um salário mínimo à vítima, pelo crime de furto praticado durante o repouso noturno. A sentença, assinada pelo juiz…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Mirassol"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-mirassol-condena-tatuador-por-furto-noturno-de-tv-e-objetos-em-residencia/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:46",
-"t": "Justiça de Rio Preto condena homem por receptação de carro furtado em Adolfo",
-"p": "A 1ª Vara Criminal da Comarca de São José do Rio Preto condenou Henrique Nivaldo Martins da Silva à pena de um ano e dois meses de reclusão, em regime inicial semiaberto, além do pagamento de 11 dias-multa, pelo crime de receptação. A sentença, proferida em audiência virtual pela juíza Luciana Cassiano Zamperlini…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto",
-"Adolfo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-rio-preto-condena-homem-por-receptacao-de-carro-furtado-em-adolfo/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:43",
-"t": "Yahoo Mail reduz espaço gratuito para 15 GB no Brasil e avisa que contas deixarão de enviar e receber novos e-mails assim que a caixa de entrada lotar",
-"p": "Print de tela mostrando a mudança no armazenamento do serviço, que ainda tem muitos usuários no país. O Yahoo Mail reduziu o armazenamento gratuito para 15 GB e, ao atingir o limite, a conta deixa de enviar e receber e-mails. As mensagens devolvidas no período não chegam, mesmo após a liberação de espaço.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/noticias/yahoo-mail-reduz-espaco-gratuito-para-15-gb-no-brasil-e-avisa-que-contas-deixarao-de-enviar-e-receber-novos-e-mails-assim-que-a-caixa-de-entrada-lotar/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:41",
-"t": "Caminhão tomba e causa interdição em rodovia de Ribeirão Preto",
-"p": "Caminhão tombou na madrugada desta quinta (19), na rodovia Mário Donegá",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/caminhao-tomba-e-causa-interdicao-em-rodovia-de-ribeirao-preto/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:40",
-"t": "Lotofácil 3833: apostador transforma R$ 3,50 em fortuna de R$ 4,1 milhões com acerto dos 15 números",
-"p": "Uma aposta simples de apenas R$ 3,50 garantiu um prêmio de mais de R$ 4,1 milhões a um jogador de Araucária, no Paraná. O bilhete acertou sozinho as 15 dezenas do concurso 3833 da Lotofácil, sorteado na noite de quarta-feira (18/11), pela Caixa Econômica Federal. Com o resultado, o apostador vai receber exatamente…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/lotofacil-3833-apostador-transforma-r-350-em-fortuna-de-r-41-milhoes-com-acerto-dos-15-numeros/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:35",
-"t": "Em sua 55ª edição, e pouco após completar cinco anos de existência, Mutirão de Empregos chega ao Shopping Cidade Sorocaba.",
-"p": "Em 2021, o Mutirão de Empregos foi lançado pela Prefeitura de Sorocaba para facilitar o contato entre as pessoas em busca de uma oportunidade de trabalho e as empresas que necessitavam completar seus quadros profissionais. Cinco anos depois, o evento chega à sua 55ª edição, de casa nova, para facilitar ainda mais o…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/em-sua-55a-edicao-e-pouco-apos-completar-cinco-anos-de-existencia-mutirao-de-empregos-chega-ao-shopping-cidade-sorocaba/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:30",
-"t": "Troca de tiros bloqueia Marginal Pinheiros, deixa dois mortos e assusta passageiros de trem em SP",
-"p": "Uma ocorrência policial terminou com dois homens mortos na noite desta quarta-feira (18/11), na Marginal Pinheiros, zona oeste de São Paulo. Os dois eram suspeitos de participar de uma série de roubos a farmácias. A ação envolveu policiais da Companhia de Ações Especiais de Polícia (Caep) Oeste. Durante a…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/policia/troca-de-tiros-bloqueia-marginal-pinheiros-deixa-dois-mortos-e-assusta-passageiros-de-trem-em-sp/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:26",
-"t": "Entenda por que prefeito de Aparecida, Zé Louquinho, foi afastado do cargo",
-"p": "Zé Louquinho (PL) foi afastado nessa quarta-feira (18/11) do cargo de prefeito de Aparecida por determinação da Justiça de São Paulo",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Aparecida",
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/entenda-por-que-prefeito-de-aparecida-ze-louquinho-foi-afastado-do-cargo",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:22",
-"t": "SP lidera ranking histórico da Mega da Virada e tem 33 apostas que já conquistaram prêmio milionário",
-"p": "São Paulo é o Estado com mais apostas vencedoras da Mega da Virada desde a criação do concurso especial, em 2009. Ao longo das edições, diferentes municípios paulistas já tiveram jogos que acertaram as seis dezenas e dividiram o prêmio milionário. A capital paulista aparece como o principal destaque. Segundo…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/sp-lidera-ranking-historico-da-mega-da-virada-e-tem-33-apostas-que-ja-conquistaram-premio-milionario/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:19",
-"t": "Passageira de carro morre ao ser atingida por peça de caminhão na Dutra",
-"p": "Segundo a Polícia Rodoviária Federal, mulher de 34 anos foi atingida por uma lona de freio de um caminhão. O acidente aconteceu no interior",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/passageira-de-carro-morre-ao-ser-atingida-por-peca-de-caminhao-na-dutra",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:05",
-"t": "Concurso do São Sebastião Prev terá provas neste domingo (22) em quatro escolas",
-"p": "Provas serão aplicadas em quatro escolas municipais e estaduais, com horários divididos entre manhã e tarde, conforme o cargo",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"São Sebastião"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/saosebastiao/concurso-do-sao-sebastiao-prev-tera-provas-neste-domingo-22-em-quatro-escolas.html",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:02",
-"t": "Obras do Anel Viário de Fernandópolis começam com instalação de placa e preparação de canteiro",
-"p": "A empresa vencedora da licitação já deu início aos primeiros trabalhos para a construção do Anel Viário de Fernandópolis. A placa indicativa da obra já foi afixada no local, marcando a etapa inicial após a emissão da ordem de serviço no fim de outubro de 2026, que autorizou a mobilização assim que encerradas as…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/obras-do-anel-viario-de-fernandopolis-comecam-com-instalacao-de-placa-e-preparacao-de-canteiro/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:00",
-"t": "Véspera de feriado tem calor de 32°C, pancadas de chuva e trovoadas em São Paulo",
-"p": "A previsão do tempo em São Paulo nesta quinta-feira (19/11) indica um dia de calor, com máxima de 32°C e possibilidade de pancadas de chuva acompanhadas de trovoadas. Segundo a previsão, os termômetros devem registrar mínima de 19°C. O sol aparece entre nuvens, mas a chuva pode ocorrer em diferentes períodos do…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/vespera-de-feriado-tem-calor-de-32c-pancadas-de-chuva-e-trovoadas-em-sao-paulo/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:00",
-"t": "Campinas tem alerta da Defesa Civil para temporais nesta quinta-feira; veja previsão completa",
-"p": "Combinação de calor e umidade favorece a formação de nuvens carregadas; região está entre as áreas do estado com previsão dos maiores volumes de chuva",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tem-alerta-da-defesa-civil-para-temporais-nesta-quinta-feira/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:00",
-"t": "Consciência Negra: veja o que abre e fecha em Campinas no feriado",
-"p": "Feriado da Consciência Negra altera o funcionamento de órgãos e serviços da Prefeitura, com alguns atendimentos suspensos e outros mantidos em esquema especial",
-"tema": "Política",
-"s": "alerta",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/consciencia-negra-veja-o-que-abre-e-fecha-em-campinas-no-feriado/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "08:00",
-"t": "Região de Campinas receberá 57 doses da vacina contra a mpox; veja quem pode se vacinar",
-"p": "Governo de São Paulo recebeu mil novas doses do Ministério da Saúde; distribuição aos grupos de Vigilância Epidemiológica começa na segunda-feira (23)",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/saude/regiao-de-campinas-recebera-57-doses-da-vacina-contra-a-mpox-veja-quem-pode-se-vacinar/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "07:55",
-"t": "Homem é preso suspeito de agredir a mãe e a irmã em Rinópolis",
-"p": "Um homem, de 36 anos, foi preso suspeito de agredir a irmã, de 24 anos, e na mãe, de 59, em Rinópolis (SP), na madrugada de terça-feira (17). Conforme a Polícia Civil, o suspeito já apresentava comportamento agressivo e alterado, e começou a fazer ofensas verbais às vítimas. Durante a discussão, o homem passou a […]",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Rinópolis"
-],
-"src": "Portal Regional (Dracena)",
-"u": "https://portalregional.net.br/2026/11/homem-e-preso-suspeito-de-agredir-a-mae-e-a-irma-em-rinopolis/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "07:53",
-"t": "Investigação aponta que rompimentos em propriedades rurais contribuíram para lama em represa de Martinópolis",
-"p": "Uma investigação conduzida por órgãos ambientais e técnicos identificou o rompimento de estruturas de contenção e o transporte de solo em três propriedades rurais localizadas na divisa entre Martinópolis e Rancharia (SP), fatores que podem ter agravado o assoreamento da Represa Laranja Doce. Nesta quarta-feira…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Martinópolis",
-"Rancharia"
-],
-"src": "Portal Regional (Dracena)",
-"u": "https://portalregional.net.br/2026/11/investigacao-aponta-que-rompimentos-em-propriedades-rurais-contribuiram-para-lama-em-represa-de-martinopolis/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "07:48",
-"t": "Rodovia Floriano Rodrigues Pinheiro tem tráfego normal na manhã desta quinta (19)",
-"p": "Tráfego segue regular nos dois sentidos entre Taubaté e Campos do Jordão, com atenção para possibilidade de neblina no trecho de serra da rodovia",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Campos do Jordão",
-"Taubaté"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/sp-123-floriano-rodrigues-pinheiro/rodovia-floriano-rodrigues-pinheiro-tem-trafego-normal-na-manha-desta-quinta-19.html",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "07:36",
-"t": "Diante da previsão de El Niño, Mongaguá capacita agentes e reforça ações preventivas contra chuvas intensas",
-"p": "A Prefeitura de Mongaguá intensificou as ações preventivas e operacionais para enfrentar o pico de um El Niño de intensidade muito forte entre esta primavera e o verão. Durante os dias 12 e 13 de novembro, o gestor da Defesa Civil Municipal, Coronel PM Argeo Rodrigues, e o engenheiro Marcelo Castela participaram de…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Mongaguá"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/diante-da-previsao-de-el-nino-mongagua-capacita-agentes-e-reforca-acoes-preventivas-contra-chuvas-intensas/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "07:02",
-"t": "Mega-Sena sorteia prêmio de R$ 40 milhões nesta quinta-feira",
-"p": "A Mega-Sena sorteia nesta quinta-feira (19) prêmio estimado em R$ 40 milhões. As seis dezenas do concurso 3.088 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até às 20h (horário de Brasília) em casas lotéricas credenciadas pela Caixa em todo o…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Agência Brasil",
-"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-40-milhoes-nesta-quinta-feira",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "07:00",
-"t": "Inmet emite alerta de tempestade e granizo para esta quinta-feira; veja as cidades",
-"p": "Alerta do Inmet abrange diversas regiões do interior paulista e prevê chuva de até 50 milímetros por dia, ventos de até 60 km/h e possibilidade de queda de granizo",
-"tema": "Meio ambiente",
-"s": "anunciado",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-emite-alerta-de-tempestade-e-granizo-para-esta-quinta-feira-veja-as-cidades/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:42",
-"t": "Troca de tiros na Marginal Pinheiros: polícia mata 2 suspeitos de roubos",
-"p": "Dupla fugiu por cerca de 5 quilômetros e trocou tiros com policiais da Companhia de Ações Especiais da Polícia (Caep) na Marginal Pinheiro",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/troca-de-tiros-na-marginal-pinheiros-policia-mata-2-suspeitos-de-roubos",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:31",
-"t": "Obituário | Falecimentos registrados nesta quinta-feira (19/11) em Marília e região",
-"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta quinta-feira, dia 19 de novembro.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-quinta-feira-19-11-em-marilia-e-regiao/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:26",
-"t": "Resultados das loterias de quarta-feira (18/11): Lotofácil, Quina, Dupla Sena, +Milionária e mais; confira todos os números sorteados e prêmios",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Sete modalidades tiveram concursos em 18 de novembro de 2026. Apenas a Lotofácil registrou ganhador na faixa principal; +Milionária acumulou para R$ 117 milhões.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultados-loterias-18-11-2026/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:24",
-"t": "Resultado do Super Sete 924: ninguém acerta as sete colunas e prêmio acumula para R$ 650 mil; veja os números sorteados em 18/11 e rateio",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso de quarta-feira também não teve ganhadores com seis acertos. Na faixa de cinco colunas, 29 apostas receberam R$ 852,91 cada.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-924/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:22",
-"t": "Resultado do Dia de Sorte 1351: ninguém acerta sete dezenas e prêmio sobe para R$ 1,7 milhão; Mês da Sorte é setembro",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso realizado na quarta-feira (18) premiou 54 apostas com seis acertos, além de mais de 72 mil premiações pelo Mês da Sorte.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1351/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:20",
-"t": "Resultado da +Milionária 408: ninguém acerta seis dezenas e dois trevos; prêmio acumula para R$ 117 milhões e duas apostas ganham R$ 208 mil",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso de quarta-feira (18) sorteou os trevos 1 e 3. Próximo prêmio é o maior entre as sete modalidades sorteadas na noite.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-mais-milionaria-concurso-408/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:19",
-"t": "Resultado da Lotomania 3001: ninguém acerta as 20 dezenas e prêmio acumula para R$ 2 milhões; quatro apostas ganham mais de R$ 43 mil",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso de quarta-feira (18) também não teve ganhador com zero acertos. Próximo sorteio está previsto para segunda-feira (23).",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3001/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:17",
-"t": "Resultado da Dupla Sena 3034: ninguém acerta seis dezenas nos dois sorteios e prêmio acumula para R$ 14,6 milhões; confira os resultados e rateios",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Primeira extração premiou 39 apostas com cinco acertos e a segunda teve 22 ganhadoras nessa faixa. Próximo concurso será na segunda-feira (23).",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-dupla-sena-concurso-3034/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:15",
-"t": "Resultado da Quina 7171: ninguém acerta as cinco dezenas e prêmio acumula para R$ 1,1 milhão; veja números e valores pagos no sorteio de 18/11",
-"p": "Foto: Depositphotos Concurso premiou 56 apostas com quatro acertos, pagando R$ 3.850,86 para cada uma. Próxima extração acontece nesta quinta-feira (19).",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7171/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:13",
-"t": "Resultado da Lotofácil 3833: aposta acerta as 15 dezenas e ganha R$ 4,16 milhões no sorteio de quarta-feira (18); veja números e rateio completo",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso teve 385 apostas premiadas com 14 acertos, que receberam R$ 2.093,27 cada. Próximo sorteio será nesta quinta-feira (19), com prêmio estimado em R$ 2 milhões.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3833/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:06",
-"t": "Prefeitura de Duas Pontes prepara programação cultural e musical especial para celebrar o Natal",
-"p": "A Prefeitura de São João das Duas Pontes anunciou uma programação especial preparada para celebrar o período natalino e o encerramento de ano no município. A iniciativa reúne atrações culturais, apresentações musicais e atividades recreativas pensadas para envolver públicos de todas as idades, promovendo momentos…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São João das Duas Pontes"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeitura-de-duas-pontes-prepara-programacao-cultural-e-musical-especial-para-celebrar-o-natal/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:06",
-"t": "Prefeitura de Jales intensifica ações educativas nas escolas e visitas domiciliares durante a Semana de Combate à Dengue",
-"p": "Como parte da programação da Semana Municipal de Prevenção e Combate à Dengue, a Prefeitura de Jales, por meio da Secretaria Municipal de Saúde, tem promovido uma série de atividades voltadas à conscientização de alunos da rede pública de ensino. Entre os dias 16 e 19 de novembro, estudantes matriculados nos…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Jales"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeitura-de-jales-intensifica-acoes-educativas-nas-escolas-e-visitas-domiciliares-durante-a-semana-de-combate-a-dengue/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:06",
-"t": "Prefeitura de Ouroeste convida população para participar de oficinas comunitárias do novo Plano Diretor",
-"p": "A Prefeitura de Ouroeste está convidando moradores, lideranças e representantes da sociedade civil a participarem ativamente das Oficinas de Leitura Comunitária voltadas à elaboração do novo Plano Diretor do município e do distrito de Arabá. O instrumento de planejamento urbano é fundamental para orientar o…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ouroeste"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeitura-de-ouroeste-convida-populacao-para-participar-de-oficinas-comunitarias-do-novo-plano-diretor/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:06",
-"t": "Carreta educacional leva aulas sobre consumo consciente e segurança elétrica para alunos de Fernandópolis",
-"p": "A concessionária Neoenergia Elektro, em parceria com a Secretaria Municipal de Educação de Fernandópolis, está promovendo uma ação educativa voltada ao uso seguro e eficiente da energia elétrica para estudantes da rede pública. Por meio de sua Unidade Móvel Educacional, estacionada na EMEF Professora Ivonete Amaral…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/carreta-educacional-leva-aulas-sobre-consumo-consciente-e-seguranca-eletrica-para-alunos-de-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:06",
-"t": "Prefeitura de Fernandópolis abre inscrições para processo seletivo de professores temporários na próxima segunda-feira",
-"p": "A Prefeitura de Fernandópolis inicia na próxima segunda-feira, dia 23 de novembro, o período de inscrições para o Processo Seletivo Simplificado nº 04/2026. O certame tem como objetivo formar um cadastro de reserva destinado à contratação temporária de docentes que atuarão nas unidades da Rede Municipal de Ensino,…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeitura-de-fernandopolis-abre-inscricoes-para-processo-seletivo-de-professores-temporarios-na-proxima-segunda-feira/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:03",
-"t": "Prefeitura de Fernandópolis abre inscrições para processo seletivo de professores temporários na próxima segunda-feira",
-"p": "A Prefeitura de Fernandópolis inicia na próxima segunda-feira, dia 23 de novembro, o período de inscrições para o Processo Seletivo Simplificado nº 04/2026. O certame tem como objetivo formar um cadastro de reserva destinado à contratação temporária de docentes que atuarão nas unidades da Rede Municipal de Ensino,…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-fernandopolis-abre-inscricoes-para-processo-seletivo-de-professores-temporarios-na-proxima-segunda-feira/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:02",
-"t": "Carreta educacional leva aulas sobre consumo consciente e segurança elétrica para alunos de Fernandópolis",
-"p": "A concessionária Neoenergia Elektro, em parceria com a Secretaria Municipal de Educação de Fernandópolis, está promovendo uma ação educativa voltada ao uso seguro e eficiente da energia elétrica para estudantes da rede pública. Por meio de sua Unidade Móvel Educacional, estacionada na EMEF Professora Ivonete Amaral…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/carreta-educacional-leva-aulas-sobre-consumo-consciente-e-seguranca-eletrica-para-alunos-de-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:01",
-"t": "Prefeitura de Ouroeste convida população para participar de oficinas comunitárias do novo Plano Diretor",
-"p": "A Prefeitura de Ouroeste está convidando moradores, lideranças e representantes da sociedade civil a participarem ativamente das Oficinas de Leitura Comunitária voltadas à elaboração do novo Plano Diretor do município e do distrito de Arabá. O instrumento de planejamento urbano é fundamental para orientar o…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ouroeste"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-ouroeste-convida-populacao-para-participar-de-oficinas-comunitarias-do-novo-plano-diretor/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:01",
-"t": "Prefeitura de Jales intensifica ações educativas nas escolas e visitas domiciliares durante a Semana de Combate à Dengue",
-"p": "Como parte da programação da Semana Municipal de Prevenção e Combate à Dengue, a Prefeitura de Jales, por meio da Secretaria Municipal de Saúde, tem promovido uma série de atividades voltadas à conscientização de alunos da rede pública de ensino. Entre os dias 16 e 19 de novembro, estudantes matriculados nos…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Jales"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-jales-intensifica-acoes-educativas-nas-escolas-e-visitas-domiciliares-durante-a-semana-de-combate-a-dengue/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:01",
-"t": "Prefeitura de Duas Pontes prepara programação cultural e musical especial para celebrar o Natal",
-"p": "A Prefeitura de São João das Duas Pontes anunciou uma programação especial preparada para celebrar o período natalino e o encerramento de ano no município. A iniciativa reúne atrações culturais, apresentações musicais e atividades recreativas pensadas para envolver públicos de todas as idades, promovendo momentos…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São João das Duas Pontes"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-duas-pontes-prepara-programacao-cultural-e-musical-especial-para-celebrar-o-natal/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:01",
-"t": "Alunos da rede municipal de Ouroeste realizam provas do Saresp na próxima segunda-feira",
-"p": "Os estudantes matriculados nos segundos e quintos anos do Ensino Fundamental da rede municipal de Ouroeste participarão, na próxima segunda-feira, dia 23 de novembro, da aplicação das provas do Sistema de Avaliação de Rendimento Escolar do Estado de São Paulo (Saresp). O exame terá início às 7h e funciona como uma…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Ouroeste"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/alunos-da-rede-municipal-de-ouroeste-realizam-provas-do-saresp-na-proxima-segunda-feira/",
-"auto": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Campinas: Declara de utilidade pública, para fins de desapropriação amigável ou judicial, as faixas de terreno que especifica, destacadas dos Lotes 13 e 14 da Quadra 3 do loteamento Chácara Formosa,…",
-"p": "Decreto nº 24.740, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Campinas"
-],
-"src": "Diário Oficial de Campinas",
-"u": "https://data.queridodiario.ok.org.br/3509502/2026-11-19/7516bc12e605abc53502acee736777cd1ac8d9e9.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 24.740",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Guaraçaí: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 19/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Guaraçaí"
-],
-"src": "Diário Oficial de Guaraçaí",
-"u": "https://data.queridodiario.ok.org.br/3517802/2026-11-19/9f46296c0604f506010c1b1ff791f3661a425d84.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 19/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Monte Alto: Declara Luto Oficial no Município, em razão do falecimento de Rosmeire Terezinha Thimoteo Picolo, esposa de Vereador Municipal, e dá providências",
-"p": "Decreto nº 5.288, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Monte Alto"
-],
-"src": "Diário Oficial de Monte Alto",
-"u": "https://data.queridodiario.ok.org.br/3531308/2026-11-19/f9251e7955d3e019a59e2dcc5f75172df2f63adf.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 5.288",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Poloni: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 19/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Poloni"
-],
-"src": "Diário Oficial de Poloni",
-"u": "https://data.queridodiario.ok.org.br/3539905/2026-11-19/dce50a0d934a63f7569625c55f9395a6e96e76b3.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 19/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Salto: Dispõe sobre abertura de movimentação orçamentária no valor de R$ 2.089.389,00 e dá outras providências",
-"p": "Decreto nº 425, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-19/83d16bf64b893aee89203dc63082d7745a57c56b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 425",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 435.000,00 e dá outras providências",
-"p": "Decreto nº 426, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-19/83d16bf64b893aee89203dc63082d7745a57c56b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 426",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 62.835,42 e dá outras providências",
-"p": "Decreto nº 427, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-11-19/83d16bf64b893aee89203dc63082d7745a57c56b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 427",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Valinhos: Dispõe sobre a Permissão de Uso, a título precário e gratuito, de espaços",
-"p": "Decreto nº 13.177, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Valinhos"
-],
-"src": "Diário Oficial de Valinhos",
-"u": "https://data.queridodiario.ok.org.br/3556206/2026-11-19/dc17a08bb07a56f041808fcf6b7f23478bd77dc1.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 13.177",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Valinhos: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 19/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Valinhos"
-],
-"src": "Diário Oficial de Valinhos",
-"u": "https://data.queridodiario.ok.org.br/3556206/2026-11-19/dc17a08bb07a56f041808fcf6b7f23478bd77dc1.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 19/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Avaré: Dispõe sobre a homologação do enquadramento funcional e remuneratório dos servidores no cargo de Professor de Desenvolvimento Infantil – PDI, nos termos das Leis Complementares Municipais nº…",
-"p": "Decreto nº 8.937, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Avaré"
-],
-"src": "Diário Oficial de Avaré",
-"u": "https://data.queridodiario.ok.org.br/3504503/2026-11-19/7ceaed2d34838decabcb0a453f474bbb9e49b87b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 8.937",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Botucatu: Altera o Decreto nº 14.030/26, que regulamenta o processo de Atribuição de Classes para professores de Educação Infantil e Ensino Fundamental Anos Iniciais (1º ao 5º ano) da Rede Municipal de Ensino",
-"p": "Decreto nº 14.039, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Botucatu"
-],
-"src": "Diário Oficial de Botucatu",
-"u": "https://data.queridodiario.ok.org.br/3507506/2026-11-19/ad16fcabb5ec2a9b97f28fc9ae85a3e59059aeb7.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 14.039",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Botucatu: Altera o Decreto nº 14.031/26, que regulamenta o processo de At r i bu i ção de Au las pa ra p r",
-"p": "Decreto nº 14.040, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Botucatu"
-],
-"src": "Diário Oficial de Botucatu",
-"u": "https://data.queridodiario.ok.org.br/3507506/2026-11-19/ad16fcabb5ec2a9b97f28fc9ae85a3e59059aeb7.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 14.040",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Botucatu: Altera o Decreto nº 14.032/26, que regulamenta o processo de Atribuição de Classes para professores",
-"p": "Decreto nº 14.041, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Botucatu"
-],
-"src": "Diário Oficial de Botucatu",
-"u": "https://data.queridodiario.ok.org.br/3507506/2026-11-19/ad16fcabb5ec2a9b97f28fc9ae85a3e59059aeb7.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 14.041",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Jundiaí: Estabelece diretrizes para a distribuição voluntária e não onerosa de refeições prontas para consumo imediato no Município de Jundiaí e institui o Cadastro Municipal de Iniciativas Solidárias de…",
-"p": "Decreto nº 36.909, publicado no Diário Oficial do município em 19/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Jundiaí"
-],
-"src": "Diário Oficial de Jundiaí",
-"u": "https://data.queridodiario.ok.org.br/3525904/2026-11-19/d5008a06402f982eaf312f85bb624d59a3c96328.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 36.909",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "João Ramalho: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 19/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"João Ramalho"
-],
-"src": "Diário Oficial de João Ramalho",
-"u": "https://data.queridodiario.ok.org.br/3525607/2026-11-19/42f9fd79c3bff25322418cc63ef4bcbdc63e4a6d.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 19/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-19",
-"h": "06:00",
-"t": "Jaú: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 19/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Jaú"
-],
-"src": "Diário Oficial de Jaú",
-"u": "https://data.queridodiario.ok.org.br/3525300/2026-11-19/e545008f45363f0d8845b4164c1398f9640eaa1e.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 19/11",
-"qd": true,
-"mun": true
 }
 ]
 }
