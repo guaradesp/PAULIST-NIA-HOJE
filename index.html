@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Paulistânia Hoje: notícias, decretos, investimentos e promessas do estado de São Paulo e dos 645 municípios, com fonte.">
 <meta property="og:title" content="Paulistânia Hoje">
-<meta property="og:description" content="Política paulista, cidade por cidade, com data e fonte.">
+<meta property="og:description" content="Política paulista, cidade por cidade, com data e fonte. Do Guará de SP (@guaradesp).">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://guaradesp.github.io/PAULIST-NIA-HOJE/">
@@ -15,7 +15,9 @@
 <meta property="og:image:alt" content="Paulistânia Hoje: política paulista, cidade por cidade">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Paulistânia Hoje — Estado de São Paulo" href="data/rss/estado.xml">
-<title>Paulistânia Hoje</title>
+<title>Paulistânia Hoje · Guará de SP</title>
+<meta name="theme-color" content="#13245c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2313245c%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22%23ffffff%22%3EP%3C/text%3E%3Ccircle cx=%2250%22 cy=%2214%22 r=%227%22 fill=%22%23d3203a%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -146,6 +148,7 @@ h3 a.hl::after{content:" ↗";font:600 .6em var(--mono);color:var(--red);vertica
 .readlink{font:700 13px var(--body);color:var(--red);text-decoration:none;align-self:flex-start}
 .readlink:hover{text-decoration:underline}
 .more{font-size:12.5px;color:var(--muted)}
+.more-wrap{display:flex;justify-content:center;margin:22px 0 8px}.more-btn{font:600 15px/1.2 "Public Sans",system-ui,sans-serif;background:var(--flag);color:var(--flag-ink);border:0;border-radius:999px;padding:13px 24px;cursor:pointer;min-height:44px}.more-btn small{font-weight:400;opacity:.8}.more-btn:hover{background:var(--flag-2)}.more-btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .empty{border:2px dashed var(--rule);border-radius:12px;padding:22px;color:var(--muted);background:var(--sheet)}
 
 aside .panel{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px}
@@ -676,13 +679,19 @@ var MUN = [{"i":"3500105","n":"Adamantina","a":-21.682,"o":-51.0737,"d":"18"},{"
   function inReg(n,r){return n.c.some(function(c){return byName[c]&&byName[c].d===r;});}
   var ARQ=null,arqMes="",kwv="";
   function kwMatch(n){if(!kwv)return true;var t=n._k||(n._k=norm(n.t+" "+n.p+" "+n.src+" "+n.tema+" "+n.c.join(" ")));return kwv.split(" ").every(function(w){return t.indexOf(w)>=0;});}
-  function drawPaper(){
+  var PAGE=30,shown=PAGE;
+  function drawPaper(more){
     var base=arqMes&&ARQ?ARQ:N;
     var list=base.filter(function(n){if(st.tema!=="Todos"&&n.tema!==st.tema)return false;if(!kwMatch(n))return false;if(st.reg!=="todas")return inReg(n,st.reg);return true;});
     var out=document.getElementById("paper");
     if(!list.length){out.innerHTML='<div class="empty">Nenhuma notícia com esse filtro ainda.</div>';return;}
-    out.innerHTML=storyHTML(list[0],true)+'<div class="stories">'+list.slice(1).map(function(n){return storyHTML(n);}).join("")+'</div>';
+    if(more===true){shown+=PAGE;var box=out.querySelector(".stories"),from=box?box.children.length+1:1;if(box){box.insertAdjacentHTML("beforeend",list.slice(from,shown).map(function(n){return storyHTML(n);}).join(""));}}
+    else{shown=PAGE;out.innerHTML=storyHTML(list[0],true)+'<div class="stories">'+list.slice(1,shown).map(function(n){return storyHTML(n);}).join("")+'</div>';}
+    var old=out.querySelector(".more-wrap");if(old)old.remove();
+    var rest=list.length-shown;
+    if(rest>0)out.insertAdjacentHTML("beforeend",'<div class="more-wrap"><button class="more-btn" type="button" data-more>Ver mais notícias <small>(mais '+Math.min(PAGE,rest)+' de '+rest.toLocaleString("pt-BR")+')</small></button></div>');
   }
+  document.getElementById("paper").addEventListener("click",function(e){if(e.target.closest("[data-more]"))drawPaper(true);});
   var kwT;document.getElementById("kw").addEventListener("input",function(){var v=this.value;clearTimeout(kwT);kwT=setTimeout(function(){kwv=norm(v);drawPaper();},180);});
   var perSel=document.getElementById("per"),perNote=document.getElementById("perNote");
   function loadMeses(){loadJSON("data/arquivo/index.json").then(function(ix){if(!ix||!Array.isArray(ix.meses))return;var cur=perSel.value;
