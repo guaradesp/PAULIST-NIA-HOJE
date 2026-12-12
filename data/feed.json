@@ -1,12 +1,11 @@
 {
-"atualizado": "2026-12-11T12:00:35-03:00",
-"novos_nesta_coleta": 65,
+"atualizado": "2026-12-12T04:42:57-03:00",
+"novos_nesta_coleta": 84,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -14,18 +13,14 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
-"Jornal Ita News",
-"Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
 "Prefeitura de Santos",
-"Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
@@ -36,6 +31,10 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "A Tribuna",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -44,15 +43,1080 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Gazeta de Rio Preto",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
 },
 {
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Portal Regional (Dracena)",
+"erro": "<urlopen error timed out>"
+},
+{
 "fonte": "Prefeitura de Sorocaba",
 "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+},
+{
+"fonte": "Prefeitura de Registro",
+"erro": "<urlopen error timed out>"
 }
 ],
 "itens": [
+{
+"d": "2026-12-12",
+"h": "03:13",
+"t": "Ponto de leitura vira biblioteca comunitária com mais de 3.000 obras de temática afrodescendente; veja como funciona",
+"p": "Biblioteca e Oralidade Preta Alvino Barbosa é reinaugurada neste sábado Um projeto que nasceu em 2018 como ponto de leitura em um bairro de Araçatuba, no interior de São Paulo, acaba de se tornar uma biblioteca comunitária após passar por uma reestruturação. Com o nome Biblioteca e Oralidade Preta Alvino Barbosa, o…",
+"tema": "Investimentos",
+"s": "entregue",
+"c": [
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/ponto-de-leitura-vira-biblioteca-comunitaria-com-mais-de-3-000-obras-de-tematica-afrodescendente-veja-como-funciona/",
+"auto": true
+},
+{
+"d": "2026-12-12",
+"h": "03:13",
+"t": "Homem é preso por furto e polícia descobre que ele era foragido por esfaquear ex-mulher; vídeo",
+"p": "Homem foge após esfaquear ex-mulher em Rio Preto Um homem de 39 anos foi preso por furto em Catanduva, no interior de São Paulo, nesta quinta-feira (10). Durante a abordagem, a polícia descobriu que ele havia fugido após esfaquear a ex-mulher em São José do Rio Preto no dia anterior. Uma câmera de segurança gravou […]",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Catanduva"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-preso-por-furto-e-policia-descobre-que-ele-era-foragido-por-esfaquear-ex-mulher-video/",
+"auto": true
+},
+{
+"d": "2026-12-12",
+"h": "02:45",
+"t": "Prefeitura de SP vai fechar unidade de internação que esvaziou Cracolândia",
+"p": "SCP Boracea, gerido pela Afne, será fechado. Pacientes internados ali estão sendo transferidos para unidade da zona norte",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-vai-fechar-unidade-de-internacao-que-esvaziou-cracolandia",
+"auto": true
+},
+{
+"d": "2026-12-12",
+"h": "02:20",
+"t": "PCC usava câmeras para vigiar moradores em comunidade na Baixada Santista",
+"p": "Além de monitorar os residentes, PCC também vigiava entrada de policiais e eventuais encontros com forças de segurança",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pcc-usava-cameras-para-vigiar-moradores-em-comunidade-na-baixada-santista",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "23:45",
+"t": "Praia de Itanhaém terá mutirão de limpeza com 50 consultas veterinárias gratuitas neste sábado (12)",
+"p": "Praia Limpa, Oceano Protegido será realizado neste sábado (12), em Itanhaém, com mutirão ambiental e serviços gratuitos para animais.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Itanhaém"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/itanhaem/praia-de-itanhaem-tera-mutirao-de-limpeza-com-50-consultas-veterinarias-gratuitas-neste-sabado-12/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "23:29",
+"t": "Sábado terá tempo instável, abafamento e risco de temporais em todo o estado de São Paulo",
+"p": "A atuação contínua de sistemas meteorológicos sobre o Sudeste manterá o tempo instável em todo o estado de São Paulo neste sábado (12), com previsão de pancadas de chuva de intensidade moderada a forte ao longo do dia.De acordo com o boletim da Defesa Civil estadual, a combinação entre calor e umidade elevada…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sabado-tera-tempo-instavel-abafamento-e-risco-de-temporais-em-todo-o-estado-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "23:01",
+"t": "Justiça condena Danilo Gentili a indenizar Sâmia Bomfim por postagens gordofóbicas",
+"p": "O apresentador Danilo Gentili foi condenado em caráter definitivo pela Justiça a pagar uma indenização de R$ 20 mil por danos morais à deputada federal Sâmia Bomfim (PSOL-SP), além de ser obrigado a apagar publicações ofensivas direcionadas à parlamentar na rede social X. O encerramento do processo sem…",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/justica-condena-danilo-gentili-a-indenizar-samia-bomfim-por-postagens-gordofobicas/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "22:52",
+"t": "Sábado terá tempo instável, abafamento e risco de temporais em todo o estado de São Paulo",
+"p": "A atuação contínua de sistemas meteorológicos sobre o Sudeste manterá o tempo instável em todo o estado de São Paulo neste sábado (12), com previsão de pancadas de chuva de intensidade moderada a forte ao longo do dia.De acordo com o boletim da Defesa Civil estadual, a combinação entre calor e umidade elevada…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/sabado-tera-tempo-instavel-abafamento-e-risco-de-temporais-em-todo-o-estado-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "22:48",
+"t": "Justiça revoga prisão de técnico em enfermagem após 3 mortes na Santa Casa",
+"p": "Técnico de enfermagem Flávio Gilberto Antônio da Silva Simão é suspeito de envolvimento na morte de três pacientes de UTI em Araraquara (SP)",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Araraquara"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-revoga-prisao-de-tecnico-em-enfermagem-apos-3-mortes-na-santa-casa",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "22:20",
+"t": "Câmara de São Bernardo homenageia sete prefeitos pela presença no Desafio",
+"p": "Chefes dos executivos receberam uma placa de condecoração após episódios de podcast do ‘Diário’",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373920/camara-de-sao-bernardo-homenageia-sete-prefeitos-pela-presenca-no-desafio",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "22:15",
+"t": "Flávio Bolsonaro chama postura de Michelle de incoerente, confirma afastamento e cobra reconhecimento por verba do PL",
+"p": "O senador Flávio Bolsonaro (PL-RJ) tornou público nesta sexta-feira (11) seu rompimento político e pessoal com a ex-primeira-dama Michelle Bolsonaro, afirmando que não conversa mais com ela e que sua atuação durante a campanha eleitoral à Presidência lhe “trouxe problemas”. Em entrevista concedida ao canal do…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/flavio-bolsonaro-chama-postura-de-michelle-de-incoerente-confirma-afastamento-e-cobra-reconhecimento-por-verba-do-pl/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:59",
+"t": "Ex-comissário de bordo é demitido, começa a se passar por piloto e consegue embarcar em 245 voos de graça antes de ser descoberto e condenado à prisão",
+"p": "Durante quatro anos, Dallas Pokornik embarcou em centenas de voos sem pagar pelas passagens. Para conseguir esse benefício, o canadense dizia ser piloto e apresentava uma identificação falsa de funcionário de uma companhia aérea. A fraude, porém, terminou na Justiça: aos 34 anos, Pokornik recebeu uma pena de seis…",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/ex-comissario-se-passou-por-piloto-fez-245-voos-gratuitos-em-quatro-anos-e-recebe-pena-de-seis-meses-de-prisao-nos-estados-unidos/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:54",
+"t": "Temporais, raios e granizo: a previsão do tempo para o fim de semana em SP",
+"p": "Defesa Civil alerta para chuva persistente, temporais e possibilidade de rajadas de vento em todo o estado neste sábado e domingo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/temporais-raios-e-granizo-a-previsao-do-tempo-para-o-fim-de-semana-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:44",
+"t": "Suco de aipo com limão leva apenas três ingredientes, fica pronto em poucos minutos e ajuda a desinchar enquanto cuida do estômago",
+"p": "Os sucos naturais oferecem uma maneira prática de incluir frutas e vegetais na alimentação diária. Entre as combinações fáceis de fazer em casa, o suco de aipo com limão ganha destaque pelos benefícios que traz à saúde. Além de contribuir para a hidratação, a bebida complementa o cardápio graças às suas…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/suco-de-aipo-com-limao-ajuda-a-desinchar-enquanto-cuida-do-estomago/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:38",
+"t": "Érick Conceição chega ao São Caetano para ampliar as opções no elenco",
+"p": "Zagueiro é contratado pelo Azulão para ajudar nas disputas da Série A-4 do Campeonato Paulista e na Copa Paulista",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Caetano do Sul"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373915/erick-conceicao-chega-ao-sao-caetano-para-ampliar-as-opcoes-no-elenco",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:07",
+"t": "EPTV exibe especial sobre vinícolas nesta sexta",
+"p": "Programa percorre vinícolas de Minas Gerais e de São Paulo para mostrar a produção de vinhos de inverno",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/eptv-exibe-especial-sobre-vinicolas-nesta-sexta/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:07",
+"t": "Penúltima sessão do ano da Câmara terá 16 projetos na pauta e deve “limpar as gavetas”",
+"p": "Vereadores analisam na próxima segunda-feira (14) projetos de isenção de IPTU, repasses a entidades, investimentos em resíduos sólidos, Governo Digital e denominações de vias e espaços públicos. Jorge Honorio jorgehonoriojornalista@gmail.com A Câmara Municipal de Votuporanga realiza na próxima segunda-feira…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/penultima-sessao-do-ano-da-camara-tera-16-projetos-na-pauta-e-deve-limpar-as-gavetas/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:06",
+"t": "Saiu o resultado da Quina 7184 e Lotofácil 3852 desta sexta-feira (11): confira as dezenas sorteadas pela Caixa",
+"p": "A Caixa Econômica Federal sorteou na noite desta quarta-feira (11/12) as dezenas dos concursos 7184 da Quina, com prêmio acumulado em R$ 9,1 milhões, e 3852 da Lotofácil, que pode pagar R$ 5 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7184 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/saiu-o-resultado-da-quina-7184-e-lotofacil-3852-desta-sexta-feira-11-confira-as-dezenas-sorteadas-pela-caixa/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:06",
+"t": "Região solicita ao Estado revisão na regulação de vagas na saúde",
+"p": "Ofício enviado ao TCE, ao governo estadual e ao Consórcio, por vereador de Santo André, questiona atuação da SPDM",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373909/regiao-solicita-ao-estado-revisao-na-regulacao-de-vagas-na-saude",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:05",
+"t": "Saev Ambiental apresenta balanço de 2026 e destaca investimentos em saneamento e meio ambiente",
+"p": "Prestação de contas reúne resultados operacionais, financeiros e ambientais, além de apresentar obras realizadas e projetos previstos para os próximos anos. A Saev Ambiental realizou Audiência Pública nesta sexta-feira (11.dez) para apresentar a prestação de contas de 2026, com um balanço das principais ações,…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/saev-ambiental-apresenta-balanco-de-2026-e-destaca-investimentos-em-saneamento-e-meio-ambiente/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "21:03",
+"t": "Ponte da vicinal que liga Votuporanga a Parisi será totalmente interditada a partir de quarta-feira",
+"p": "Interdição será necessária para a execução das obras de recuperação da cabeceira da ponte; motoristas deverão utilizar rotas alternativas pelo Centro de Eventos. A Prefeitura de Votuporanga, por meio da Secretaria de Trânsito, Transporte e Segurança, informa que, a partir da próxima quarta-feira (16.dez), será…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Votuporanga",
+"Parisi"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/ponte-da-vicinal-que-liga-votuporanga-a-parisi-sera-totalmente-interditada-a-partir-de-quarta-feira/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:59",
+"t": "Duas mulheres ficam gravemente feridas após colisão na BR-153 em José Bonifácio",
+"p": "Acidente envolvendo um Peugeot e uma caminhonete foi registrado próximo ao trevo de acesso a Mendonça. As vítimas ficaram presas às ferragens e foram socorridas em estado grave. Um grave acidente registrado na manhã desta quinta-feira (10.dez) deixou duas mulheres feridas na Rodovia Transbrasiliana (BR-153), no…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"José Bonifácio"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/duas-mulheres-ficam-gravemente-feridas-apos-colisao-na-br-153-em-jose-bonifacio/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:49",
+"t": "Foragido é preso em flagrante por tráfico e dois carros vermelhos são vistoriados no bairro Estação em Fernandópolis",
+"p": "A Polícia Militar prendeu em flagrante o foragido do sistema prisional identificado pelas iniciais G.R.M., suspeito de tráfico de drogas, na manhã desta sexta-feira, 11 de dezembro, no bairro Estação, em Fernandópolis. A ocorrência teve início após denúncia averiguada por equipes policiais, que realizaram buscas na…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/foragido-e-preso-em-flagrante-por-trafico-e-dois-carros-vermelhos-sao-vistoriados-no-bairro-estacao-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:48",
+"t": "Passageiro tenta subornar policiais após ser flagrado com celulares furtados em Rio Preto",
+"p": "Homem em liberdade condicional após condenação por furto transportava dezenas de celulares de origem ilícita em ônibus interestadual e acabou preso por receptação e corrupção ativa durante fiscalização da Polícia Militar Rodoviária. Uma fiscalização da Polícia Militar Rodoviária terminou com a prisão de um homem…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/passageiro-tenta-subornar-policiais-apos-ser-flagrado-com-celulares-furtados-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:28",
+"t": "Motociclista foge da GCM, fere dois e acaba preso em Mauá",
+"p": "Ao receber o sinal para estacionar, o suspeito desobedeceu aos guardas e empreendeu fuga em alta velocidade por várias ruas do bairro",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373904/motociclista-foge-da-gcm-fere-dois-e-acaba-preso-em-maua",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:27",
+"t": "Movimento intenso provoca lentidão nas rodovias dos Imigrantes e Anchieta nesta noite de sexta (11)",
+"p": "Motoristas enfrentam retenções pontuais que afetam a chegada ao litoral pelas duas rodovias e trechos no sentido São Paulo da Anchieta",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/sistema-anchieta-imigrantes/movimento-intenso-provoca-lentidao-nas-rodovias-dos-imigrantes-e-anchieta-nesta-noite-de-sexta-11.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:15",
+"t": "Chuva na Grande SP: casa desaba e inundações deixam carros ilhados",
+"p": "Corpo de Bombeiros registra desabamento de uma casa, um carro ilhado por pane elétrica e 23 quedas de árvores após chuvas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/chuva-na-grande-sp-casa-desaba-e-inundacoes-fazem-carros-ficarem-ilhado",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:15",
+"t": "São Bernardo conclui limpeza do Piscinão do Paço para o período de chuvas",
+"p": "Considerado uma peça estratégica da macrodrenagem paulista, o reservatório comporta até 220 milhões de litros e recebe as enxurradas por meio de uma galeria subterrânea",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373903/sao-bernardo-conclui-limpeza-do-piscinao-do-paco-para-o-periodo-de-chuvas",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:10",
+"t": "Defesa Civil aponta dado curioso sobre chuva no centro de São Paulo",
+"p": "Especialistas apontam que essa persistência de instabilidades está diretamente ligada à atuação do El Niño em 2026",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373891/defesa-civil-aponta-dado-curioso-sobre-chuva-no-centro-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:07",
+"t": "Motorista escapa de caminhão tombado na D. Pedro: “Foi Deus”",
+"p": "Motorista relata chuva forte antes de caminhão-tanque tombar na D. Pedro I",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/motorista-escapa-de-caminhao-tanque-tombado-na-d-pedro-foi-deus/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:04",
+"t": "Prefeitura sela novo acordo com o São Paulo para uso do CT da Barra Funda",
+"p": "Clube assinou novo contrato de concessão com a Prefeitura de São Paulo, válido por 20 anos e prorrogável por mais 20",
+"tema": "Política",
+"s": "obra",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-sela-novo-acordo-com-o-sao-paulo-para-uso-do-ct-da-barra-funda",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:04",
+"t": "Lula monta 'cozinha' do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Planalto"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4373900/lula-monta-cozinha-do-planalto-mdb-volta-ao-nucleo-do-governo-e-kassab-fica-com-cidades",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:04",
+"t": "Campinas terá campanha de doações para vítimas das chuvas neste sábado",
+"p": "Sábado Solidário será realizado pela EPTV e supermercados da região neste sábado (12); alimentos e produtos de higiene serão arrecadados",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tera-campanha-de-doacoes-para-vitimas-das-chuvas-neste-sabado/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "20:00",
+"t": "Operação Verão terá 3,5 mil PMs no litoral de SP e reforço na saúde",
+"p": "Pablo Jacob/Governo de SP O governador Tarcísio de Freitas (Republicanos) lançou a Operação Verão Integrada no início da tarde desta sexta-feira (11), na Capital.",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/operacao-verao-tera-35-mil-pms-no-litoral-de-sp-e-reforco-na-saude/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "19:27",
+"t": "São Paulo já recebeu 50% do volume de chuva esperado para dezembro",
+"p": "Em apenas 35,4% do mês, já caiu 93,1 dos 184 milímetros de chuva aguardada para dezembro. Dados são do CGE de São Paulo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sao-paulo-ja-recebeu-50-do-volume-de-chuva-esperado-para-dezembro",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "19:14",
+"t": "Justiça manda soltar 6 acusados de assalto milionário em prédio de Ribeirão",
+"p": "Justiça liberou réus após analisar a participação de cada acusado; outros 11 continuam presos",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/justica-manda-soltar-6-acusados-de-assalto-milionario-em-predio-de-ribeirao/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "19:10",
+"t": "Turista é esfaqueado por homem em situação de rua no centro de São Paulo",
+"p": "Polícia pediu exame de corpo de delito à vítima e o caso foi registrado como lesão corporal no 78º DP",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/turista-e-esfaqueado-por-homem-em-situacao-de-rua-no-centro-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:42",
+"t": "Toda a cidade de São Paulo está em alerta para alagamentos em meio a chuvas",
+"p": "Capital paulista atingiu 1.304 quilômetros de congestionamento por volta das 18h, segundo dados da Companhia de Engenharia de Tráfego (CET)",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/toda-a-cidade-de-sao-paulo-esta-em-alerta-para-alagamentos-em-meio-a-chuvas",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:42",
+"t": "Confira a programação dos cinemas na região",
+"p": "Confira a programação dos cinemas da Baixada Santista entre os dias 12 e 15 de dezembro",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/agende-se/programacao-cinema-313/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:32",
+"t": "Prefeitura de SP desliga energia de decoração de Natal após risco de choque",
+"p": "Ministério Público de SP apontou \"risco elétrico grave e iminente à integridade física\" de pedestres nas instalações de Natal da capital",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-desliga-energia-de-decoracao-de-natal-apos-risco-de-choque",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:25",
+"t": "Operação Verão Integrada reforça segurança e amplia abastecimento no litoral de SP",
+"p": "Efetivo de segurança pública atuará em 16 municípios do litoral paulista e terá, como novidade deste ano, 103 viaturas com câmeras de leitura de placas; medidas do Governo de SP também miram saúde, mobilidade e proteção ambiental",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/operacao-verao-integrada-reforca-seguranca-e-amplia-abastecimento-no-litoral-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:17",
+"t": "Em meio a forte chuva, congestionamento em São Paulo ultrapassa 1.300 km",
+"p": "Defesa Civil emitiu alerta severo para as regiões central, oeste e sul da capital. Além da chuva, o órgão também alerta para raios e granizo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/em-meio-a-forte-chuva-congestionamento-em-sao-paulo-ultrapassa-1-300-km",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:12",
+"t": "MPSP recorre contra semiaberto de Robinho e cobra exame criminológico",
+"p": "Ministério Público contesta progressão de regime sem a realização de avaliação criminológica. Promotoria quer que o benefício seja revisto",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/mpsp-recorre-contra-semiaberto-de-robinho-e-cobra-exame-criminologico",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:10",
+"t": "Sobrevivente de violência doméstica entrega manifesto e entidades cobram cassação de Féfin",
+"p": "Entidades cobram rigor ético dos vereadores e organizam ato pacífico durante a sessão que pode resultar na cassação do parlamentar.",
+"tema": "Investimentos",
+"s": "entregue",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/sobrevivente-de-violencia-domestica-entrega-manifesto-e-entidades-cobram-cassacao-de-fefin/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:07",
+"t": "Defesa Civil emite alerta para chuva nas zonas oeste, sul e central de SP",
+"p": "Alerta da Defesa Civil recomenda procurar abrigo em local seguro e avisa para granizo, ventos fortes e raios por conta da chuva",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/defesa-civil-emite-alerta-para-chuva-nas-zonas-oeste-sul-e-central-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:03",
+"t": "Vídeo mostra caminhão tombando na D. Pedro; bloqueio segue",
+"p": "Veículo transportava 50 mil litros de gasolina, etanol e diesel; acidente interditou a rodovia em Campinas",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/video-mostra-caminhao-tombando-na-d-pedro-bloqueio-segue/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:01",
+"t": "Aniversário de Campinas pode virar feriado; entenda",
+"p": "Câmara vota projeto que prevê folga em 14 de julho, aniversário de Campinas; atualmente, apenas Dia da Padroeira é feriado",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/aniversario-de-campinas-pode-virar-feriado-entenda/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "18:00",
+"t": "Bertioga em Movimento encerra clínicas gratuitas de dezembro na quinta (17) com aula sobre corrida no calor e na chuva",
+"p": "Programação deste mês teve início no dia 3 com a participação do surfista Deivid Silva; atividades são abertas a moradores e turistas interessados",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/bertioga/bertioga-em-movimento-encerra-clinicas-gratuitas-de-dezembro-na-quinta-17-com-aula-sobre-corrida-no-calor-e-na-chuva.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:57",
+"t": "PIB da construção deve crescer 1,4% em 2026",
+"p": "Estimativa representa uma redução em relação à previsão anterior, de 2,7%. Para 2027, expectativa é de expansão de 1,2%, com desempenho influenciado pelos juros, custos e investimentos em infraestrutura.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/pib-da-construcao-deve-crescer-14-em-2026/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:32",
+"t": "Fundo Social de Jundiaí e Hopi Hari promovem campanha solidária com troca de ingressos por fraldas",
+"p": "Foto: Prefeitura de Jundiaí Campanha começa na segunda-feira (14) e permite trocar um pacote de fraldas infantis ou geriátricas por ingresso para visitar o parque no dia 28 de dezembro; ação segue enquanto durarem os estoques",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/hopi-hari-ingressos-troca-fraldas-jundiai-2026/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:30",
+"t": "Shows da Vila do Papai Noel começam hoje; veja lista",
+"p": "Programação de Natal tem música, dança e teatro até 23 de dezembro no Centro de Campinas",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/shows-da-vila-do-papai-noel-comecam-hoje-veja-lista/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:25",
+"t": "Polícia Civil detalha frieza de jovem que matou mãe e filho em Ourinhos",
+"p": "Brenda e filho Levi foram mortos em Ourinhos Delegado responsável pelo caso relata comportamento do suspeito e revela novos elementos sobre a motivação dos crimes.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Ourinhos"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/policia-civil-detalha-frieza-de-jovem-que-matou-mae-e-filho-em-ourinhos/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:18",
+"t": "Advogado explica os impactos da escala 5×2",
+"p": "O modelo, que prevê cinco dias de trabalho e dois de descanso, levanta discussões sobre qualidade de vida, saúde dos profissionais, organização das jornadas e impactos na rotina das empresas.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/nacional/impactos-da-escala-5x2/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:14",
+"t": "Raio mata homem e fere outras 2 pessoas em praia de SP",
+"p": "Vítima atingida por raio em praia foi resgatada pelos bombeiros em parada cardiorrespiratória; estado de SP segue sob aviso de chuvas de até 60 milímetros neste fim de semana",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/raio-mata-homem-fere-duas-pessoas-em-praia-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:02",
+"t": "Parada de Natal reúne carros temáticos e Papai Noel no centro de Bertioga",
+"p": "Desfile ocorre no sábado (19), às 20h, na avenida Tomé de Souza; programação do Bertioga Cidade Natal 2026 segue até 23 de dezembro",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/bertioga/parada-de-natal-reune-carros-tematicos-e-papai-noel-no-centro-de-bertioga.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "17:01",
+"t": "Praça da Independência é entregue revitalizada neste sábado (12) em Santos",
+"p": "Com investimento de R$ 270 mil, espaço no Gonzaga recebeu melhorias no mosaico português, paisagismo, iluminação, drenagem e ciclovia, preservando suas características históricas",
+"tema": "Investimentos",
+"s": "entregue",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/praca-da-independencia-e-entregue-revitalizada-neste-sabado-12-em-santos/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:55",
+"t": "Fim de semana em Santos terá possibilidade de chuva e temperaturas de até 29°C",
+"p": "No domingo (13), a previsão aponta 40% de probabilidade de chuva, mas sem expectativa de volume significativo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/fim-de-semana-em-santos-tera-possibilidade-de-chuva-e-temperaturas-de-ate-29c/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:54",
+"t": "Motoristas de ônibus paralisam as atividades por atraso de salário",
+"p": "Motoristas da MOV interromperam a circulação dos ônibus em Franca nesta sexta-feira (11)",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Franca"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/motoristas-de-onibus-paralisam-as-atividades-por-atraso-de-salario/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:54",
+"t": "Retrofit da Vila Belmiro prevê novos espaços, modernização do estádio e mudanças na rotina do bairro",
+"p": "Estudo de Impacto de Vizinhança aponta intervenções na estrutura do estádio do Santos, criação de restaurante, bar, hostel e novos espaços comerciais. Obras também exigirão medidas para controlar ruídos, poeira, resíduos e impactos no trânsito",
+"tema": "Transporte",
+"s": "anunciado",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/esportes/retrofit-da-vila-belmiro-preve-novos-espacos-modernizacao-do-estadio-e-mudancas-na-rotina-do-bairro/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:52",
+"t": "GCM recupera moto encontrada em possível desmonte em São Sebastião",
+"p": "Motocicleta Yamaha Crosser Z ABS, ano 2024, de cor azul, foi recuperada pela GCM e encaminhada ao 2º Distrito Policial de São Sebastião",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Sebastião"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/gcm-recupera-moto-encontrada-em-possivel-desmonte-em-sao-sebastiao.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:45",
+"t": "Prefeitura de Campinas anuncia novo secretário",
+"p": "Secretário deixa a Prefeitura para buscar vaga no Tribunal de Justiça de SP; veja mudança",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/prefeitura-de-campinas-anuncia-novo-secretario/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:41",
+"t": "Jundiaí planeja ampliar ciclovias em 2027, conectando rede a escolas e terminais de transporte; entenda",
+"p": "Foto: Prefeitura de Jundiaí Com 36,9 km de rede cicloviária, Jundiaí planeja ampliar trajetos e integrar ciclovias a escolas e terminais. Conheça a estrutura.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/rede-cicloviaria-de-jundiai-expansao-2027/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:40",
+"t": "Polícia prende homem em flagrante com R$ 18,6 mil em espécie",
+"p": "Suspeito foi abordado próximo ao Parque Ecológico de Indaiatuba; dinheiro estava escondido na manga de blusa",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Indaiatuba"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/policia-prende-homem-em-flagrante-com-r-186-mil-em-especie/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:38",
+"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde desta sexta (11)",
+"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-desta-sexta-11.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:31",
+"t": "Pix MEI de até R$ 5 mil: quem pode receber e quando?",
+"p": "Governo prevê PIX sem devolução para pequenos negócios, mas inscrições ainda não foram abertas; veja prioridade",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/economia/pix-mei-de-ate-r-5-mil-quem-pode-receber-e-quando/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:31",
+"t": "Rodovia presidente Dutra registra pontos de congestionamento nos dois sentidos nesta sexta (11)",
+"p": "Motoristas enfrentam tráfego intenso em trechos de Guarulhos, Taubaté e Piraí; atualização das condições ocorreu por volta das 16 horas",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Guarulhos",
+"Taubaté"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-pontos-de-congestionamento-nos-dois-sentidos-nesta-sexta-11.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "16:23",
+"t": "Réveillon de Ilhabela terá DJs, shows e queima de fogos de até 15 minutos em quatro pontos",
+"p": "Programação começa às 20h de 31 de dezembro, com DJs e apresentações musicais em quatro pontos da cidade; queima de fogos será sem estampido",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/ilhabela/reveillon-de-ilhabela-tera-djs-shows-e-queima-de-fogos-de-ate-15-minutos-em-quatro-pontos.html",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "15:34",
+"t": "Relatório sobre Féfin chega à Câmara e será votado na segunda-feira",
+"p": "Documento será apresentado ao plenário em sessão que poderá definir o futuro do mandato do vereador.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/relatorio-sobre-fefin-chega-a-camara-e-sera-votado-na-segunda-feira/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "15:24",
+"t": "Antigo Pão de Açúcar vai dar lugar a complexo ambulatorial do HCFamema",
+"p": "Projeto será apresentado nesta segunda-feira (14) e prevê a centralização de serviços especializados de saúde.",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/antigo-pao-de-acucar-vai-dar-lugar-a-complexo-ambulatorial-do-hcfamema/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "15:20",
+"t": "Novo hospital em Campinas abre 119 vagas de emprego",
+"p": "Novo hospital foi construído na Avenida Carlos Grimaldi, próximo à rodovia Dom Pedro (SP-065), no Jardim Conceição, em Campinas",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/saude/novo-hospital-em-campinas-abre-119-vagas-de-emprego/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "14:57",
+"t": "Prefeitura reestrutura secretarias e quadro de cargos em comissão",
+"p": "Reestruturação extingue 112 cargos e cria outros 124, altera atribuições de pastas e promove mudanças no primeiro escalão da Prefeitura de Marília.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-de-marilia-reestrutura-secretarias-e-quadro-de-cargos-em-comissao/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "14:51",
+"t": "Caminhão com combustível tomba na Rodovia Dom Pedro",
+"p": "Acidente aconteceu nesta sexta-feira (11), próximo ao Ceasa, em Campinas",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/caminhao-com-combustivel-tomba-na-rodovia-dom-pedro/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "14:30",
+"t": "Refis Ribeirão Preto deve ser prorrogado; entenda",
+"p": "Projeto de lei enviado pelo prefeito Ricardo Silva altera a data limite atual de 18 de dezembro; proposta ainda depende da aprovação dos vereadores",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/refis-ribeirao-preto-pode-ser-prorrogado-entenda/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "13:53",
+"t": "Lagoa do Taquaral terá bloqueios amanhã; veja horários",
+"p": "O trânsito terá mudanças por causa da corrida Women’s Night Run; pista interna da avenida Heitor Penteado será bloqueada",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Taquaral"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/lagoa-do-taquaral-tera-bloqueios-amanha-veja-horarios/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "13:42",
+"t": "Dário sanciona novo Camprev; o que muda agora?",
+"p": "Projeto do Camprev foi votado às pressas pela Câmara para Prefeitura não perder prazo de parcelamento de dívidas",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/dario-sanciona-novo-camprev-o-que-muda-agora/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "13:09",
+"t": "Unimar abre inscrições para curso Técnico em Enfermagem com prática hospitalar",
+"p": "São 60 vagas gratuitas para formação de dois anos; interessados podem se candidatar até 31 de janeiro de 2027.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/unimar-abre-inscricoes-para-curso-tecnico-em-enfermagem-com-pratica-hospitalar/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "13:01",
+"t": "Mulheres são presas após furtos em lojas e supermercados",
+"p": "Polícia apreendeu 35 garrafas de bebidas importadas e 216 peças de roupa, avaliadas em cerca de R$ 15 mil",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/mulheres-sao-presas-apos-furtos-em-lojas-e-supermercados/",
+"auto": true
+},
 {
 "d": "2026-12-11",
 "h": "11:58",
@@ -65,6 +1129,20 @@
 ],
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/sobram-vagas-supermercados-de-ribeirao-preto-precisam-de-quase-3-mil-trabalhadores/",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "11:58",
+"t": "Sobram vagas: supermercados de Ribeirão Preto precisam de quase 3 mil trabalhadores",
+"p": "Pesquisa mostra que 65% dos supermercados enfrentam dificuldade para formar equipes nos fins de semana e apostam em planos de carreira para contratar",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/sobram-vagas-supermercados-de-ribeirao-preto-precisam-de-quase-3-mil-trabalhadores/",
 "auto": true
 },
 {
@@ -583,6 +1661,20 @@
 },
 {
 "d": "2026-12-11",
+"h": "08:50",
+"t": "Carreta-cegonha bate e derruba carros novos em rodovia",
+"p": "Carreta transportava veículos zero-quilômetro; seis carros tiveram perda total após a batida no limitador",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/carreta-cegonha-bate-em-limitador-e-derruba-carros-na-pista/",
+"auto": true
+},
+{
+"d": "2026-12-11",
 "h": "08:41",
 "t": "Homem tenta subornar policiais rodoviários com R$ 10 mil em Rio Preto",
 "p": "Passageiro em liberdade condicional foi flagrado durante fiscalização em ônibus interestadual na Washington Luís, com vários celulares furtados",
@@ -892,6 +1984,76 @@
 ],
 "src": "Prefeitura de Presidente Prudente",
 "u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67871",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "00:00",
+"t": "Iluminação será acesa nesta sexta na praça; coral e Papai Noel são adiados para segunda",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67876",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "00:00",
+"t": "Semepp recebe cadeira adaptada para corrida de rua e amplia incentivo ao esporte",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67875",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "00:00",
+"t": "Basquete de Prudente é destaque na premiação dos melhores do ano de 2026 da LBC",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67874",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "00:00",
+"t": "Formaturas de dezembro do Proerd contemplam mais de 1 mil estudantes",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67873",
+"auto": true
+},
+{
+"d": "2026-12-11",
+"h": "00:00",
+"t": "Semob atualiza lista de pontos de vendas de Zona Azul; 78 locais estão disponíveis",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67872",
 "auto": true
 },
 {
@@ -54248,1152 +55410,6 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4370006/medica-de-49-anos-e-encontrada-morta-dentro-de-hospital-em-sao-paulo",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "11:08",
-"t": "GCM detém mulher por tráfico de drogas em Brigadeiro Tobias",
-"p": "Foto: GCM A Guarda Civil Municipal (GCM) de Sorocaba deteve, na noite de quinta-feira (19), uma mulher, de 31 anos, por tráfico de drogas em Brigadeiro Tobias, Zona Leste da cidade. O caso ocorreu durante patrulhamento preventivo pelo bairro. Na ocasiao, a avistou a mulher próxima a um veículo estacionado. Ao…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/gcm-detem-mulher-por-trafico-de-drogas-em-brigadeiro-tobias/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "11:06",
-"t": "Ação conjunta da GCM, “HumanizAção” e Fiscalização resulta em prisão por tráfico de drogas na região central",
-"p": "Fotos: GCM Uma ação conjunta da Guarda Civil Municipal (GCM), das equipes do programa “HumanizAção” e da Fiscalização dr Posturas, ligada à Secretaria de Planejamento e Desenvolvimento Urbano (Seplan), resultou na prisão de um homem de 33 anos por tráfico de drogas. A ação ocorreu na quinta-feira (19), na região…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/acao-conjunta-da-gcm-humanizacao-e-fiscalizacao-resulta-em-prisao-por-trafico-de-drogas-na-regiao-central/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "11:02",
-"t": "Coceira em cachorro é normal? Veja quando pode ser sintoma de dermatite atópica",
-"p": "Embora seja comum observar o cachorro se coçando de vez em quando, quando esse comportamento se torna frequente e intenso, pode indicar que algo não está bem com a saúde do animal. A coceira persistente pode estar relacionada a diferentes problemas dermatológicos, como a dermatite atópica, uma doença inflamatória…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/coceira-em-cachorro-e-normal-veja-quando-pode-ser-sintoma-de-dermatite-atopica/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:58",
-"t": "Festas religiosas movimentam paróquias de Guarujá; veja a programação",
-"p": "Celebrações em homenagem a Cristo Rei e Nossa Senhora das Graças incluem missas, procissões, carreata e quermesses até 28 de novembro",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/guaruja/festas-religiosas-movimentam-paroquias-de-guaruja-veja-a-programacao.html",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:47",
-"t": "Programa ‘Óculos do Futuro’ beneficia 160 alunos da rede municipal de Itupeva",
-"p": "Foto: Prefeitura de Itupeva Parceria entre Educação e Saúde oferece exames oftalmológicos e permite que famílias escolham as armações dos estudantes.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Itupeva"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/itupeva/programa-oculos-futuro-160-alunos-itupeva/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:47",
-"t": "Homem é socorrido com ferimento no pescoço após briga doméstica",
-"p": "Um homem foi encontrado ferido com um golpe no pescoço dentro de uma residência no bairro Jardim das Oliveiras, em São José do Rio Preto, nesta sexta-feira (20). O caso, registrado inicialmente como ocorrência de violência doméstica, mobilizou equipes de resgate e agora está sob investigação da Polícia Civil.…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/homem-e-socorrido-com-ferimento-no-pescoco-apos-briga-domestica/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:40",
-"t": "Defesa Civil mobiliza equipes em Aparecida após temporal deixar feridos e família desalojada",
-"p": "A Defesa Civil do Estado de São Paulo enviou equipes de apoio ao município de Aparecida após o forte temporal registrado nesta sexta-feira (20) provocar alagamentos, quedas de árvores e danos estruturais em diferentes pontos da cidade. No bairro Santa Rita, uma residência teve sua estrutura comprometida pela chuva…",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Aparecida"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/defesa-civil-mobiliza-equipes-em-aparecida-apos-temporal-deixar-feridos-e-familia-desalojada/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:37",
-"t": "Defesa Civil mantém alerta de chuvas até domingo após temporais provocarem estragos em diversas cidades",
-"p": "A Defesa Civil do Estado de São Paulo mantém em vigor até este domingo (22) um alerta preventivo para a ocorrência de chuvas em todo o território paulista, após temporais atingirem diversas regiões entre a sexta-feira (20) e a manhã deste sábado (21). Somente na sexta-feira foram disparados 47 avisos de emergência…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/defesa-civil-mantem-alerta-de-chuvas-ate-domingo-apos-temporais-provocarem-estragos-em-diversas-cidades/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:30",
-"t": "Temporal derruba portal de entrada de Santa Fé do Sul e provoca estragos na região",
-"p": "Uma forte tempestade acompanhada de rajadas de vento e intensa atividade elétrica atingiu municípios do noroeste paulista durante a madrugada deste sábado (21), causando danos estruturais e transtornos no trânsito. O cenário mais crítico foi registrado em Santa Fé do Sul, cidade localizada a cerca de 70 quilômetros…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Santa Fé do Sul"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/temporal-derruba-portal-de-entrada-de-santa-fe-do-sul-e-provoca-estragos-na-regiao/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:24",
-"t": "Homem é preso em Auriflama após tentar vender ferramentas furtadas de residências",
-"p": "Um homem foi preso em flagrante pela Polícia Militar em Auriflama, no noroeste paulista, após ser flagrado comercializando ferramentas e equipamentos de construção civil furtados de diferentes imóveis da cidade. A captura ocorreu depois que a equipe policial recebeu denúncias anônimas informando que um suspeito…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Auriflama"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/homem-e-preso-em-auriflama-apos-tentar-vender-ferramentas-furtadas-de-residencias/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:23",
-"t": "Homem é preso por violência doméstica após PM encontrar armas e drogas em residência",
-"p": "Um homem foi preso em flagrante pela Polícia Militar em Ilha Solteira, no noroeste paulista, durante o atendimento a uma ocorrência de violência doméstica no bairro Nova Ilha que culminou na apreensão de armamentos, munições e entorpecentes. Equipes da 2ª Companhia da PM foram acionadas via telefone 190 para…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Ilha Solteira"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/homem-e-preso-por-violencia-domestica-apos-pm-encontrar-armas-e-drogas-em-residencia/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:08",
-"t": "Moradores de sobrado são socorridos pela sacada após incêndio na madrugada",
-"p": "Segundo o Corpo de Bombeiros, cinco pessoas foram retiradas pela sacada da residência com auxílio de escada. Ninguém se feriu",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/moradores-de-sobrado-sao-socorridos-pela-sacada-apos-incendio-na-madrugada",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:06",
-"t": "Homem é encontrado ferido com perfuração no pescoço em Rio Preto",
-"p": "Vítima foi socorrida pelo Samu e encaminhada ao Hospital de Base; faca encontrada na residência foi recolhida para perícia",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/homem-e-encontrado-ferido-com-perfuracao-no-pescoco-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:05",
-"t": "Feira Crespa completa 12 anos celebrando o dia da Consciência Negra com shows e produtos artesanais",
-"p": "A Prefeitura de Sorocaba, por meio da Coordenadoria da Igualdade Racial da Secretaria da Cidadania (Secid) e pela Secretaria de Cultura (Secult), com o apoio do SESC, Maratona de Sorocaba, promoveu, na sexta-feira (20), a Feira Crespa que movimentou o Parque das Águas, como parte das celebrações do dia da…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/feira-crespa-completa-12-anos-celebrando-o-dia-da-consciencia-negra-com-shows-e-produtos-artesanais/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "10:01",
-"t": "Gato desaparece por 23 dias e é encontrado morto dentro de caixa d’água fechada em prédio de SP; tutora suspeita de crime",
-"p": "Reservatório ficava em uma área de difícil acesso e possuía tampa rosqueável com vedação de borracha",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/gato-desaparece-por-23-dias-e-e-encontrado-morto-dentro-de-caixa-dagua-fechada-em-predio-de-sp-tutora-suspeita-de-crime/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:59",
-"t": "Vôlei feminino Sub-19 de Jundiaí conquista bronze no Campeonato Estadual",
-"p": "Foto: Prefeitura de Jundiaí Vôlei feminino Sub-19 de Jundiaí conquista bronze no Estadual após vencer Vinhedo por 3 sets a 1 e encerra temporada com três pódios.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jundiaí",
-"Vinhedo"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/volei-feminino-sub-19-jundiai-bronze-estadual/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:52",
-"t": "Bolsonaro pode passar por nova cirurgia após piora no estado de saúde, diz Carlos",
-"p": "Carlos Bolsonaro relatou que o pai apresentou episódios de vômito, distensão abdominal e dores intensas durante a madrugada",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/bolsonaro-pode-passar-por-nova-cirurgia-apos-piora-no-estado-de-saude-diz-carlos/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:49",
-"t": "Feiras gratuitas reúnem artesanato, gastronomia e chegada do Papai Noel em Santos",
-"p": "Programação deste fim de semana inclui Festival Brasilidades na Ponta da Praia, Pré-Natal no Emissário, Feira de Francisco e Clara e feiras fixas",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/santos/feiras-gratuitas-reunem-artesanato-gastronomia-e-chegada-do-papai-noel-em-santos.html",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:30",
-"t": "Jovem é preso após furtar chocolates e ser flagrado com 28 munições em São Sebastião",
-"p": "Suspeito de 19 anos afirmou que pretendia utilizar os projéteis para cometer assaltos na região, segundo informações da polícia",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Sebastião"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/jovem-e-preso-apos-furtar-chocolates-e-ser-flagrado-com-28-municoes-em-sao-sebastiao.html",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:26",
-"t": "Wet’n Wild abre 82 vagas de emprego em Itupeva; veja como se candidatar",
-"p": "Foto: Divulgação/Wet’n Wild Oportunidades abrangem oito funções, incluindo atendimento, segurança, limpeza e operações. Currículos podem ser enviados por WhatsApp.",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Itupeva"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-wet-n-wild-itupeva/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:25",
-"t": "Água jorra em obra na Vila Romana, na zona oeste de São Paulo",
-"p": "",
-"tema": "Água",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369996/agua-jorra-em-obra-na-vila-romana-na-zona-oeste-de-sao-paulo",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:22",
-"t": "Largo do Rosário, em Mogi, recebe Dia D do Novembro Azul com exame de PSA na segunda-feira",
-"p": "Ação será das 10h às 14h; além do PSA, terá testagem de ISTs, vacinação e aferição da pressão arterial",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/saude/largo-do-rosario-em-mogi-recebe-dia-d-do-novembro-azul-com-exame-de-psa-na-segunda-feira/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:14",
-"t": "Alunos do 5º ano da rede municipal participam do Saresp 2026 em São Bernardo",
-"p": "Avaliação anual do Governo do Estado para medir o nível de aprendizagem vai ser aplicada para 8.471 estudantes",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369995/alunos-do-5-ano-da-rede-municipal-participam-do-saresp-2026-em-sao-bernardo",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:06",
-"t": "Homem de 27 anos perde controle de skate e morre ao bater em ônibus",
-"p": "Acidente aconteceu na manhã de sexta-feira (20/11) na Avenida do Rio Pequeno, zona oeste. Segundo a SSP, vítima se desequilibrou",
-"tema": "Transporte",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/homem-de-27-anos-perde-controle-de-skate-e-morre-ao-bater-em-onibus",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:02",
-"t": "Tarot do dia: previsão para os 12 signos em 21/11/2026",
-"p": "O tarot revela que o sábado será marcado por novas possibilidades, encontros afetivos e reflexões sobre aquilo que realmente merece atenção. Enquanto alguns signos poderão experimentar momentos de romantismo, celebrar conquistas e receber notícias inesperadas, outros precisarão lidar com inseguranças, desgastes…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/tarot-do-dia-previsao-para-os-12-signos-em-21-11-2026/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "09:00",
-"t": "Bolsonaro tem quase um litro de resíduos retirados do estômago após complicações durante madrugada, enfrenta obstrução intestinal e pode precisar de nova cirurgia",
-"p": "Uma nova internação, fortes dores abdominais e a possibilidade de enfrentar mais uma cirurgia. O estado de saúde do ex-presidente Jair Bolsonaro (PL), de 71 anos, voltou a preocupar familiares na madrugada deste sábado (21), após complicações intestinais exigirem um procedimento de descompressão gástrica no…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/bolsonaro-tem-quase-um-litro-de-residuos-retirados-do-estomago-apos-complicacoes-durante-madrugada-enfrenta-obstrucao-intestinal-e-pode-precisar-de-nova-cirurgia/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:57",
-"t": "Homem é ferido com chave de fenda após discussão por dívida em Gália",
-"p": "Suspeito foi preso pela Polícia Militar Jovem foi levado ao hospital com ferimentos e homem de 43 anos também relatou ter sido agredido durante o desentendimento.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Gália"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/homem-e-ferido-com-chave-de-fenda-apos-discussao-por-divida-em-galia/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:53",
-"t": "Homem é preso com cocaína durante operação em Garça",
-"p": "Polícia Militar apreendeu droga, balança de precisão e R$ 512 em dinheiro durante abordagem no bairro José Ribeiro.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Garça"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/homem-e-preso-com-cocaina-durante-operacao-em-garca/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:39",
-"t": "Motociclista morre e jovem fica ferida após acidente em Marília",
-"p": "Acidente de trânsito com morte foi registrado na Via Expressa da avenida Sampaio Vidal e tirou a vida de gerente de 26 anos.",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/motociclista-morre-e-jovem-fica-ferida-apos-acidente-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:35",
-"t": "Após congestionamentos de até 50 km, Anchieta e Imigrantes surpreendem motoristas com mudança no trânsito neste sábado de feriado",
-"p": "Depois de enfrentar congestionamentos que chegaram a somar 50 quilômetros na descida para o litoral de São Paulo, os motoristas encontram um cenário bem diferente na manhã deste sábado (21). As rodovias Anchieta e Imigrantes, principais ligações entre a capital paulista e a Baixada Santista, apresentam trânsito…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/apos-congestionamentos-de-ate-50-km-anchieta-e-imigrantes-surpreendem-motoristas-com-mudanca-no-transito-neste-sabado-de-feriado/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:20",
-"t": "Caixa com 30 quilos de salmão é furtada de caminhão na BR-153",
-"p": "Caso está sendo investigado pela Polícia Civil de Marília Motorista de Marília faria entrega em Uberlândia e percebeu a falta da mercadoria após ficar quatro horas parado no trânsito.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/caixa-com-30-quilos-de-salmao-e-furtada-de-caminhao-na-br-153/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:18",
-"t": "Após dias de forte calor, chuva volta a cair em Rio Preto neste sábado",
-"p": "Mudança no tempo trouxe chuva durante a manhã; previsão indica pancadas nos próximos dias, mas temperaturas continuam elevadas",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/apos-dias-de-forte-calor-chuva-volta-a-cair-em-rio-preto-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:15",
-"t": "Ofensa a mulher termina com idoso agredido a golpes de capacete em Marília",
-"p": "Caso foi registrado na CPJ de Marília Ocorrência foi registrada na Central de Polícia Judiciária e está sendo investigada pela Polícia Civil de Marília.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/ofensa-a-mulher-termina-com-idoso-agredido-a-golpes-de-capacete-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:10",
-"t": "Duas pessoas são feitas reféns durante roubo de carro no Guarujá",
-"p": "Criminosos abandonaram as vítimas, enquanto polícia fazia buscas nos bairros Vila Zilda e Morrinhos 4 e conseguiram fugir; ninguém ficou ferido",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/duas-pessoas-sao-feitas-refens-durante-roubo-de-carro-no-guaruja.html",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:05",
-"t": "Dia de Sorte 1353 sorteia R$ 2,1 milhões neste domingo (22); veja prêmio e horário",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso será realizado às 11h, em São Paulo; aposta mínima custa R$ 2,50 e inclui sete números e um Mês de Sorte.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo",
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/sorteio-dia-de-sorte-concurso-1353/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:04",
-"t": "Duas provas esportivas vão fechar importantes avenidas de Santos neste domingo e provocar mudanças no trânsito e em linhas de ônibus com bloqueios de até dez horas",
-"p": "Quem pretende aproveitar o domingo (22) para passear pela orla de Santos, ir à praia ou simplesmente circular pela cidade precisará ficar atento. Duas competições esportivas vão transformar importantes avenidas do município em pistas de corrida e ciclismo, provocando interdições no trânsito, desvios de ônibus e…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/duas-provas-esportivas-vao-fechar-importantes-avenidas-de-santos-neste-domingo-e-provocar-mudancas-no-transito-e-em-linhas-de-onibus-com-bloqueios-de-ate-dez-horas/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:03",
-"t": "Timemania 2471 sorteia R$ 29,6 milhões neste domingo (22); veja horário e como jogar",
-"p": "Foto: Depositphotos Concurso será realizado às 11h; modalidade combina a escolha de dez números com um Time do Coração e tem aposta de R$ 3,50.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/sorteio-timemania-concurso-2471/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "08:01",
-"t": "Confira a previsão do tempo para Marília neste sábado (21/11)",
-"p": "Após chuva na madrugada, temperaturas sobem em Marília, com períodos de sol entre nuvens e possibilidade de pancadas isoladas.",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-neste-sabado-21-11/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "07:59",
-"t": "Ribeirão Preto oferece bolsa de R$ 1.943 para profissionais da saúde; inscrições vão até 27 de novembro",
-"p": "São 10 vagas para sete cursos superiores, com cadastro gratuito e presencial no Poupatempo até 27 de novembro; seleção exige graduação concluída a partir de junho de 2024 ou prevista até janeiro de 2027",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/saude/ribeirao-preto-oferece-bolsa-de-r-1-943-para-profissionais-da-saude-inscricoes-vao-ate-27-de-novembro/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "07:58",
-"t": "Mega-Sena 3089 sorteia R$ 45 milhões neste domingo (22); veja horário e prazo para apostar",
-"p": "Foto: Depositphotos Concurso será realizado às 11h, em São Paulo; apostas simples podem ser registradas até as 22h deste sábado, enquanto bolões digitais têm prazo diferente.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/sorteio-mega-sena-concurso-3089/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "07:50",
-"t": "Padre Manoel da Nóbrega tem trânsito normal na manhã deste sábado (21)",
-"p": "Ligação entre a Baixada Santista e o Vale do Ribeira não apresenta problemas, segundo informações das concessionárias Ecovias e CNL",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Ribeira"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/padre-manoel-da-nobrega-tem-transito-normal-na-manha-deste-sabado-21.html",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "07:16",
-"t": "Obituário | Falecimentos registrados neste sábado (21/11) em Marília e região",
-"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região neste sábado, dia 21 de novembro.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-neste-sabado-21-11-em-marilia-e-regiao/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "07:12",
-"t": "Feira Orgulho Nerd, em SP, tem cinema, oficinas e games",
-"p": "Começa neste fim de semana a segunda edição da feira Orgulho Nerd SP, na Mercado Livre Arena Pacaembu. A programação gratuita reúne sessões de cinema, shows musicais, oficinas, campeonatos de games e concursos de cosplay. A abertura oficial acontece no sábado (21), às 15h, com painéis e bate-papos com artistas e…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Pacaembu"
-],
-"src": "Agência Brasil",
-"u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/feira-orgulho-nerd-em-sp-tem-cinema-oficinas-e-games",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:36",
-"t": "Polícia Militar Rodoviária reforça fiscalização nas estradas paulistas durante a Operação El Niño",
-"p": "A Polícia Militar Rodoviária intensificou o patrulhamento e o monitoramento nas estradas do estado de São Paulo como parte da Operação El Niño, iniciativa lançada pelo Governo Estadual em 15 de outubro para prevenir acidentes e responder rapidamente a emergências provocadas por eventos climáticos extremos. O…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/policia-militar-rodoviaria-reforca-fiscalizacao-nas-estradas-paulistas-durante-a-operacao-el-nino/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:36",
-"t": "Auxílio-Aluguel já atendeu mais de 10,6 mil mulheres vítimas de violência doméstica",
-"p": "O programa estadual Auxílio-Aluguel para Mulheres Vítimas de Violência já alcançou 596 municípios paulistas — o equivalente a 92,4% das cidades do estado — e beneficiou mais de 10,6 mil mulheres desde sua implantação, em fevereiro de 2025. Mantida pelo Governo de São Paulo por meio da Secretaria de Desenvolvimento…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/auxilio-aluguel-ja-atendeu-mais-de-106-mil-mulheres-vitimas-de-violencia-domestica/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:36",
-"t": "Prefeito em exercício Rodrigo Marcomini cumpre agenda em Brasília para captar recursos e apresentar demandas",
-"p": "O prefeito em exercício de Macedônia, Rodrigo Marcomini, esteve em Brasília (DF) ao longo desta semana para cumprir uma série de compromissos oficiais junto a ministérios do Governo Federal e parlamentares do Congresso Nacional. O objetivo da viagem foi estreitar o relacionamento institucional, apresentar as…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Macedônia"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeito-em-exercicio-rodrigo-marcomini-cumpre-agenda-em-brasilia-para-captar-recursos-e-apresentar-demandas/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:01",
-"t": "Prefeito em exercício Rodrigo Marcomini cumpre agenda em Brasília para captar recursos e apresentar demandas",
-"p": "O prefeito em exercício de Macedônia, Rodrigo Marcomini, esteve em Brasília (DF) ao longo desta semana para cumprir uma série de compromissos oficiais junto a ministérios do Governo Federal e parlamentares do Congresso Nacional. O objetivo da viagem foi estreitar o relacionamento institucional, apresentar as…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Macedônia"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeito-em-exercicio-rodrigo-marcomini-cumpre-agenda-em-brasilia-para-captar-recursos-e-apresentar-demandas/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:00",
-"t": "Mulher é presa com 67 quadros de motos ligados a roubos e furtos em São Vicente",
-"p": "Divulgação/PM Uma mulher foi presa por receptação qualificada após a Polícia Militar localizar 67 quadros de motocicletas roubados.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Vicente"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/policia/mulher-e-presa-com-67-quadros-de-motos-ligados-a-roubos-e-furtos-em-sao-vicente/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:00",
-"t": "Porto de Santos reforça fiscalização após ataque cibernético",
-"p": "Divulgação/APS A APS reforçou as medidas de segurança no Porto de Santos após o ataque cibernético registrado no início de novembro.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/porto-e-negocios/porto-de-santos-reforca-fiscalizacao-apos-ataque-cibernetico/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:00",
-"t": "Suspeita de homicídio brutal em Alagoas é presa em Praia Grande",
-"p": "Divulgação/Polícia Civil de Alagoas Uma mulher de 21 anos foi presa em Praia Grande, suspeita de envolvimento em um homicídio qualificado e ocultação de cadáver.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Praia Grande"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/policia/suspeita-de-homicidio-brutal-em-alagoas-e-presa-em-praia-grande/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:00",
-"t": "Auxílio-Aluguel já atendeu mais de 10,6 mil mulheres vítimas de violência doméstica",
-"p": "O programa estadual Auxílio-Aluguel para Mulheres Vítimas de Violência já alcançou 596 municípios paulistas — o equivalente a 92,4% das cidades do estado — e beneficiou mais de 10,6 mil mulheres desde sua implantação, em fevereiro de 2025. Mantida pelo Governo de São Paulo por meio da Secretaria de Desenvolvimento…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/auxilio-aluguel-ja-atendeu-mais-de-106-mil-mulheres-vitimas-de-violencia-domestica/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "06:00",
-"t": "Polícia Militar Rodoviária reforça fiscalização nas estradas paulistas durante a Operação El Niño",
-"p": "A Polícia Militar Rodoviária intensificou o patrulhamento e o monitoramento nas estradas do estado de São Paulo como parte da Operação El Niño, iniciativa lançada pelo Governo Estadual em 15 de outubro para prevenir acidentes e responder rapidamente a emergências provocadas por eventos climáticos extremos. O…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/policia-militar-rodoviaria-reforca-fiscalizacao-nas-estradas-paulistas-durante-a-operacao-el-nino/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "05:01",
-"t": "‘Por Você’: Junqueira deixa a prisão e Zé aborda Glorinha a mando de Vanessa no capítulo de segunda (23)",
-"p": "Nesta segunda-feira (23), em Por Você, o clima esquenta nos corredores do hospital. Leandra age rápido e salva um bebê engasgado, recebendo elogios sinceros de Vitor. No entanto, Vanessa discute feio com a filha por não aceitar sua escolha profissional. Além disso, a vilã sonda Ítalo sobre os irmãos e orienta Zé a…",
-"tema": "Saúde",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/por-voce-junqueira-deixa-a-prisao-e-ze-aborda-glorinha-a-mando-de-vanessa-no-capitulo-de-segunda-23/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "05:00",
-"t": "HBU promove conscientização sobre prematuridade e assistência neonatal",
-"p": "Programação reuniu médicos e profissionais de Enfermagem para discutir os cuidados com bebês e familiares.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/hbu-promove-conscientizacao-sobre-prematuridade-e-assistencia-neonatal/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "05:00",
-"t": "Prefeitura abre licitação de R$ 365,3 mil para pavimentar acesso a Dirceu",
-"p": "Concorrência prevê fornecimento de materiais e mão de obra para pavimentação da Estrada MAR-010.",
-"tema": "Investimentos",
-"s": "obra",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-abre-licitacao-de-r-3653-mil-para-pavimentar-acesso-a-dirceu/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "05:00",
-"t": "Quintana inaugura ampliação de unidade de saúde e entrega uniformes a servidores",
-"p": "Quintana entrega ampliação de sala para agentes de saúde e novos uniformes à rede Melhorias foram apresentadas durante cerimônia com autoridades municipais e profissionais da saúde.",
-"tema": "Saúde",
-"s": "entregue",
-"c": [
-"Quintana"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/quintana-inaugura-ampliacao-de-unidade-de-saude-e-entrega-uniformes-a-servidores/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "05:00",
-"t": "Alunos de escolas municipais participam de campeonato de robótica em Marília",
-"p": "Competição contou com duas etapas e teve participação de estudantes da rede municipal.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/alunos-de-escolas-municipais-participam-de-campeonato-de-robotica-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "02:00",
-"t": "Com encerramento de parceria, pontos de ônibus em São Paulo ficam sem Wi-Fi",
-"p": "Serviço nos pontos de ônibus foi encerrado em outubro a pedido da empresa responsável pelo fornecimento de internet",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/com-encerramento-de-contrato-pontos-de-onibus-em-sao-paulo-ficam-sem-wi-fi",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "01:30",
-"t": "‘Roque Santeiro’: Mocinha pede demissão por reabertura da boate, Lulu confessa desejo ao padre e Zé das Medalhas cede à creche neste sábado (21)",
-"p": "No capítulo deste sábado (21), em ‘Roque Santeiro’, a liberação da casa noturna provoca baixas na política local, movimenta o confessionário da igreja e agita os bastidores do poder na Asa Branca. Indignada com os rumores morais da cidade, a beata toma uma atitude radical contra a decisão da administração…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/roque-santeiro-mocinha-pede-demissao-por-reabertura-da-boate-lulu-confessa-desejo-ao-padre-e-ze-das-medalhas-cede-a-creche-neste-sabado-21/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "01:02",
-"t": "Tropeços e tontura frequentes: saiba o que pode estar afetando seu equilíbrio",
-"p": "Tropeçar com frequência, sentir insegurança ao caminhar ou precisar se apoiar em móveis para manter a estabilidade são situações que podem indicar alterações no equilíbrio corporal. Embora episódios isolados possam acontecer, principalmente em terrenos irregulares ou durante momentos de distração, dificuldades…",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/tropecos-e-tontura-frequentes-saiba-o-que-pode-estar-afetando-seu-equilibrio/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "00:33",
-"t": "Defesa Civil emite 33 alertas e monitora estragos causados por temporais no Estado",
-"p": "A Defesa Civil do Estado de São Paulo mantém o acompanhamento permanente das condições climáticas em todo o território paulista nesta sexta-feira (20) após disparar 33 alertas preventivos para o risco de chuvas intensas. Até o momento, os principais transtornos concentram-se na região do Vale do Ribeira, onde…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeira"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/defesa-civil-emite-33-alertas-e-monitora-estragos-causados-por-temporais-no-estado/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "00:32",
-"t": "Nova escova de dentes produz a própria eletricidade sem usar bateria e elimina até 78% das bactérias ligadas a problemas na gengiva; entenda",
-"p": "Uma escova de dentes que produz a própria eletricidade durante a escovação pode se tornar uma nova aliada da saúde bucal. Desenvolvida por pesquisadores da Universidade de Pequim, na China, a invenção utiliza o movimento das cerdas para gerar cargas elétricas capazes de combater bactérias associadas à placa…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/estilo-de-vida/nova-escova-de-dentes-produz-a-propria-eletricidade-sem-usar-bateria-e-elimina-ate-78-das-bacterias-ligadas-a-problemas-na-gengiva-entenda/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "00:28",
-"t": "Mãe e filha morrem em batida frontal entre caminhonete e veículo utilitário na BR-153 no interior de SP",
-"p": "Mãe e filha morrem em batida frontal entre caminhonete e veículo utilitário na BR-153 Uma criança de 12 anos e a mãe, uma mulher de 28 anos, morreram e outros dois homens ficaram gravemente feridos após uma batida frontal entre duas caminhonetes na Rodovia Transbrasiliana (BR-153) em José Bonifácio (SP) nesta…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"José Bonifácio"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/mae-e-filha-morrem-em-batida-frontal-entre-caminhonete-e-veiculo-utilitario-na-br-153-no-interior-de-sp/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "00:28",
-"t": "Pinheiro natural na decoração de Natal exige luminosidade moderada e rega equilibrada; veja como cuidar",
-"p": "Especialista orienta sobre cuidados para manter o pinheiro de Natal saudável Substituir a tradicional árvore artificial por um pinheiro natural na decoração de fim de ano é uma boa opção para quem quer celebrar o Natal, mas exige atenção redobrada em algumas cidades da região de São José do Rio Preto, no interior…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/pinheiro-natural-na-decoracao-de-natal-exige-luminosidade-moderada-e-rega-equilibrada-veja-como-cuidar/",
-"auto": true
-},
-{
-"d": "2026-11-21",
-"h": "00:28",
-"t": "Defesa Civil alerta para chuvas fortes no interior de SP durante o feriado prolongado",
-"p": "Mudança de tempo, com possibilidade pancadas fortes de chuva para Presidente Prudente: Defesa Civil coloca em alerta várias regiões do interior de SP Beatriz Jarins/g1 Chuvas fortes durante o feriado prologando podem atingir as regiões de Presidente Prudente, Bauru, Itapetininga, São José do Rio Preto e Sorocaba, a…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São José do Rio Preto",
-"Presidente Prudente",
-"Itapetininga",
-"Sorocaba",
-"Bauru"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/defesa-civil-alerta-para-chuvas-fortes-no-interior-de-sp-durante-o-feriado-prolongado/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "23:58",
-"t": "23ª Marcha da Consciência Negra pede indicação de ministra negra ao STF",
-"p": "Manifestantes ocuparam a Avenida Paulista para lutar contra o racismo e cobrar de Lula a indicação de uma mulher negra ao STF",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/23a-marcha-da-consciencia-negra-pede-indicacao-de-ministra-negra-ao-stf",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "23:48",
-"t": "PF diz que não há conversas de Mendonça com Vorcaro",
-"p": "A Polícia Federal (PF) informou ao Supremo Tribunal Federal (STF) que não foram encontrados registros de conversas entre o ex-banqueiro Daniel Vorcaro e o ministro André Mendonça. A conclusão consta no relatório entregue nesta semana ao presidente do STF, Edson Fachin, relator do caso Master. Mais cedo, o sigilo do…",
-"tema": "Segurança",
-"s": "entregue",
-"c": [
-"Mendonça"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/pf-diz-que-nao-ha-conversas-de-mendonca-com-vorcaro/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "23:28",
-"t": "Defesa Civil monitora chuvas em SP após envio de 33 alertas; temporais atingem quatro cidades do Vale do Ribeira",
-"p": "A Defesa Civil do Estado de São Paulo mantém o monitoramento das condições meteorológicas nesta sexta-feira (20) em todo o território paulista após emitir 33 alertas preventivos para chuvas intensas. Até o momento, os principais impactos se concentram na região do Vale do Ribeira, onde quatro municípios registraram…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeira"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/defesa-civil-monitora-chuvas-em-sp-apos-envio-de-33-alertas-temporais-atingem-quatro-cidades-do-vale-do-ribeira/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "23:14",
-"t": "Médica é encontrada morta em hospital na zona leste; causa é desconhecida",
-"p": "Médica de 49 anos estava em horário de trabalho e foi encontrada morta dentro de uma sala de hospital no bairro da Mooca",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/medica-e-encontrada-morta-em-hospital-na-zona-leste-causa-e-desconhecida",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "22:41",
-"t": "Ribeirão Pires celebra Dia da Consciência Negra com valorização da ancestralidade",
-"p": "Programação no Complexo Ayrton Senna reuniu lideranças religiosas, música, expositores e ação solidária em benefício da Casa de Acolhida",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Ribeirão Pires"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369974/ribeirao-pires-celebra-dia-da-consciencia-negra-com-valorizacao-da-ancestralidade-",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "22:35",
-"t": "Com 1.465 casos confirmados em humanos, doença transmitida por gatos já supera os números de 2025; veja a lista das cidades com mais diagnósticos",
-"p": "O Rio Grande do Sul já contabiliza 1.465 casos confirmados de esporotricose em humanos em 2026. O número foi divulgado pela Secretaria Estadual da Saúde (SES) e representa uma parcela expressiva dos 1.960 registros positivos contabilizados durante todo o ano passado. Entre os municípios com mais diagnósticos,…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/com-1-465-casos-confirmados-em-humanos-doenca-transmitida-por-gatos-ja-supera-os-numeros-de-2025-veja-a-lista-das-cidades-com-mais-diagnosticos/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "22:12",
-"t": "Temporal no Vale do Paraíba alaga Santa Casa de Aparecida",
-"p": "Vídeo mostra corredor da Santa Casa de Aparecida alagado em meio a pacientes e funcionários. Hospital disse que atendimentos foram mantidos",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Aparecida"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/temporal-no-vale-do-paraiba-alaga-santa-casa-de-aparecida",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "21:22",
-"t": "Defesa Civil emite 33 alertas e monitora estragos causados por temporais no Estado",
-"p": "A Defesa Civil do Estado de São Paulo mantém o acompanhamento permanente das condições climáticas em todo o território paulista nesta sexta-feira (20) após disparar 33 alertas preventivos para o risco de chuvas intensas. Até o momento, os principais transtornos concentram-se na região do Vale do Ribeira, onde…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeira"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/defesa-civil-emite-33-alertas-e-monitora-estragos-causados-por-temporais-no-estado/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "21:11",
-"t": "Mãe e filha morrem em grave colisão frontal na BR-153 em José Bonifácio",
-"p": "Uma mulher de 28 anos e sua filha, uma menina de 12 anos, morreram na tarde desta sexta-feira (20) após uma colisão frontal envolvendo uma caminhonete e um veículo utilitário na Rodovia Transbrasiliana (BR-153), no trecho que passa pelo município de José Bonifácio (SP). A batida violenta deixou ainda outros dois…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"José Bonifácio"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/mae-e-filha-morrem-em-grave-colisao-frontal-na-br-153-em-jose-bonifacio/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "21:09",
-"t": "Exame aponta obstrução quase total no intestino do ex-presidente Jair Bolsonaro e equipe avalia nova cirurgia",
-"p": "O médico Brasil Caiado afirmou nesta sexta-feira (20/11) que uma tomografia identificou uma obstrução “quase total” do intestino delgado do ex-presidente Jair Bolsonaro (PL). Internado no hospital DF Star, em Brasília, após apresentar dores abdominais, o ex-mandatário passará a noite em observação, sem previsão de…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/politica/exame-aponta-obstrucao-quase-total-no-intestino-do-ex-presidente-jair-bolsonaro-e-equipe-avalia-nova-cirurgia/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "21:01",
-"t": "Guto Volpi marca presença em fórum internacional de cannabis medicinal",
-"p": "Presidente do Consórcio Intermunicipal e também prefeito de Ribeirão Pires palestra no evento que acontece até domingo na Capital",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ribeirão Pires"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369963/guto-volpi-marca-presenca-em-forum-internacional-de-cannabis-medicinal",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "21:00",
-"t": "Projeto das férias de 30 dias úteis proposto por deputadas do PSOL muda conta do descanso e altera valor da venda de dias",
-"p": "Quem trabalha com carteira assinada no Brasil pode passar a contar apenas dias úteis no descanso anual e ter uma nova regra de cálculo para vender parte das férias. Protocolado na segunda-feira (16/11) na Câmara dos Deputados pelas deputadas Sâmia Bomfim (PSOL-SP) e Duda Salabert (PSOL-MG), o PL 5.858/2026 propõe…",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/politica/projeto-das-ferias-de-30-dias-uteis-proposto-por-deputadas-do-psol-muda-conta-do-descanso-e-altera-valor-da-venda-de-dias/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "20:54",
-"t": "Senac Jundiaí promove atividades gratuitas sobre inclusão e diversidade a partir de segunda-feira (23)",
-"p": "Foto: Reprodução / Senac Jundiaí Programação faz parte da Jornada Senac de Inclusão e Diversidade 2026 e inclui rodas de conversa sobre maternidade atípica, saúde mental, direitos das famílias e redes de apoio.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/senac-jundiai-atividades-gratuitas-inclusao-diversidade/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "20:45",
-"t": "Após incidente cibernético, Porto de Santos eleva nível de segurança; novos credenciamentos estão suspensos",
-"p": "Medidas de contingência implantadas pela Autoridade Portuária acompanham elevação do nível de proteção determinada pela Cesportos/SP",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/porto/apos-incidente-cibernetico-porto-de-santos-eleva-nivel-de-seguranca-novos-credenciamentos-estao-suspensos.html",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "20:33",
-"t": "Decreto que simplifica a exportação de cosméticos favorece empresas",
-"p": "Diadema possui polo que reúne 68 indústrias ligadas ao segmento da beleza; Mauá organiza, desde 2021, grupo produtor com 13 firmas",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Diadema",
-"Mauá"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4369957/decreto-que-simplifica-a-exportacao-de-cosmeticos-favorece-empresas-",
-"auto": true,
-"org": "Prefeitura"
-},
-{
-"d": "2026-11-20",
-"h": "20:14",
-"t": "Homem acusado de invadir ONG e matar 2 cães a tiros tem registro de CAC",
-"p": "Homem invadiu ONG no Jardim Anália Franco em 2 ocasiões e matou 2 cachorros a tiros. Ele disse à polícia que o barulho dos cães o incomodava",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/homem-acusado-de-invadir-ong-e-matar-2-caes-a-tiros-tem-registro-de-cac",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "19:57",
-"t": "Vendaval e temporal atingem Foz do Iguaçu, no Paraná, arrancam telhados e secretário fala em ‘minitornado’",
-"p": "Uma forte tempestade acompanhada de rajadas de vento atingiu Foz do Iguaçu, no oeste do Paraná, na tarde desta sexta-feira (20/11). O temporal provocou destelhamentos, quedas de árvores e bloqueios de vias, mas não deixou feridos até o momento. Moradores da região da Tríplice Fronteira registraram em vídeo a…",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/vendaval-e-temporal-atingem-foz-do-iguacu-no-parana-arrancam-telhados-e-secretario-fala-em-minitornado/",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "19:34",
-"t": "PF diz que não há conversas de Mendonça com Vorcaro",
-"p": "A Polícia Federal (PF) informou ao Supremo Tribunal Federal (STF) que não foram encontrados registros de conversas entre o ex-banqueiro Daniel Vorcaro e o ministro André Mendonça. A conclusão consta no relatório entregue nesta semana ao presidente do STF, Edson Fachin , relator do caso Master. Mais cedo, o sigilo…",
-"tema": "Segurança",
-"s": "entregue",
-"c": [
-"Mendonça"
-],
-"src": "Agência Brasil",
-"u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-diz-que-nao-ha-conversas-de-mendonca-com-vorcaro",
-"auto": true
-},
-{
-"d": "2026-11-20",
-"h": "19:29",
-"t": "Guarujá monta operação especial de trânsito neste domingo (22) para agilizar saída de veículos no fim do feriado",
-"p": "Ação ocorre das 17h às 20h em seis pontos com semáforo intermitente, bloqueios temporários e monitoramento no Túnel Juscelino Kubitschek",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/guaruja/guaruja-monta-operacao-especial-de-transito-neste-domingo-22-para-agilizar-saida-de-veiculos-no-fim-do-feriado.html",
 "auto": true
 }
 ]
