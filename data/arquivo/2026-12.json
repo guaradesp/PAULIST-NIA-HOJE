@@ -2,6 +2,778 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-14",
+"h": "02:00",
+"t": "Orçamento enxuto na segurança leva policiais à fila das emendas em SP",
+"p": "Em meio a críticas no orçamento da Secretaria da Segurança Pública, policiais se tornam grupo frequente em peregrinação por emendas na Alesp",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/orcamento-enxuto-na-seguranca-leva-policiais-a-fila-das-emendas-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-14",
+"h": "00:04",
+"t": "Vídeo mostra suposto adolescente empinando moto elétrica em avenida de Fernandópolis",
+"p": "Câmeras de vídeo flagraram um suposto adolescente realizando manobras perigosas ao empinar uma moto elétrica na Avenida Rubens Padilha Meato, localizada no bairro Cohab Antônio Brandini, em Fernandópolis. O registro reacendeu o alerta de motoristas e moradores da região sobre os perigos desse tipo de prática em…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/video-mostra-suposto-adolescente-empinando-moto-eletrica-em-avenida-de-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-14",
+"h": "00:04",
+"t": "Polícia Militar prende dois suspeitos em flagrante após roubo de bicicleta de criança em Jales",
+"p": "Dois homens foram presos em flagrante pela Polícia Militar suspeitos de roubar a bicicleta de uma criança de 11 anos no município de Jales, no noroeste paulista. A captura aconteceu após os policiais serem acionados para atender a ocorrência e iniciarem imediatamente buscas pela região para identificar e localizar…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jales"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-militar-prende-dois-suspeitos-em-flagrante-apos-roubo-de-bicicleta-de-crianca-em-jales/",
+"auto": true
+},
+{
+"d": "2026-12-14",
+"h": "00:04",
+"t": "Homem é preso em flagrante após descumprir medida protetiva e invadir casa da ex-companheira em Duas Pontes",
+"p": "Um homem foi preso em flagrante pela Polícia Militar no início da noite deste sábado (12), no município de São João das Duas Pontes, na região de Fernandópolis, após descumprir uma medida protetiva de urgência concedida pela Justiça em favor de sua ex-companheira. A ocorrência foi mobilizada por meio do Centro de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São João das Duas Pontes",
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-preso-em-flagrante-apos-descumprir-medida-protetiva-e-invadir-casa-da-ex-companheira-em-duas-pontes/",
+"auto": true
+},
+{
+"d": "2026-12-14",
+"h": "00:04",
+"t": "Polícia Militar prende suspeito de furtar escola estadual e roubar residência em Jales",
+"p": "Um homem foi preso em flagrante pela Polícia Militar em Jales, no noroeste paulista, suspeito de envolvimento em dois crimes distintos registrados no município: o furto em uma escola da rede estadual de ensino e um roubo cometido anteriormente em uma residência. A captura ocorreu após o Centro de Operações da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jales"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-militar-prende-suspeito-de-furtar-escola-estadual-e-roubar-residencia-em-jales/",
+"auto": true
+},
+{
+"d": "2026-12-14",
+"h": "00:04",
+"t": "Homem é preso em flagrante após matar companheira afogada em piscina em Ibirá",
+"p": "A Polícia Militar prendeu em flagrante um homem de 44 anos pelo crime de feminicídio no início da noite deste domingo (13), no bairro Jardim do Bosque, em Ibirá. A vítima, de 29 anos, foi encontrada afogada dentro da residência e não resistiu, mesmo após diversas tentativas de reanimação realizadas pela equipe do…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Ibirá"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-preso-em-flagrante-apos-matar-companheira-afogada-em-piscina-em-ibira/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "22:33",
+"t": "Defesa Civil emite alerta de temporal na Baixada Santista e chuva pode chegar a 60 mm neste domingo",
+"p": "A Defesa Civil do Estado de São Paulo emitiu um alerta para a ocorrência de temporais e chuva intensa na Baixada Santista neste domingo (13). A previsão indica a intensificação das instabilidades, com possibilidade de tempestades acompanhadas de raios, rajadas de vento e eventual queda de granizo. De acordo com o…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/defesa-civil-emite-alerta-de-temporal-na-baixada-santista-e-chuva-pode-chegar-a-60-mm-neste-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "21:47",
+"t": "Homem é preso em flagrante após matar companheira afogada em piscina em Ibirá",
+"p": "A Polícia Militar prendeu em flagrante um homem de 44 anos pelo crime de feminicídio no início da noite deste domingo (13), no bairro Jardim do Bosque, em Ibirá. A vítima, de 29 anos, foi encontrada afogada dentro da residência e não resistiu, mesmo após diversas tentativas de reanimação realizadas pela equipe do…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Ibirá"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-e-preso-em-flagrante-apos-matar-companheira-afogada-em-piscina-em-ibira/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "21:41",
+"t": "Astrônomos acham galáxia em que 70% da massa é matéria escura, algo que não deveria existir sozinho, e ela pode ter sobrado de um choque cósmico",
+"p": "Astrônomos identificaram a galáxia anã LEDA 4014647, no grupo NGC 1052, com cerca de 70% de sua massa em matéria escura. O objeto pode ser um resto da colisão de 8 bilhões de anos que explicaria galáxias pobres em matéria escura.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/astronomos-acham-galaxia-em-que-70-da-massa-e-materia-escura-algo-que-nao-deveria-existir-sozinho-e-ela-pode-ter-sobrado-de-um-choque-cosmico/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "20:32",
+"t": "São Bernardo inicia revitalização de praça no bairro dos Casa",
+"p": "Investimento de R$ 1,3 milhão vai transformar Praça Maestro Antônio Carlos Jobim, com recuperação de quadras, implantação de pista de caminhada, playground, academia ao ar livre, espaço pet e nova iluminação em LED",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4374104/-sao-bernardo-inicia-revitalizacao-de-praca-no-bairro-dos-casa-",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "20:24",
+"t": "Ambulância atropela cavalo em rodovia de SP e três pessoas ficam feridas",
+"p": "Animal atravessou a pista na noite do sábado (12/12), segundo o motorista. As vítimas tiveram ferimentos leves",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/ambulancia-atropela-cavalo-em-rodovia-de-sp-e-tres-pessoas-ficam-feridas",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "20:23",
+"t": "Campos do Jordão tem última semana de espetáculos do Natal FLMA; veja a agenda de 14 a 20 de dezembro",
+"p": "Musical gratuito encerra temporada no domingo; corrida iluminada, oficinas e cantatas integram a programação da semana antes do Natal.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campos do Jordão"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/agenda-natal-campos-do-jordao-14-a-20-dezembro-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "20:19",
+"t": "Sem receber nenhum relato de sintoma, ChatGPT identifica falha na escrita de usuário, orienta ida urgente ao hospital e médicos confirmam doença cerebral",
+"p": "Uma conversa sobre problemas no computador acabou levando um homem a procurar atendimento médico após o ChatGPT identificar algo incomum nas mensagens que ele digitava. Durante a troca de mensagens, o usuário percebeu que as palavras e as letras não correspondiam ao que pretendia escrever. Ao notar a incoerência, o…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/sem-receber-nenhum-relato-de-sintoma-chatgpt-identifica-falha-na-escrita-de-usuario-orienta-ida-urgente-ao-hospital-e-medicos-confirmam-doenca-cerebral/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "20:12",
+"t": "Abono natalino do Bolsa Família não existe em 2026; mensagens com promessa de Pix e pagamento extra são golpe",
+"p": "Mensagens que circulam pelo WhatsApp e pelas redes sociais prometendo um abono natalino ou uma parcela extra do Bolsa Família em 2026 podem esconder tentativas de golpe. O Governo Federal não prevê o pagamento de 13º salário ou benefício adicional de Natal para os participantes do programa. Por isso, links que…",
+"tema": "Assistência social",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/abono-natalino-do-bolsa-familia-nao-existe-em-2026-mensagens-com-promessa-de-pix-e-pagamento-extra-sao-golpe/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "20:00",
+"t": "São José dos Campos recebe Circuito das Estações no dia 20, com corridas de 5 e 10 km",
+"p": "Etapa Verão está marcada para o próximo domingo, na Arena Farma Conde; veja como consultar inscrições, kits e programação.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José dos Campos"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/circuito-estacoes-verao-sao-jose-campos-20-dezembro-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "19:55",
+"t": "Sistema de alerta denunciou fugitivo internacional do PCC preso pela PM",
+"p": "Homem, de 39 anos, foi detido por PMs em rodovia no litoral norte de SP, após subornar policiais do Paraguai para retornar ao Brasil",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sistema-de-alerta-denunciou-fugitivo-internacional-do-pcc-preso-pela-pm",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "19:31",
+"t": "Réveillon 2027 em São Sebastião terá festas em 13 pontos; veja onde haverá música e fogos",
+"p": "Programação pública começa às 21h de 31 de dezembro e inclui espetáculos sem estampido da Costa Norte à Costa Sul.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Sebastião"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/reveillon-sao-sebastiao-2027-13-praias-musica-fogos-programacao.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "19:29",
+"t": "Museu Felícia Leirner terá oficinas de Natal, cantata e Papai Noel em Campos do Jordão",
+"p": "Programação de 16 a 20 de dezembro reúne atividades artísticas e música, com gratuidade na entrada de domingo.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campos do Jordão"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/museu-felicia-leirner-natal-oficinas-cantata-papai-noel-dezembro-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "19:00",
+"t": "Cachaça de Atibaia é eleita a melhor de SP em concurso",
+"p": "Cachaça do interior de SP é eleita a melhor do estado em 2026",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Atibaia"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/cachaca-de-atibaia-e-eleita-a-melhor-de-sp-em-concurso/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:49",
+"t": "Emprego: Cpat tem 412 vagas abertas nesta segunda-feira",
+"p": "Oportunidades de emprego no Cpat Campinas contemplam diferentes áreas e níveis de escolaridade",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/economia/emprego-cpat-tem-412-vagas-abertas-nesta-segunda-feira/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:44",
+"t": "Polícia Militar prende suspeito de furtar escola estadual e roubar residência em Jales",
+"p": "Um homem foi preso em flagrante pela Polícia Militar em Jales, no noroeste paulista, suspeito de envolvimento em dois crimes distintos registrados no município: o furto em uma escola da rede estadual de ensino e um roubo cometido anteriormente em uma residência. A captura ocorreu após o Centro de Operações da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jales"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-militar-prende-suspeito-de-furtar-escola-estadual-e-roubar-residencia-em-jales/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:41",
+"t": "Homem é preso em flagrante após descumprir medida protetiva e invadir casa da ex-companheira em Duas Pontes",
+"p": "Um homem foi preso em flagrante pela Polícia Militar no início da noite deste sábado (12), no município de São João das Duas Pontes, na região de Fernandópolis, após descumprir uma medida protetiva de urgência concedida pela Justiça em favor de sua ex-companheira. A ocorrência foi mobilizada por meio do Centro de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São João das Duas Pontes",
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-e-preso-em-flagrante-apos-descumprir-medida-protetiva-e-invadir-casa-da-ex-companheira-em-duas-pontes/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:38",
+"t": "Polícia Militar prende dois suspeitos em flagrante após roubo de bicicleta de criança em Jales",
+"p": "Dois homens foram presos em flagrante pela Polícia Militar suspeitos de roubar a bicicleta de uma criança de 11 anos no município de Jales, no noroeste paulista. A captura aconteceu após os policiais serem acionados para atender a ocorrência e iniciarem imediatamente buscas pela região para identificar e localizar…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jales"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-militar-prende-dois-suspeitos-em-flagrante-apos-roubo-de-bicicleta-de-crianca-em-jales/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:35",
+"t": "Vídeo mostra suposto adolescente empinando moto elétrica em avenida de Fernandópolis",
+"p": "Câmeras de vídeo flagraram um suposto adolescente realizando manobras perigosas ao empinar uma moto elétrica na Avenida Rubens Padilha Meato, localizada no bairro Cohab Antônio Brandini, em Fernandópolis. O registro reacendeu o alerta de motoristas e moradores da região sobre os perigos desse tipo de prática em…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/video-mostra-suposto-adolescente-empinando-moto-eletrica-em-avenida-de-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:31",
+"t": "Anatel abre concurso com prêmios de até R$ 6 mil",
+"p": "Anatel abre concurso de fotos e vídeos com prêmios de até R$ 6 mil. Inscrições gratuitas",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/anatel-abre-concurso-com-premios-de-ate-r-6-mil/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:30",
+"t": "Semana começa com Sol, mas nova frente fria deve trazer mais chuva ao litoral de SP",
+"p": "Após dias de instabilidade, segunda-feira (14) terá períodos de sol e máxima de 32°C; avanço de frente fria deve aumentar as condições para chuva",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/clima/semana-comeca-com-sol-mas-nova-frente-fria-deve-trazer-mais-chuva-ao-litoral-de-sp.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:02",
+"t": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+"p": "A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base. Foram seis finais em sete possíveis e quatro títulos – sendo um nacional e três…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:00",
+"t": "Fila da Defensoria de Campinas é a maior desde 2022",
+"p": "Número de pessoas à espera de atendimento chegou a 2.311 em outubro; prazo médio para assistência jurídica subiu",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/fila-da-defensoria-de-campinas-e-a-maior-desde-2022/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:00",
+"t": "Peruíbe reforça a segurança pública com a formatura de novos GCMs",
+"p": "Divulgação/Prefeitura de Peruíbe A Prefeitura de Peruíbe realizou, neste sábado (12), a formatura dos novos guardas civis municipais da Turma Ricardo Cagiano.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Peruíbe"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/peruibe-reforca-a-seguranca-publica-com-a-formatura-de-novos-gcms/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:00",
+"t": "Adolescente de 16 anos morre após se afogar em praia de Guarujá",
+"p": "Arquivo/Prefeitura de Guarujá Um adolescente de 16 anos, morador de Itapevi (SP), morreu após se afogar na Praia da Enseada, em Guarujá.",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Guarujá",
+"Itapevi"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/adolescente-de-16-anos-morre-apos-se-afogar-em-praia-de-guaruja/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "18:00",
+"t": "Bertioga terá primeira praça no bairro Chácaras; obra deve terminar em 2027",
+"p": "Divulgação Espaço de aproximadamente 1.800 m² terá quadra poliesportiva, playground, pista de cooper e áreas verdes.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/bertioga-tera-primeira-praca-no-bairro-chacaras-obra-deve-terminar-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "17:59",
+"t": "Operação da Força Tática prende três suspeitos e apreende drogas e câmera de monitoramento em Cardoso",
+"p": "Três pessoas suspeitas de envolvimento com o tráfico de drogas e associação para o tráfico foram presas na noite da última sexta-feira (11) durante uma operação da Força Tática do 16º Batalhão de Polícia Militar do Interior (16º BPM/I) em Cardoso, no noroeste paulista. A ação, realizada por volta das 23h na Avenida…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Cardoso"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/operacao-da-forca-tatica-prende-tres-suspeitos-e-apreende-drogas-e-camera-de-monitoramento-em-cardoso/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "17:59",
+"t": "Confusão em casa de shows termina com dois presos após tentativa de invasão com caminhonete em Fernandópolis",
+"p": "Uma confusão generalizada registrada na madrugada deste domingo (13) em uma casa de shows anexa ao Shopping Center Fernandópolis terminou com dois homens presos pela Polícia Militar. Durante o tumulto, um homem de meia-idade, conhecido como “Fábio”, avançou com uma caminhonete contra o acesso do estabelecimento,…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/confusao-em-casa-de-shows-termina-com-dois-presos-apos-tentativa-de-invasao-com-caminhonete-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "17:59",
+"t": "Cavalo solto em rua mobiliza Secretaria de Trânsito e Defesa Civil no bairro Bernardo Pessutto, em Fernandópolis",
+"p": "Um cavalo solto na Rua Benedita Cruz, no bairro Bernardo Pessutto, mobilizou equipes da Secretaria de Trânsito e da Defesa Civil no início da tarde deste domingo, 13 de dezembro. Moradores acionaram a Secretaria de Trânsito após o animal circular pela via e representar risco de acidentes. As equipes compareceram…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/cavalo-solto-em-rua-mobiliza-secretaria-de-transito-e-defesa-civil-no-bairro-bernardo-pessutto-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "17:15",
+"t": "Aos 41 anos, homem em situação de rua estuda por 4 meses em bancos de praças, acerta 26 de 30 questões e passa em 1º lugar em concurso para coveiro",
+"p": "Valter Fonseca estudou em bancos de praças enquanto vivia nas ruas e conquistou o primeiro lugar no concurso para coveiro em Patos de Minas",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/aos-41-anos-homem-em-situacao-de-rua-estuda-por-4-meses-em-bancos-de-pracas-acerta-26-de-30-questoes-e-passa-em-1o-lugar-em-concurso-para-coveiro/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "17:07",
+"t": "Saúde pública: reversão de vasectomia pode ser feita em 2h. Entenda",
+"p": "Grupo de andrologia do Iamspe em SP realiza a cirurgia de reversão de vasectomia, que é minimamente invasiva e apresenta baixo risco",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/saude-publica-reversao-de-vasectomia-pode-ser-feita-em-2h-entenda",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "16:45",
+"t": "Chuvas elevam reservatórios de SP a 74,7% da capacidade; Cotia passa de 100% e Cantareira chega a 68,4%",
+"p": "Os reservatórios responsáveis pelo abastecimento da Região Metropolitana de São Paulo apresentam níveis mais elevados em dezembro de 2026, após meses de chuvas e com a influência do fenômeno El Niño. Segundo dados da Companhia de Saneamento Básico do Estado de São Paulo (Sabesp), consultados neste domingo (13), o…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"São Paulo",
+"Cotia"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/chuvas-elevam-reservatorios-de-sp-a-747-da-capacidade-cotia-passa-de-100-e-cantareira-chega-a-684/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "16:37",
+"t": "Justiça condena 5 homens a 400 anos de prisão por sequestros no interior",
+"p": "Sequestros foram praticados nas cidades de Piracicaba, Rio das Pedras e Saltinho, entre janeiro e março de 2025",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Rio das Pedras",
+"Piracicaba",
+"Saltinho"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-condena-5-homens-a-400-anos-de-prisao-por-sequestros-no-interior",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "16:33",
+"t": "Chuva forte e ventos: ciclone aumenta preocupação no interior de SP",
+"p": "Ciclone extratropical deve intensificar as instabilidades, com previsão de chuva forte, rajadas de vento, raios e granizo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-forte-e-ventos-ciclone-aumenta-preocupacao-no-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "15:58",
+"t": "Brasil a caminho da ditadura",
+"p": "\"É lamentável o que o governo atual e seus discípulos estão fazendo\"",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/opiniao/brasil-a-caminho-da-ditadura/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "15:32",
+"t": "Jundiaí celebra 370 anos com renovação histórica da frota e 144 ônibus zero-quilômetro em 2026",
+"p": "Secretária de Mobilidade e Transporte, Ana Paula de Almeida, prefeito Gustavo Martinelli, primeira-dama e presidente do Funss, Ellen Martinelli, e motoristas da rede - Foto: Prefeitura de Jundiaí Com a incorporação de 144 veículos zero-quilômetro em 2026, município chega a 273 ônibus na frota, com 80% equipados com…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-renova-frota-144-onibus-zero-quilometro-2026/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "15:25",
+"t": "Homem que esfaqueou turista carioca na Rua Augusta é preso na Paulista",
+"p": "Morador em situação de rua foi localizado pela Guarda Civil Metropolitana a partir de câmeras de vigilância do programa Smart Sampa",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-que-esfaqueou-turista-carioca-na-rua-augusta-e-preso-na-paulista",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "15:04",
+"t": "São Sebastião e AcquaVias definem esquema especial no trânsito para organizar acesso à balsa de Ilhabela",
+"p": "Plano define fases de ordenamento viário no centro, separa acessos de embarque e preserva corredores de emergência para o Hospital de Clínicas e a UPA",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/saosebastiao/sao-sebastiao-e-acquavias-definem-esquema-especial-no-transito-para-organizar-acesso-a-balsa-de-ilhabela.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "14:33",
+"t": "Após 20 anos de espera, prefeitura de Guarujá envia projeto para transformar ADIs e pajens em professores",
+"p": "Projeto de lei complementar encaminhado à Câmara cria o cargo de Professor da Primeira Infância para aprovados em concurso que atuam em creches",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/guaruja/apos-20-anos-de-espera-prefeitura-de-guaruja-envia-projeto-para-transformar-adis-e-pajens-em-professores.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "14:25",
+"t": "Michelle rebate Flávio e diz que sua aliança é com Jair Bolsonaro",
+"p": "Foto: Reprodução Ex-primeira-dama respondeu às críticas do enteado após ser cobrada por não apoiar o candidato do partido à presidência do Senado",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/michelle-rebate-flavio-alianca-jair-bolsonaro/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "13:34",
+"t": "PM prende traficante do PCC que fugiu da cadeia no Paraguai após suborno",
+"p": "O integrante do PCC foi abordado durante uma blitz da Polícia Militar Rodoviária na Rodovia dos Tamoios. Ele contou que fugiu do Paraguai",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pm-prende-traficante-do-pcc-que-fugiu-da-cadeia-no-paraguai-apos-suborno",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "13:31",
+"t": "Rodovia Presidente Dutra registra tráfego normal neste domingo (13)",
+"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 13h30",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-neste-domingo-13.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "13:15",
+"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde deste domingo (13)",
+"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-domingo-13.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "12:32",
+"t": "Natal Luz de Ilhabela tem entrada gratuita e decoração noturna até 10 de janeiro",
+"p": "Quinta edição começou em 11 de dezembro; Parque Fazenda Engenho D’Água recebe Casa do Papai Noel e praça de alimentação.",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/natal-luz-de-ilhabela-tem-entrada-gratuita-e-decoracao-noturna-ate-10-de-janeiro.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "12:31",
+"t": "Turismo de Campos do Jordão recebe aprovação preliminar no programa SP Produz, com nota 7",
+"p": "Cadeia de turismo de experiência foi enquadrada como consolidada; resultado definitivo está previsto para 18 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campos do Jordão"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/campos-do-jordao-turismo-experiencia-sp-produz-aprovacao-preliminar-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "12:30",
+"t": "Ilhabela vai cobrar R$ 5 por hora para estacionar em praias e na Vila a partir do Natal",
+"p": "Zona Verde-Azul funciona de 24 de dezembro a 10 de fevereiro; veja os locais, horários, limites e regras de gratuidade.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/ilhabela-zona-verde-azul-estacionamento-praias-verao-2026-2027.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "12:28",
+"t": "Jacareí dá até 23 de dezembro para negociar dívidas sem juros e multas; veja condições",
+"p": "Programa de anistia permite parcelamento do saldo em até 24 vezes, com prestação mínima de R$ 97,30 e adesão presencial ou online.",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jacareí"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/jacarei-anistia-divida-ativa-23-dezembro-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "11:39",
+"t": "Operação Verão começa nesta segunda e reforça segurança e serviços na Baixada Santista e no litoral norte",
+"p": "Ação do governo de SP prevê R$53,9 milhões para a saúde, reforço policial e medidas para garantir abastecimento durante a temporada",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/operacao-verao-comeca-nesta-segunda-e-reforca-seguranca-e-servicos-na-baixada-santista-e-no-litoral-norte.html",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "11:16",
+"t": "Veja o momento em que policial penal troca tiros com ladrões na Castello",
+"p": "Atingido na cabeça, policial penal foi socorrido pelo helicóptero Águia da Polícia Militar, mas morreu no hospital; um ladrão está preso",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/veja-o-momento-em-que-policial-penal-troca-tiros-com-ladroes-na-castello",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "11:10",
+"t": "Detran-SP libera serviços pelo WhatsApp; veja como acessar",
+"p": "Detran-SP lança atendimento pelo WhatsApp com transferência de veículos, licenciamento e outros serviços",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/detran-sp-passa-a-atender-pelo-whatsapp-veja-como-funciona/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "11:02",
+"t": "Dia Nacional da Pessoa com Deficiência Visual: acessibilidade e autonomia são essenciais para a inclusão",
+"p": "Circular pela cidade, utilizar o transporte público, frequentar a escola, trabalhar e participar de atividades culturais são direitos de todos. No Dia Nacional da Pessoa com Deficiência Visual, celebrado em 13 de dezembro, a discussão sobre acessibilidade e inclusão ganha destaque, especialmente diante das…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/dia-nacional-da-pessoa-com-deficiencia-visual-acessibilidade-e-autonomia-sao-essenciais-para-a-inclusao/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "10:51",
+"t": "Veja os números sorteados na Mega-Sena neste domingo",
+"p": "Concurso 3.098 da Mega-Sen será realizado às 11h, em São Paulo",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-ao-vivo/",
+"auto": true
+},
+{
 "d": "2026-12-13",
 "h": "10:19",
 "t": "Governo confirma mais 31 atrações musicais para a posse de Lula",
@@ -13,6 +785,20 @@
 ],
 "src": "Gazeta de Rio Preto",
 "u": "https://www.gazetaderiopreto.com.br/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula/",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "10:16",
+"t": "Balsa de Ilhabela registra espera de 30 minutos neste domingo (13)",
+"p": "Serviço opera com oito embarcações e registra espera de 30 minutos nos dois sentidos, neste domingo (13), com tempo nublado e temperaturas de até 28°C",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/balsas/ilhabela/balsa-de-ilhabela-registra-espera-de-30-minutos-neste-domingo-13.html",
 "auto": true
 },
 {
@@ -149,6 +935,20 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4374031/santo-andre-recebe-dj-rata-e-trio-malaquias-no-dia-nacional-do-forro",
+"auto": true
+},
+{
+"d": "2026-12-13",
+"h": "09:40",
+"t": "Quem era o guarda municipal de 56 anos morto na Bandeirantes",
+"p": "Quem era o guarda municipal morto após acidente entre moto e caminhão na Rodovia dos Bandeirantes",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/quem-era-o-guarda-municipal-de-56-anos-morto-na-bandeirantes/",
 "auto": true
 },
 {
