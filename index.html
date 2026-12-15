@@ -372,8 +372,8 @@ footer strong{font-family:var(--display);font-size:22px;color:var(--flag-ink);te
       </div>
       <div class="panel">
         <h4>Para as redes</h4>
-        <p style="margin:0;font-size:14px">Arte vertical com as principais notícias do dia, no tamanho dos Stories.</p>
-        <button class="btn" type="button" data-story="dia">Baixar imagem do dia</button>
+        <p style="margin:0;font-size:14px">Arte com as principais notícias do dia, no tamanho certo para o feed do Instagram (4:5) e para os Stories e o TikTok (9:16).</p>
+        <div class="btnrow" style="margin:0"><button class="btn" type="button" data-story="dia" data-fmt="feed">Imagem para o feed</button><button class="btn alt" type="button" data-story="dia">Imagem para Stories</button></div>
         <a class="rss" href="data/rss/estado.xml" target="_blank" rel="noopener">Assinar as notícias do estado (RSS)</a>
       </div>
       <div class="panel">
@@ -416,7 +416,7 @@ footer strong{font-family:var(--display);font-size:22px;color:var(--flag-ink);te
   <div class="kwrow"><label for="depEle" class="more">Deputados eleitos em 2026</label><select id="depEle" aria-label="Escolha um deputado eleito"><option value="">Escolha um deputado federal ou estadual…</option></select></div>
   <p class="arch-note" id="polInfo"></p><div id="polCobre"></div>
   <div class="score" id="score"></div>
-  <div class="btnrow"><a class="btn wab" id="promShare" href="#" target="_blank" rel="noopener">Compartilhar o placar</a><button class="btn alt" type="button" data-story="placar">Baixar imagem para Stories</button></div>
+  <div class="btnrow"><a class="btn wab" id="promShare" href="#" target="_blank" rel="noopener">Compartilhar o placar</a><button class="btn alt" type="button" data-story="placar" data-fmt="feed">Imagem para o feed</button><button class="btn alt" type="button" data-story="placar">Imagem para Stories</button></div>
   <div class="progress" id="progress" aria-hidden="true"></div>
   <div class="tablewrap"><table>
     <thead><tr><th>Promessa</th><th>Meta</th><th>Situação</th><th>Fonte</th></tr></thead>
@@ -794,7 +794,7 @@ var MUN = [{"i":"3500105","n":"Adamantina","a":-21.682,"o":-51.0737,"d":"18"},{"
       pp.reg.map(function(p){return '<a class="paper" href="'+p[1]+'" target="_blank" rel="noopener"><b>'+esc(p[0])+'</b><small>Jornal da região · '+esc(p[2])+'</small></a>';}).join("")+
       '<a class="paper search" href="'+g(m.n+" SP")+'&tbm=nws" target="_blank" rel="noopener"><b>Tudo sobre '+esc(m.n)+'</b><small>Busca de notícias de hoje em todos os jornais</small></a>'+
       '</div></div>';
-    h+='<div class="btnrow"><a class="btn wab" href="'+esc(waLink(m.n+" no Paulistânia Hoje: notícias, decretos e as publicações oficiais da prefeitura.\n"+SITE+"#c-"+m.i))+'" target="_blank" rel="noopener">Compartilhar a página de '+esc(m.n)+'</a><button class="btn alt" type="button" data-story="cidade">Imagem de '+esc(m.n)+' para Stories</button></div>';
+    h+='<div class="btnrow"><a class="btn wab" href="'+esc(waLink(m.n+" no Paulistânia Hoje: notícias, decretos e as publicações oficiais da prefeitura.\n"+SITE+"#c-"+m.i))+'" target="_blank" rel="noopener">Compartilhar a página de '+esc(m.n)+'</a><button class="btn alt" type="button" data-story="cidade" data-fmt="feed">Imagem para o feed</button><button class="btn alt" type="button" data-story="cidade">Imagem para Stories</button></div>';
     var dc=((DEPS&&DEPS.por_cidade&&DEPS.por_cidade[m.n])||[]).map(function(x){return [x[0],x[1],"d"];}).concat(((FEDS&&FEDS.por_cidade&&FEDS.por_cidade[m.n])||[]).map(function(x){return [x[0],x[1],"f"];}));
     if(dc.length){h+='<div class="official"><h3>Deputados de olho em '+esc(m.n)+'</h3><p>Quem mais citou a cidade em pedidos e projetos na Alesp e na Câmara nos últimos 12 meses.</p><div class="olinks">'+
       dc.map(function(x){var d=(x[2]==="f"?FEDI:DEPI)[x[0]];if(!d)return "";return '<a href="#'+x[2]+'-'+esc(d.id)+'"><b>'+esc(d.n)+'</b><small>'+(x[2]==="f"?"Federal":"Estadual")+' · '+esc(d.p)+' · citou '+esc(m.n)+' '+(+x[1])+(x[1]>1?' vezes':' vez')+'</small></a>';}).join("")+'</div></div>';}
@@ -1014,47 +1014,47 @@ var MUN = [{"i":"3500105","n":"Adamantina","a":-21.682,"o":-51.0737,"d":"18"},{"
   function wrapText(ctx,t,maxW){var w=String(t).split(/\s+/),lines=[],l="";w.forEach(function(x){var tt=l?l+" "+x:x;if(ctx.measureText(tt).width>maxW&&l){lines.push(l);l=x;}else l=tt;});if(l)lines.push(l);return lines;}
   function flagImg(){return new Promise(function(res){var sv=document.querySelector("footer svg.flag");if(!sv){res(null);return;}var c=sv.cloneNode(true);c.setAttribute("xmlns","http://www.w3.org/2000/svg");c.setAttribute("width","300");c.setAttribute("height","200");
     var im=new Image();im.onload=function(){res(im);};im.onerror=function(){res(null);};im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(c.outerHTML);});}
-  function storyCanvas(kind){
-    var W=1080,H=1920,cv2=document.createElement("canvas");cv2.width=W;cv2.height=H;var x=cv2.getContext("2d");
+  function storyCanvas(kind,formato){
+    var F=formato==="feed",W=1080,H=F?1350:1920,cv2=document.createElement("canvas");cv2.width=W;cv2.height=H;var x=cv2.getContext("2d");
     var DISP='"Big Shoulders Display","Arial Narrow",Arial,sans-serif',BODY='"Public Sans",Arial,sans-serif';
     return Promise.all([flagImg(),document.fonts?document.fonts.load('900 100px "Big Shoulders Display"').catch(function(){}):null,document.fonts?document.fonts.load('700 40px "Public Sans"').catch(function(){}):null]).then(function(r){
       var fl=r[0];var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,"#13245c");g.addColorStop(1,"#0a1438");x.fillStyle=g;x.fillRect(0,0,W,H);
-      if(fl)x.drawImage(fl,80,90,165,110);
-      x.fillStyle="#ffffff";x.font="900 120px "+DISP;x.textBaseline="alphabetic";x.fillText("PAULISTÂNIA",80,330);
-      x.fillStyle="#d3203a";x.save();x.translate(80,360);x.rotate(-0.025);x.fillRect(0,0,330,130);x.fillStyle="#ffffff";x.font="900 120px "+DISP;x.fillText("HOJE",18,112);x.restore();
+      if(fl){if(F)x.drawImage(fl,80,60,120,80);else x.drawImage(fl,80,90,165,110);}
+      x.fillStyle="#ffffff";x.font=(F?"900 96px ":"900 120px ")+DISP;x.textBaseline="alphabetic";x.fillText("PAULISTÂNIA",80,F?230:330);
+      x.fillStyle="#d3203a";x.save();x.translate(80,F?252:360);x.rotate(-0.025);x.fillRect(0,0,F?264:330,F?104:130);x.fillStyle="#ffffff";x.font=(F?"900 96px ":"900 120px ")+DISP;x.fillText("HOJE",F?14:18,F?90:112);x.restore();
       var dt=new Date().toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"});
-      x.fillStyle="#a9b3d6";x.font="600 34px "+BODY;x.fillText(kind==="cidade"?"SUA CIDADE · "+dt.toUpperCase():kind==="placar"?"PLACAR DAS PROMESSAS · "+new Date().toLocaleDateString("pt-BR",{month:"long",year:"numeric"}).toUpperCase():"EDIÇÃO DE "+dt.toUpperCase(),80,580);
-      var y=660;
+      x.fillStyle="#a9b3d6";x.font=(F?"600 30px ":"600 34px ")+BODY;x.fillText(kind==="cidade"?"SUA CIDADE · "+dt.toUpperCase():kind==="placar"?"PLACAR DAS PROMESSAS · "+new Date().toLocaleDateString("pt-BR",{month:"long",year:"numeric"}).toUpperCase():"EDIÇÃO DE "+dt.toUpperCase(),80,F?420:580);
+      var y=F?490:660;
       if(kind==="cidade"&&cur){var m=cur;
-        x.fillStyle="#ffffff";x.font="900 96px "+DISP;wrapText(x,m.n.toUpperCase(),920).slice(0,3).forEach(function(l){x.fillText(l,80,y+40);y+=100;});
+        x.fillStyle="#ffffff";x.font=(F?"900 80px ":"900 96px ")+DISP;wrapText(x,m.n.toUpperCase(),920).slice(0,F?2:3).forEach(function(l){x.fillText(l,80,y+40);y+=F?84:100;});
         x.fillStyle="#ffd166";x.font="700 32px "+BODY;x.fillText("REGIÃO "+String(REGN[m.d]||"").toUpperCase(),80,y+20);y+=90;
         var cc={decreto:0,obra:0,anunciado:0,entregue:0,alerta:0};m.rec.forEach(function(n){if(cc[n.s]!==undefined)cc[n.s]++;});
         var ccol={decreto:"#b9a4ff",obra:"#8fb0ff",anunciado:"#f3b74e",entregue:"#53d394",alerta:"#ff6b80"},bx=80;
-        ["decreto","obra","anunciado","entregue","alerta"].forEach(function(k){x.fillStyle=ccol[k];x.font="900 72px "+DISP;x.fillText(String(cc[k]),bx,y+50);x.fillStyle="#c8cfe8";x.font="600 22px "+BODY;x.fillText(LBL[k].toUpperCase(),bx,y+86);bx+=186;});y+=150;
-        var LIM2=H-300,recs=m.rec.filter(function(n){return n.tema!=="Segurança"&&n.tema!=="Geral";});if(recs.length<3)recs=recs.concat(m.rec.filter(function(n){return recs.indexOf(n)<0;}));recs=recs.slice(0,3);x.fillStyle="#7f8ab3";x.font="500 22px "+BODY;x.fillText("Contagem dos últimos 4 meses na base do site",80,y-18);y+=46;var ec=EMD&&EMD.cid[m.i];if(ec&&ec.t){x.fillStyle="#ffd166";x.font="700 34px "+BODY;x.fillText("EMENDAS FEDERAIS EM "+EMD.ano+": "+brlc(ec.t).toUpperCase(),80,y);y+=40;x.fillStyle="#c8cfe8";x.font="500 26px "+BODY;x.fillText(emdRank(m.i)+"ª cidade que mais recebeu no estado · Portal da Transparência",80,y);y+=56;}
-        if(recs.length){x.fillStyle="#a9b3d6";x.font="700 28px "+BODY;x.fillText("ÚLTIMAS NOTÍCIAS E ATOS",80,y);y+=60;
-          recs.forEach(function(n){x.font="800 46px "+DISP;var ls=wrapText(x,n.t.toUpperCase(),920);if(ls.length>3){ls=ls.slice(0,3);ls[2]=ls[2].replace(/\s*\S*$/,"…");}if(y+ls.length*52+70>LIM2)return;x.fillStyle="#d3203a";x.fillRect(80,y-30,10,30);x.fillStyle="#ffffff";ls.forEach(function(l){x.fillText(l,104,y);y+=52;});x.fillStyle="#a9b3d6";x.font="500 26px "+BODY;x.fillText(fmt(n.d)+" · Fonte: "+n.src,104,y);y+=64;});}
+        ["decreto","obra","anunciado","entregue","alerta"].forEach(function(k){x.fillStyle=ccol[k];x.font="900 72px "+DISP;x.fillText(String(cc[k]),bx,y+50);x.fillStyle="#c8cfe8";x.font="600 22px "+BODY;x.fillText(LBL[k].toUpperCase(),bx,y+86);bx+=186;});y+=F?130:150;
+        var LIM2=H-(F?190:300),recs=m.rec.filter(function(n){return n.tema!=="Segurança"&&n.tema!=="Geral";});if(recs.length<3)recs=recs.concat(m.rec.filter(function(n){return recs.indexOf(n)<0;}));recs=recs.slice(0,F?2:3);x.fillStyle="#7f8ab3";x.font="500 22px "+BODY;x.fillText("Contagem dos últimos 4 meses na base do site",80,y-18);y+=46;var ec=EMD&&EMD.cid[m.i];if(ec&&ec.t){x.fillStyle="#ffd166";x.font="700 34px "+BODY;x.fillText("EMENDAS FEDERAIS EM "+EMD.ano+": "+brlc(ec.t).toUpperCase(),80,y);y+=40;x.fillStyle="#c8cfe8";x.font="500 26px "+BODY;x.fillText(emdRank(m.i)+"ª cidade que mais recebeu no estado · Portal da Transparência",80,y);y+=56;}
+        if(recs.length){var RL=F?2:3,RS=F?44:52;x.font=(F?"800 38px ":"800 46px ")+DISP;var fit=wrapText(x,recs[0].t.toUpperCase(),920).slice(0,RL).length;if(y+(F?48:60)+fit*RS+70<=LIM2){x.fillStyle="#a9b3d6";x.font="700 28px "+BODY;x.fillText("ÚLTIMAS NOTÍCIAS E ATOS",80,y);y+=F?48:60;}else recs=[];
+          recs.forEach(function(n){x.font=(F?"800 38px ":"800 46px ")+DISP;var ls=wrapText(x,n.t.toUpperCase(),920);if(ls.length>RL){ls=ls.slice(0,RL);ls[RL-1]=ls[RL-1].replace(/\s*\S*$/,"…");}if(y+ls.length*RS+70>LIM2)return;x.fillStyle="#d3203a";x.fillRect(80,y-30,10,30);x.fillStyle="#ffffff";ls.forEach(function(l){x.fillText(l,104,y);y+=RS;});x.fillStyle="#a9b3d6";x.font="500 26px "+BODY;x.fillText(fmt(n.d)+" · Fonte: "+n.src,104,y);y+=F?52:64;});}
         else{x.fillStyle="#ffffff";x.font="600 38px "+BODY;wrapText(x,"Ainda não há notícias verificadas de "+m.n+" na base. No site estão o Diário Oficial, o Portal da Transparência e os jornais da cidade.",920).forEach(function(l){x.fillText(l,80,y);y+=52;});y+=30;}
         var dd=((DEPS&&DEPS.por_cidade&&DEPS.por_cidade[m.n])||[]).map(function(z){return DEPI[z[0]];}).concat(((FEDS&&FEDS.por_cidade&&FEDS.por_cidade[m.n])||[]).map(function(z){return FEDI[z[0]];})).filter(Boolean).slice(0,3);
         if(dd.length&&y+60+dd.length*50<LIM2){x.fillStyle="#a9b3d6";x.font="700 28px "+BODY;x.fillText("DEPUTADOS QUE MAIS CITARAM A CIDADE",80,y);y+=54;x.fillStyle="#ffffff";x.font="600 36px "+BODY;dd.forEach(function(d){x.fillText(d.n+" ("+d.p+")",80,y);y+=50;});}
       }else if(kind==="placar"){
         var cnt={cumprido:0,andamento:0,acompanhar:0,atrasado:0,naocumprido:0};var PP=polAtual();PP.rows.forEach(function(p){var s=(PSTATE[p[1]]&&PST[PSTATE[p[1]].status])?PSTATE[p[1]].status:"acompanhar";cnt[s]++;});
         var cols={cumprido:"#53d394",andamento:"#8fb0ff",acompanhar:"#f3b74e",atrasado:"#ff6b80",naocumprido:"#c0c8e4"};
-        x.fillStyle="#ffffff";x.font="800 64px "+DISP;wrapText(x,"O que "+PP.nome+" ("+PP.curto.toLowerCase()+") prometeu e já cumpriu",920).forEach(function(l){x.fillText(l.toUpperCase(),80,y);y+=70;});y+=40;
-        var bx=80,tot=PP.rows.length||1;["cumprido","andamento","atrasado","naocumprido","acompanhar"].forEach(function(k){var w=Math.round(cnt[k]/tot*920);if(w){x.fillStyle=cols[k];x.fillRect(bx,y,w,36);bx+=w;}});y+=110;
-        ["cumprido","andamento","atrasado","naocumprido","acompanhar"].forEach(function(k){x.fillStyle=cols[k];x.fillRect(80,y-62,14,80);x.font="900 96px "+DISP;x.fillText(String(cnt[k]),120,y+12);x.fillStyle="#f4f6fb";x.font="600 40px "+BODY;x.fillText(PST[k],300,y);y+=124;});
-        y+=10;x.fillStyle="#a9b3d6";x.font="500 32px "+BODY;wrapText(x,"De "+tot+" promessas acompanhadas. Cada uma com fonte e, quando cumprida, com prova.",920).forEach(function(l){x.fillText(l,80,y);y+=44;});
+        x.fillStyle="#ffffff";x.font=(F?"800 52px ":"800 64px ")+DISP;wrapText(x,"O que "+PP.nome+" ("+PP.curto.toLowerCase()+") prometeu e já cumpriu",920).forEach(function(l){x.fillText(l.toUpperCase(),80,y);y+=F?58:70;});y+=F?24:40;
+        var bx=80,tot=PP.rows.length||1;["cumprido","andamento","atrasado","naocumprido","acompanhar"].forEach(function(k){var w=Math.round(cnt[k]/tot*920);if(w){x.fillStyle=cols[k];x.fillRect(bx,y,w,36);bx+=w;}});y+=F?100:110;
+        ["cumprido","andamento","atrasado","naocumprido","acompanhar"].forEach(function(k){x.fillStyle=cols[k];x.fillRect(80,y-(F?52:62),14,F?66:80);x.font=(F?"900 76px ":"900 96px ")+DISP;x.fillText(String(cnt[k]),120,y+12);x.fillStyle="#f4f6fb";x.font=(F?"600 36px ":"600 40px ")+BODY;x.fillText(PST[k],F?260:300,y);y+=F?86:124;});
+        if(!F){y+=10;x.fillStyle="#a9b3d6";x.font="500 32px "+BODY;wrapText(x,"De "+tot+" promessas acompanhadas. Cada uma com fonte e, quando cumprida, com prova.",920).forEach(function(l){x.fillText(l,80,y);y+=44;});}
       }else{
         var pick=N.filter(function(n){return n.tema!=="Segurança"&&n.tema!=="Geral";}).slice(0,4);if(pick.length<3)pick=N.slice(0,4);
-        var LIM=H-300;pick.forEach(function(n,i){x.font="800 54px "+DISP;var ls0=wrapText(x,n.t.toUpperCase(),920).slice(0,4);if(y+70+ls0.length*60+60>LIM)return;x.fillStyle="#d3203a";x.fillRect(80,y,12,12);x.fillStyle="#ffd166";x.font="700 30px "+BODY;x.fillText(String(n.tema).toUpperCase()+(n.c&&n.c[0]?" · "+n.c[0].toUpperCase():""),110,y+14);y+=70;
+        var LIM=H-(F?200:300);pick.forEach(function(n,i){x.font="800 54px "+DISP;var ls0=wrapText(x,n.t.toUpperCase(),920).slice(0,4);if(y+70+ls0.length*60+60>LIM)return;x.fillStyle="#d3203a";x.fillRect(80,y,12,12);x.fillStyle="#ffd166";x.font="700 30px "+BODY;x.fillText(String(n.tema).toUpperCase()+(n.c&&n.c[0]?" · "+n.c[0].toUpperCase():""),110,y+14);y+=70;
           x.fillStyle="#ffffff";x.font="800 54px "+DISP;var ls=wrapText(x,n.t.toUpperCase(),920);if(ls.length>4){ls=ls.slice(0,4);ls[3]=ls[3].replace(/\s*\S*$/,"…");}ls.forEach(function(l){x.fillText(l,80,y+10);y+=60;});
           x.fillStyle="#a9b3d6";x.font="500 28px "+BODY;x.fillText("Fonte: "+n.src,80,y+16);y+=90;});
       }
-      x.fillStyle="#d3203a";x.fillRect(0,H-230,W,8);x.fillStyle="#ffffff";x.font="700 38px "+BODY;x.fillText(kind==="cidade"?"Acompanhe a sua cidade no site:":"Todas as fontes no site:",80,H-140);x.fillStyle="#ffd166";x.font="700 34px "+BODY;x.fillText(SITE.replace(/^https?:\/\//,"").replace(/\/$/,""),80,H-85);
+      x.fillStyle="#d3203a";x.fillRect(0,H-(F?170:230),W,8);x.fillStyle="#ffffff";x.font="700 38px "+BODY;x.fillText(kind==="cidade"?"Acompanhe a sua cidade no site:":"Todas as fontes no site:",80,H-(F?100:140));x.fillStyle="#ffd166";x.font="700 34px "+BODY;x.fillText(SITE.replace(/^https?:\/\//,"").replace(/\/$/,""),80,H-(F?50:85));
       return cv2;});
   }
-  document.addEventListener("click",function(e){var b=e.target.closest("[data-story]");if(!b)return;var kind=b.getAttribute("data-story"),old=b.textContent;b.disabled=true;b.textContent="Gerando…";
-    storyCanvas(kind).then(function(c){c.toBlob(function(blob){var nome="paulistania-hoje-"+(kind==="cidade"&&cur?norm(cur.n).replace(/ /g,"-"):kind==="placar"?"placar":"dia")+"-"+todayISO+".png";var file=null;try{file=new File([blob],nome,{type:"image/png"});}catch(err){}
+  document.addEventListener("click",function(e){var b=e.target.closest("[data-story]");if(!b)return;var kind=b.getAttribute("data-story"),fmt=b.getAttribute("data-fmt")||"stories",old=b.textContent;b.disabled=true;b.textContent="Gerando…";
+    storyCanvas(kind,fmt).then(function(c){c.toBlob(function(blob){var nome="paulistania-hoje-"+(kind==="cidade"&&cur?norm(cur.n).replace(/ /g,"-"):kind==="placar"?"placar":"dia")+(fmt==="feed"?"-feed":"-stories")+"-"+todayISO+".png";var file=null;try{file=new File([blob],nome,{type:"image/png"});}catch(err){}
       if(file&&navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file]}).catch(function(){});}
       else{var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=nome;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},2000);}
       b.disabled=false;b.textContent=old;},"image/png");}).catch(function(){b.disabled=false;b.textContent=old;});});
