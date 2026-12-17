@@ -1,22 +1,19 @@
 {
-"atualizado": "2026-12-16T21:55:59-03:00",
-"novos_nesta_coleta": 78,
+"atualizado": "2026-12-17T04:16:32-03:00",
+"novos_nesta_coleta": 11,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
 "Gazeta de Rio Preto",
 "Diário de Votuporanga",
-"Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
@@ -33,6 +30,10 @@
 ],
 "fontes_com_erro": [
 {
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -41,8 +42,16 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Diário do Litoral",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Informa Noroeste",
+"erro": "<urlopen error timed out>"
 },
 {
 "fonte": "Portal Sorocaba.com",
@@ -50,6 +59,149 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-17",
+"h": "02:50",
+"t": "Homem negro foi condenado à prisão após reconhecimento ilegal, diz defesa",
+"p": "Vítimas descreveram suspeitos de pele clara. Dois anos depois do crime, uma foto do influenciador, de pele escura, foi usada pela polícia",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-negro-foi-condenado-a-prisao-apos-reconhecimento-ilegal-diz-defesa",
+"auto": true
+},
+{
+"d": "2026-12-17",
+"h": "02:00",
+"t": "Após temporal e caos no trânsito, SP tem previsão de mais chuva nesta 5ª",
+"p": "Temporal causou estragos na Grande São Paulo e deixou um desaparecido. Nesta quinta, chuva deve persistir em todo o estado",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/apos-temporal-e-caos-no-transito-sp-tem-previsao-de-mais-chuva-nesta-5a",
+"auto": true
+},
+{
+"d": "2026-12-17",
+"h": "00:14",
+"t": "Homem arrastado por correnteza em Cajamar é localizado com vida",
+"p": "Luân Machado Sousa, de 20 anos, aparece sendo levado pelo curso dá água, em meio ao grande volume de água e correnteza intensa na Grande SP",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Cajamar"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-arrastado-por-correnteza-em-cajamar-e-localizado-com-vida",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "23:39",
+"t": "Rede de golpes digitais é descoberta no Grande ABC",
+"p": "Polícia cumpre 30 mandados em São Bernardo e Diadema e investiga movimentação de R$ 261 milhões",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Diadema",
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4374870/rede-de-golpes-digitais-e-descoberta-no-grande-abc",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "23:23",
+"t": "Carla Morando critica retirada de projeto sobre tornozeleira para agressores",
+"p": "Deputada subiu o tom na Alesp, cobrou explicações de Lucas Bove e prometeu pressionar pela retomada da votação do projeto",
+"tema": "Política",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4374869/carla-morando-critica-retirada-de-projeto-sobre-tornozeleira-para-agressores",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "23:11",
+"t": "Deputados da Alesp aprovam contas de Tarcísio de 2025",
+"p": "Deputados aprovaram a prestação de contas do governo estadual referente a 2025",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/deputados-da-alesp-aprovam-contas-de-tarcisio-de-2025",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "22:50",
+"t": "SP: Ônibus elétrico perde controle, arrasta 10 carros e deixa veículo em pé",
+"p": "Acidente ocorreu no Pari, na zona norte da capital paulista, nesta quarta (16/12. Bombeiros foram mobilizados para atender a ocorrência",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sp-onibus-eletrico-perde-controle-arrasta-10-carros-e-deixa-veiculo-em-pe",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "22:49",
+"t": "Alesp aprova projeto que autoriza implantação de hospital estadual em Mauá",
+"p": "Proposta de Rômulo Fernandes prevê unidade de alta complexidade para reduzir a sobrecarga na rede hospitalar regional",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4374868/alesp-aprova-projeto-que-autoriza-implantacao-de-hospital-estadual-em-maua",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "22:39",
+"t": "Polícia Militar resgata homem que caiu em rio durante fortes chuvas em SP",
+"p": "Homem foi salvo durante uma operação da PM, com uso de corda devido às fortes chuvas",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-militar-resgata-homem-que-caiu-em-rio-durante-fortes-chuvas-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "22:37",
+"t": "Moradores socorrem vizinha com câncer que teve casa alagada em São Paulo",
+"p": "Mulher perdeu \"praticamente tudo\" após água invadir o imóvel na zona norte após forte chuva atingir a capital paulista",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/moradores-socorrem-vizinha-com-cancer-que-teve-casa-alagada-em-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-16",
+"h": "22:14",
+"t": "Chuvas: CET não tem previsão para liberar carros ilhados na Marginal Tietê",
+"p": "Famílias ficam presas na Marginal Tietê após chuva alagar vias, mas CET aguarda nível da água abaixar para liberar circulação",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/chuvas-cet-nao-tem-previsao-para-liberar-carros-ilhados-na-marginal-tiete",
+"auto": true
+},
 {
 "d": "2026-12-16",
 "h": "21:28",
@@ -55132,159 +55284,6 @@
 "c": [],
 "src": "Gazeta de S.Paulo",
 "u": "https://www.gazetasp.com.br/brasil/maior-ponte-da-america-latina-tera-obra-de-r-116-bilhoes-dividida-entre-governos-e-empresas-entenda-quanto-cada-parte-vai-pagar/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "13:00",
-"t": "O que são os 'muros' gigantes que avançam para o mar em praia de Caraguatatuba?",
-"p": "Obra de engenharia hidráulica, na praia do Porto Novo, chama atenção de quem explora o Google Maps; estrutura tem função fundamental na cidade",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Caraguatatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/caraguatatuba/o-que-sao-os-muros-gigantes-que-avancam-para-o-mar-em-praia-de-caraguatatuba.html",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "13:00",
-"t": "Carro a serviço de deputado bate em moto e deixa jovem em estado grave",
-"p": "Um motociclista de 20 anos ficou gravemente ferido após uma colisão com um carro na tarde de segunda-feira (23/11), na avenida Doutor Ernani Pires Domingues, na zona norte de Rio Preto. O jovem foi socorrido inconsciente pelo Serviço de Atendimento Móvel de Urgência (Samu) e encaminhado ao Hospital de Base. Segundo…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/carro-a-servico-de-deputado-bate-em-moto-e-deixa-jovem-em-estado-grave/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "13:00",
-"t": "Jovem é ameaçado após programa sexual não realizado em Rio Preto",
-"p": "Um operador de 26 anos registrou um boletim de ocorrência por ameaça após receber mensagens pelo WhatsApp de uma pessoa desconhecida que exigia o pagamento de uma quantia em dinheiro. O caso foi comunicado à Polícia Civil na tarde de segunda-feira (23/11), em Rio Preto. Segundo o relato da vítima, o autor das…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/jovem-e-ameacado-apos-programa-sexual-nao-realizado-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:59",
-"t": "Auxiliar de serviços gerais é rendido com ‘gravata’ e roubado em Marília",
-"p": "Crime foi praticado por dois homens desconhecidos, que imobilizaram a vítima e fugiram levando dinheiro e documento.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/auxiliar-de-servicos-gerais-e-rendido-com-gravata-e-roubado-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:59",
-"t": "Adolescente é agredido com socos, chutes e taco de madeira em Rio Preto",
-"p": "Um adolescente de 17 anos registrou um boletim de ocorrência por lesão corporal após relatar ter sido agredido por dois homens na manhã do último sábado (21/11), na casa do avô, no distrito de Engenheiro Schmitt, em Rio Preto. O caso foi comunicado à Polícia Civil na segunda-feira (23). Segundo o registro policial,…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/adolescente-e-agredido-com-socos-chutes-e-taco-de-madeira-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:56",
-"t": "Prefeitura de SP publica decreto para realização da Copa do Mundo Feminina",
-"p": "Decreto permite uma flexibilização da Lei Cidade Limpa em áreas oficiais da competição; SP deve receber 10 jogos, incluindo um da Seleção",
-"tema": "Decretos",
-"s": "decreto",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-publica-decreto-para-realizacao-da-copa-do-mundo-feminina",
-"auto": true,
-"org": "Prefeitura"
-},
-{
-"d": "2026-11-24",
-"h": "12:51",
-"t": "Desempregado é preso pela PM com mais de 22 quilos de drogas em Marília",
-"p": "Polícia Militar chegou ao imóvel após denúncia de suspeito armado no local, onde encontrou maconha, crack, cocaína e haxixe.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/desempregado-e-preso-pela-pm-com-mais-de-22-quilos-de-drogas-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:48",
-"t": "Passageira que denunciou motorista de app por xenofobia diz que se sentiu humilhada: ‘Angustiante’",
-"p": "Vídeo mostra ataques xenofóbicos de motorista de app contra nordestina em Rio Preto, SP A passageira baiana que denunciou à Polícia um motorista de app por xenofobia, após discussão sobre escala 5×2, relata ao g1 que se sentiu humilhada e rejeitada com os ataques xenofóbicos feitos pelo condutor durante uma corrida…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/passageira-que-denunciou-motorista-de-app-por-xenofobia-diz-que-se-sentiu-humilhada-angustiante/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:48",
-"t": "Prefeitura de Rio Preto recebe autorização para retirar árvores e retomar obras na Avenida Murchid",
-"p": "Avenida Murchid Homsi em Rio Preto (SP) Reprodução/TV TEM A Prefeitura de São José do Rio Preto (SP) anunciou nesta segunda-feira (23) que vai prosseguir com as obras de infraestrutura na Avenida Murchid Homsi, que preveem a retirada de árvores nativas, após receber o aval da Companhia Ambiental do Estado de São…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/prefeitura-de-rio-preto-recebe-autorizacao-para-retirar-arvores-e-retomar-obras-na-avenida-murchid/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:48",
-"t": "Foragido por matar ex-esposa a facadas em SP é preso às margens da BR-251",
-"p": "Ex-marido invade a casa e mata mulher a facada na frente da enteada em Jales Um homem, de 49 anos, que era procurado por matar a ex-esposa em Jales (SP), foi preso pela Polícia Militar às margens da BR-251, em Curral de Dentro, nesta segunda-feira (23). O crime ocorreu na última sexta-feira (20) e a […]",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Jales"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/foragido-por-matar-ex-esposa-a-facadas-em-sp-e-preso-as-margens-da-br-251/",
-"auto": true
-},
-{
-"d": "2026-11-24",
-"h": "12:41",
-"t": "Prefeitura de Fernandópolis convida população para participar da produção do Presépio Vivo",
-"p": "Com os preparativos para o Fernatal em andamento, o Coletivo Ciatria, encarregado de montar o Presépio Vivo, abriu convite aos moradores para participarem da produção da encenação natalina deste ano, que traz o tema “Uma Luz na Manjedoura”. A reunião preparatória está marcada para esta quarta-feira (25), às 19h, no…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-fernandopolis-convida-populacao-para-participar-da-producao-do-presepio-vivo/",
 "auto": true
 }
 ]
