@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-19T18:15:19-03:00",
-"novos_nesta_coleta": 31,
+"atualizado": "2026-12-19T20:53:32-03:00",
+"novos_nesta_coleta": 37,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,7 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário)"
+"Diários Oficiais municipais (Querido Diário, 91 cidades com edição recente)"
 ],
 "fontes_com_erro": [
 {
@@ -50,6 +50,269 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-19",
+"h": "20:49",
+"t": "Atendimento telefônico do Saae/Sorocaba é restabelecido neste sábado (19)",
+"p": "O Serviço Autônomo de Água e Esgoto (Saae) de Sorocaba informa que, neste sábado (19), foi totalmente restabelecido o funcionamento dos telefones 0800 770 11 95 (ligação gratuita) e (15) 3224-5800, que estavam temporariamente fora de operação devido a problemas técnicos da operadora responsável. O assistente…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/atendimento-telefonico-do-saae-sorocaba-e-restabelecido-neste-sabado-19/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "20:30",
+"t": "Espécie de árvore da América do Sul foi levada ao exterior para salvar solo mas 150 anos depois virou praga capaz de secar reservas de água na região",
+"p": "Em 1877, a Índia levou uma árvore originária da América do Sul, a Prosopis juliflora, conhecida como mesquite, para combater a desertificação e estabilizar dunas. Na época, as autoridades acreditavam que a espécie ajudaria a recuperar áreas degradadas. No entanto, quase 150 anos depois, a árvore se espalhou sem…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/especie-de-arvore-da-america-do-sul-foi-levada-ao-exterior-para-salvar-solo-mas-150-anos-depois-virou-praga-capaz-de-secar-reservas-de-agua-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "20:14",
+"t": "Menino de 5 anos morre após se ferir com linha de pipa",
+"p": "Criança andava de bicicleta enquanto o irmão soltava pipa; menino foi levado à UPA, mas não resistiu aos ferimentos.",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/menino-de-5-anos-morre-apos-se-ferir-com-linha-de-pipa/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:48",
+"t": "Agente de trânsito é agredido durante desfile de Natal em Campinas",
+"p": "Servidor levou socos de motociclista após discussão durante operação na Glicério; agente foi levado ao hospital",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/agente-de-transito-e-agredido-durante-desfile-de-natal-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:36",
+"t": "Ex-vereador é suspeito de esfaquear vereador durante briga motivada por questão política",
+"p": "Um ex-vereador de General Salgado, no interior de São Paulo, é investigado sob suspeita de esfaquear um vereador em exercício após um desentendimento em frente a um bar no distrito de São Luiz do Japiúba, na noite da última quinta-feira (17). Conforme registrado no boletim de ocorrência, a confusão aconteceu por…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"General Salgado"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/ex-vereador-e-suspeito-de-esfaquear-vereador-durante-briga-motivada-por-questao-politica/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:36",
+"t": "Polícia Civil deflagra operação contra venda irregular de medicamentos e cosméticos em Fernandópolis",
+"p": "A Polícia Civil, por meio da Coordenadoria dos Distritos Policiais de Fernandópolis, realizou na manhã desta sexta-feira (18) uma operação para cumprir dois mandados judiciais de busca e apreensão voltados ao combate à comercialização clandestina de medicamentos e produtos estéticos no município. A ação contou com…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-deflagra-operacao-contra-venda-irregular-de-medicamentos-e-cosmeticos-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:32",
+"t": "Tempestade causa 59 ocorrências em Campinas; veja bairros afetados",
+"p": "Defesa Civil registrou 38 quedas de árvores e cinco imóveis em risco após tempestade deste sábado (19)",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/tempestade-em-campinas-causa-59-ocorrencias-veja-bairros-afetados/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:30",
+"t": "Polícia Civil deflagra operação contra venda irregular de medicamentos e cosméticos em Fernandópolis",
+"p": "A Polícia Civil, por meio da Coordenadoria dos Distritos Policiais de Fernandópolis, realizou na manhã desta sexta-feira (18) uma operação para cumprir dois mandados judiciais de busca e apreensão voltados ao combate à comercialização clandestina de medicamentos e produtos estéticos no município. A ação contou com…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-civil-deflagra-operacao-contra-venda-irregular-de-medicamentos-e-cosmeticos-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:27",
+"t": "Ex-vereador é suspeito de esfaquear vereador durante briga motivada por questão política",
+"p": "Um ex-vereador de General Salgado, no interior de São Paulo, é investigado sob suspeita de esfaquear um vereador em exercício após um desentendimento em frente a um bar no distrito de São Luiz do Japiúba, na noite da última quinta-feira (17). Conforme registrado no boletim de ocorrência, a confusão aconteceu por…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"General Salgado"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/ex-vereador-e-suspeito-de-esfaquear-vereador-durante-briga-motivada-por-questao-politica/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:12",
+"t": "Fazenda Grande ganha praça revitalizada com novos espaços de lazer para crianças e famílias",
+"p": "Foto: Prefeitura de Jundiaí Novos brinquedos, áreas de descanso e contato com a natureza fazem parte do projeto, que contou com a participação dos moradores.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/fazenda-grande-ganha-praca-revitalizada-com-novos-espacos-de-lazer-para-criancas-e-familias/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:05",
+"t": "Polícia Civil liberta quatro reféns e prende cinco suspeitos de roubo a transportadora",
+"p": "Uma ação da Polícia Civil resultou no resgate de quatro pessoas mantidas em cativeiro e na prisão em flagrante de cinco homens na última quinta-feira (17), em Guarulhos, na Região Metropolitana de São Paulo. Os detidos são investigados por envolvimento no assalto a uma transportadora e por participação no tráfico…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos",
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-civil-liberta-quatro-refens-e-prende-cinco-suspeitos-de-roubo-a-transportadora/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:04",
+"t": "Polícia Civil prende casal suspeito de liderar quadrilha de roubo de cargas e sequestro",
+"p": "A Polícia Civil prendeu, na sexta-feira (18), um casal apontado como integrante de uma organização criminosa especializada em roubos de carga e extorsão mediante sequestro ao longo da Rodovia Fernão Dias, na altura do Jaçanã, zona norte da capital paulista. Durante a operação, os agentes também recuperaram um lote…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-civil-prende-casal-suspeito-de-liderar-quadrilha-de-roubo-de-cargas-e-sequestro/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "19:01",
+"t": "José Sarney segue internado na UTI em São Paulo com quadro estável Mostrar código",
+"p": "No Hospital Sírio-Libanês, o atendimento do ex-mandatário é coordenado por uma equipe médica liderada pelos doutores Roberto Kalil Filho, David Uip e Raul Cutait",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375455/jose-sarney-segue-internado-na-uti-em-sao-paulo-com-quadro-estavel-mostrar-codigo",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:37",
+"t": "Homem é encontrado morto, de cueca e esfaqueado, em praça de Rio Preto",
+"p": "Um homem ainda não identificado foi encontrado morto pela Polícia Militar na madrugada desta sexta-feira (19/12), em uma praça na rua Capitão Faustino de Almeida, em frente ao posto Chiesa Park, no bairro Parque Industrial, em Rio Preto. Segundo apurado pela Gazeta de Rio Preto, por volta das 3h30, uma Unidade de…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-encontrado-morto-de-cueca-e-esfaqueado-em-praca-de-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:37",
+"t": "Aposentada de 88 anos é detida por dívida de pensão alimentícia em Rio Preto",
+"p": "Uma aposentada de 88 anos foi detida na tarde desta sexta-feira (18/12), no Poupatempo de Rio Preto, em cumprimento a um mandado de prisão civil por dívida de pensão alimentícia. A abordagem ocorreu por volta das 17h15, na região central. Segundo o boletim de ocorrência, o mandado foi expedido pela 2ª Vara da…",
+"tema": "Contas públicas",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/aposentada-de-88-anos-e-detida-por-divida-de-pensao-alimenticia-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:33",
+"t": "São Paulo tenta renegociar dívida com Lucas em novo contrato",
+"p": "Rubens Chiri / saopaulolfc.net Desde seu retorno ao São Paulo, em 2023, Lucas disputou 116 partidas, marcou 26 gols e distribuiu 12 assistências",
+"tema": "Contas públicas",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-tenta-renegociar-divida-com-lucas-em-novo-contrato/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:32",
+"t": "Reforma tributária: governo propõe adiar início da cobrança de novos impostos para março de 2027",
+"p": "Foto: Imagem ilustrativa/Tribuna de Jundiaí Medida atende a pedido de entidades empresariais e busca ampliar o prazo de adaptação das empresas ao novo sistema tributário; mudança ainda depende de aprovação do STF.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/reforma-tributaria-governo-propoe-adiamento-marco-2027/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:30",
+"t": "São Bernardo inaugura nova Arena de Bike Cross às margens da Rodovia Anchieta",
+"p": "Equipamento voltado ao lazer e à prática de esportes radicais, no Terra Nova, foi inaugurado neste sábado e reuniu jovens campeões brasileiros na modalidade BMX Freestyle",
+"tema": "Transporte",
+"s": "entregue",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375459/sao-bernardo-inaugura-nova-arena-de-bike-cross-as-margens-da-rodovia-anchieta",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:20",
+"t": "Governo de SP anuncia pacote de R$ 230 milhões para recuperar cidades do Alto Tietê atingidas pelas chuvas",
+"p": "Em visita ao Alto Tietê, o governador de São Paulo, Tarcísio de Freitas, anunciou neste sábado (19) investimentos de R$ 230 milhões para apoiar as cidades atingidas pelas chuvas na última semana na região. Do total, R$ 100 milhões serão destinados a linhas de crédito com juros subsidiados para empresas e…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-anuncia-pacote-de-r-230-milhoes-para-recuperar-cidades-do-alto-tiete-atingidas-pelas-chuvas/",
+"auto": true
+},
 {
 "d": "2026-12-19",
 "h": "18:04",
@@ -131,6 +394,18 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/policia/homem-de-51-anos-e-morto-a-facadas-no-bairro-banzato-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:50",
+"t": "Idosos com 60 anos ou mais devem ficar atentos a documento obrigatório que pode evitar multa de quase R$ 300, sete pontos na CNH e remoção do veículo",
+"p": "Estacionar em uma vaga reservada para idosos, mesmo tendo 60 anos ou mais, pode resultar em multa de quase R$ 300, sete pontos na Carteira Nacional de Habilitação (CNH) e remoção do veículo. Embora o direito seja garantido por lei, a utilização desses espaços exige um documento específico: a credencial de…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/idosos-com-60-anos-ou-mais-devem-ficar-atentos-a-documento-obrigatorio-que-pode-evitar-multa-de-quase-r-300-sete-pontos-na-cnh-e-remocao-do-veiculo/",
 "auto": true
 },
 {
@@ -1703,6 +1978,42 @@
 "src": "Santa Portal",
 "u": "https://santaportal.com.br/baixada/motoristas-poderao-receber-agua-e-alimentacao-apos-longos-bloqueios-em-rodovias-de-sp/",
 "auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 27.500,00 e dá outras providências",
+"p": "Decreto nº 460, publicado no Diário Oficial do município em 19/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-19/9e41794c3c3f0fa48f2e2490f4946f5c91a672de.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 460",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-19",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 72.500,00 e dá outras providências",
+"p": "Decreto nº 461, publicado no Diário Oficial do município em 19/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-19/9e41794c3c3f0fa48f2e2490f4946f5c91a672de.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 461",
+"qd": true,
+"mun": true
 },
 {
 "d": "2026-12-19",
@@ -5171,6 +5482,96 @@
 },
 {
 "d": "2026-12-18",
+"h": "06:00",
+"t": "Mirante do Paranapanema: Dispõe sobre: “Nomeação de Membros do Conselho",
+"p": "Decreto nº 4.901, publicado no Diário Oficial do município em 18/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Mirante do Paranapanema"
+],
+"src": "Diário Oficial de Mirante do Paranapanema",
+"u": "https://data.queridodiario.ok.org.br/3530201/2026-12-18/a7c34f6ebf72ec4ed296389ad91b62a51664aece.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.901",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-18",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 1.350.000,00 e dá outras providências",
+"p": "Decreto nº 459, publicado no Diário Oficial do município em 18/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-18/d21bfcdf9a9505a7a4bb91a69123db196a04d4ca.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 459",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-18",
+"h": "06:00",
+"t": "Sarutaiá: Dispõe sobre a nomeação dos membros do Conselho Municipal de Acompanhamento e Controle Social do Fundeb – CACS-FUNDEB, para o quadriênio 2027/2030",
+"p": "Decreto nº 71, publicado no Diário Oficial do município em 18/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Sarutaiá"
+],
+"src": "Diário Oficial de Sarutaiá",
+"u": "https://data.queridodiario.ok.org.br/3551207/2026-12-18/12e19e587078639cb752844a468e30c102095695.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 71",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-18",
+"h": "06:00",
+"t": "São Manuel: Abre o crédito adicional no valor de R$ 5.000,00 (cinco mil reais)",
+"p": "Decreto nº 4.524, publicado no Diário Oficial do município em 18/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Manuel"
+],
+"src": "Diário Oficial de São Manuel",
+"u": "https://data.queridodiario.ok.org.br/3550100/2026-12-18/62ed734e69fa4a7110d64be59f01510d2e6f6ce1.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.524",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-18",
+"h": "06:00",
+"t": "São Manuel: Abre o crédito adicional no valor de R$ 3.000,00 (três mil reais)",
+"p": "Decreto nº 4.527, publicado no Diário Oficial do município em 18/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Manuel"
+],
+"src": "Diário Oficial de São Manuel",
+"u": "https://data.queridodiario.ok.org.br/3550100/2026-12-18/62ed734e69fa4a7110d64be59f01510d2e6f6ce1.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.527",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-18",
 "h": "05:00",
 "t": "Gramado do Mineirão será interditado por tempo indeterminado em Marília",
 "p": "Chuvas frequentes e utilização intensa do campo contribuíram para a deterioração do espaço esportivo, segundo o município.",
@@ -8331,6 +8732,186 @@
 "auto": true,
 "org": "Prefeitura",
 "num": "Créditos 17/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Parisi: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 17/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Parisi"
+],
+"src": "Diário Oficial de Parisi",
+"u": "https://data.queridodiario.ok.org.br/3536257/2026-12-17/e62a2f2018d219eb6839e2c9307af9a1d9e2b98f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 17/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Osasco: Dispõe sobre a atualização do valor da Unidade Fiscal do Município de Osasco, instituída pela Lei Complementar nº 98, de 27 de novembro de 2001",
+"p": "Decreto nº 15.375, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Osasco"
+],
+"src": "Diário Oficial de Osasco",
+"u": "https://data.queridodiario.ok.org.br/3534401/2026-12-17/1dca4a3d684990c8ec3feeb74c5453bbcbc65d87.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 15.375",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Osasco: Altera o Decreto nº 15.206, de 14 de agosto de 2026, que dispõe sobre a realização de censo",
+"p": "Decreto nº 15.377, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Osasco"
+],
+"src": "Diário Oficial de Osasco",
+"u": "https://data.queridodiario.ok.org.br/3534401/2026-12-17/1dca4a3d684990c8ec3feeb74c5453bbcbc65d87.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 15.377",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 8.114.078,50 e dá outras providências",
+"p": "Decreto nº 457, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-17/fd328deddb163d6400e398056ff17fb1618b397f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 457",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Santa Maria da Serra: Dispõe sobre a nomeação dos membros do Conselho Municipal de Acompanhamento e Controle Social do FUNDEB — CACS-FUNDEB, para o quadriênio 2027-2030, e dá outras providências.\" 0",
+"p": "Decreto nº 3806, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Santa Maria da Serra"
+],
+"src": "Diário Oficial de Santa Maria da Serra",
+"u": "https://data.queridodiario.ok.org.br/3547007/2026-12-17/c6769e1e69753fbfba0249de637330aaa1b8415c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 3806",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Rio Claro: Altera o Art. 1º do Decreto Municipal nº 13.938, de 17 de setembro de 2026.)",
+"p": "Decreto nº 14.026, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Rio Claro"
+],
+"src": "Diário Oficial de Rio Claro",
+"u": "https://data.queridodiario.ok.org.br/3543907/2026-12-17/0f9e1cd2970fa3e0997cdb9b8c27c2a68ac50f6a.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 14.026",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Rio Claro: Institui Permissão de Uso de imóvel locado",
+"p": "Decreto nº 14.027, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Rio Claro"
+],
+"src": "Diário Oficial de Rio Claro",
+"u": "https://data.queridodiario.ok.org.br/3543907/2026-12-17/0f9e1cd2970fa3e0997cdb9b8c27c2a68ac50f6a.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 14.027",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "São Manuel: Dispõe sobre o Lançamento e a Arrecadação dos Tributos Municipais de São Manuel no Exercício Financeiro de 2027",
+"p": "Decreto nº 4525, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Manuel"
+],
+"src": "Diário Oficial de São Manuel",
+"u": "https://data.queridodiario.ok.org.br/3550100/2026-12-17/8ac35787fd66f22e80ffb401cb8c569664d8886c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4525",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "São Manuel: Dispõe sobre a Correção Monetária da Base de Cálculo dos Tributos e Multas Municipais de São Manuel para o Exercício Financeiro de 2027",
+"p": "Decreto nº 4526, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Manuel"
+],
+"src": "Diário Oficial de São Manuel",
+"u": "https://data.queridodiario.ok.org.br/3550100/2026-12-17/8ac35787fd66f22e80ffb401cb8c569664d8886c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4526",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-17",
+"h": "06:00",
+"t": "Tapiraí: Dispõe sobre a Programação Finan- ceira e o Cronograma Mensal de De- sembolso para o Exercício de 2027",
+"p": "Decreto nº 088, publicado no Diário Oficial do município em 17/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Tapiraí"
+],
+"src": "Diário Oficial de Tapiraí",
+"u": "https://data.queridodiario.ok.org.br/3553500/2026-12-17/0a91ec384c048fa68306739d5fae15eeeff1be7b.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 088",
 "qd": true,
 "mun": true
 },
@@ -55007,517 +55588,6 @@
 "c": [],
 "src": "Gazeta de S.Paulo",
 "u": "https://www.gazetasp.com.br/brasil/trabalhador-terceirizado-da-havan-morre-prensado-por-elevador-durante-manutencao-em-loja-instalada-dentro-de-shopping-em-sc/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:22",
-"t": "Vereador do PT quer tombar calçadas de Piso Paulista, marca histórica de SP",
-"p": "Nabil Bonduki acionou Prefeitura de São Paulo para pedir tombamento das calçadas públicas com desenho feito por Mirthes Bernardes",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/vereador-do-pt-quer-tombar-calcadas-de-piso-paulista-marca-historica-de-sp",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:22",
-"t": "Dornelas aciona Comissão de Ética contra Rillo após ser chamado de “sem vergonha”",
-"p": "Vereador pede suspensão do mandato ou outras sanções por declarações durante debate sobre empréstimo de R$ 49,9 milhões para a Saúde",
-"tema": "Saúde",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/dornelas-aciona-comissao-de-etica-contra-rillo-apos-ser-chamado-de-sem-vergonha/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:15",
-"t": "Suítes cápsula: 20 módulos chineses de quase 10 metros chegam prontos ao Chile com automação inteligente e dispensam obras tradicionais no turismo",
-"p": "A logística global e o setor hoteleiro acabam de ganhar um novo capítulo na América do Sul. Um lote com 20 cápsulas inteligentes desembarcou no porto de Valparaíso, no Chile. Fabricadas na China, as estruturas modulares de 9,6 metros de comprimento dispensam a necessidade de obras tradicionais e chegam prontas para…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Valparaíso"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/turismo/suites-capsula-20-modulos-chineses-de-quase-10-metros-chegam-prontos-ao-chile-com-automacao-inteligente-e-dispensam-obras-tradicionais-no-turismo/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:14",
-"t": "Semifinais da Taça Cidade de Sorocaba 2026 começam neste domingo (29)",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria de Esporte e Qualidade de Vida (Sequav), promove, na manhã deste domingo (29), os jogos de ida válidos pelas semifinais da Taça Cidade de Sorocaba 2026. Os times AE Maria Eugênia x AA Vila Helena e AA Magnólia x AA Vila Haro/América/Inicial Transportes se enfrentam…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/semifinais-da-taca-cidade-de-sorocaba-2026-comecam-neste-domingo-29/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:13",
-"t": "DPBEA terá evento de adoção de cães neste sábado",
-"p": "Evento gratuito do DPBEA terá vacinação e microchipagem para animais acompanhados dos tutores; cerca de 10 pets estarão à espera de uma nova família",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/dpbea-tera-evento-de-adocao-de-caes-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:10",
-"t": "Organiquê Origem esgota 1ª torre e realiza assinatura de contratos em Rio Preto",
-"p": "Efeito UFSCar e conceito de bairro planejado transformam empreendimento da CITZ Desenvolvimento Imobiliário em sucesso de reservas no pré-lançamento",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/organique-origem-esgota-1a-torre-e-realiza-assinatura-de-contratos-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:01",
-"t": "Prefeitura remarca pregão para obras no Poliesportivo Tatá",
-"p": "Licitação prevê instalação de iluminação e tatame; empresas podem cadastrar propostas até o horário da sessão.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-remarca-pregao-para-obras-no-poliesportivo-tata/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:00",
-"t": "Sabesp tem maior ciclo de investimentos da história e fundo estadual contém tarifas",
-"p": "O Estado de São Paulo atravessa o maior ciclo de investimentos em saneamento básico de sua história após a desestatização da Sabesp concluída em 2024, somando mais de R$ 30 bilhões em obras para ampliar o acesso à água tratada e ao esgotamento sanitário. De acordo com dados apresentados pelo governo estadual, o…",
-"tema": "Saneamento",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/sabesp-tem-maior-ciclo-de-investimentos-da-historia-e-fundo-estadual-contem-tarifas/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "12:00",
-"t": "Defesa Civil mantém operação especial em SP diante de nova previsão de chuva nesta quinta; 62 alertas já foram enviados à população",
-"p": "A previsão de chuva persistente, com intensidade moderada a forte, mantém a Defesa Civil de São Paulo em alerta nesta quinta-feira (26/11). Mesmo com a redução dos volumes esperados em cidades do litoral norte, o risco de alagamentos, enxurradas e deslizamentos continua elevado. Desde a meia-noite de quarta-feira…",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/defesa-civil-mantem-operacao-especial-em-sp-diante-de-nova-previsao-de-chuva-nesta-quinta-62-alertas-ja-foram-enviados-a-populacao/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:55",
-"t": "Cantarella anuncia parcelamento quinzenal da licença-prêmio e estuda pagamento em dinheiro",
-"p": "O prefeito de Fernandópolis, João Paulo Cantarella, anunciou que vai regulamentar o parcelamento da licença-prêmio dos servidores municipais em blocos de 15 dias. O anúncio foi feito por meio de um vídeo nas redes sociais gravado ao lado dos vereadores Daniel Domênicis (Daniel da Saúde) e Janaina Enfermeira, que…",
-"tema": "Saúde",
-"s": "anunciado",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/cantarella-anuncia-parcelamento-quinzenal-da-licenca-premio-e-estuda-pagamento-em-dinheiro/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:50",
-"t": "Alunos da EMEF Pedro Malavazzi celebram lançamento de livros em noite de autógrafos em Fernandópolis",
-"p": "Os estudantes da Escola Municipal de Ensino Fundamental (EMEF) Pedro Malavazzi participam na próxima terça-feira (1º), às 19h, da Noite de Autógrafos do projeto “Estante Mágica”, no Teatro Municipal de Fernandópolis. A iniciativa, apoiada pela Prefeitura de Fernandópolis por meio da Secretaria Municipal de…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/alunos-da-emef-pedro-malavazzi-celebram-lancamento-de-livros-em-noite-de-autografos-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:49",
-"t": "Cinema gratuito em Ilhabela exibe 'Wicked: Parte II', 'A Odisseia' e animações; veja como reservar",
-"p": "Sessões no Centro Cultural da Vila ocorrem de sexta-feira (27) a domingo (29); programação inclui ainda 'Super Mario Galaxy' e 'Trolls 3'",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Ilhabela"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/ilhabela/cinema-gratuito-em-ilhabela-exibe-wicked-parte-ii-a-odisseia-e-animacoes-veja-como-reservar.html",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:49",
-"t": "GCM prende homem por tráfico de drogas e localiza corpo às margens do rio Sorocaba",
-"p": "A Guarda Civil Municipal (GCM) de Sorocaba prendeu um homem de 29 anos de idade, por tráfico de drogas, na tarde de quarta-feira (25), durante patrulhamento preventivo no Parque São Bento. Durante as diligências, os agentes também localizaram um corpo às margens do rio Sorocaba, nos arredores. Por volta das 16h, a…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/gcm-prende-homem-por-trafico-de-drogas-e-localiza-corpo-as-margens-do-rio-sorocaba/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:48",
-"t": "Casa do Cidadão Zeladoria Móvel estará no Jardim dos Estados de 1º a 11 de dezembro",
-"p": "A Casa do Cidadão Zeladoria Móvel estará, entre os dias 1º e 11 de dezembro, na Avenida Abraham Lincoln, 49, no Jardim dos Estados. O atendimento gratuito ocorrerá das 9h às 16h, exceto na terça-feira (1º) e na sexta (11), quando a unidade atenderá das 11h às 15h, sem necessidade de agendamento prévio. Promovida […]",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/casa-do-cidadao-zeladoria-movel-estara-no-jardim-dos-estados-de-1o-a-11-de-dezembro/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:48",
-"t": "Motocicleta furtada é encontrada pela GCM em mata no Parque das Laranjeiras",
-"p": "Foto: GCM A Guarda Civil Municipal (GCM) de Sorocaba localizou, na manhã de quinta-feira (26), uma motocicleta furtada, que estava abandonada em área de mata no Parque das Laranjeiras, Zona Norte da cidade. O caso ocorreu durante patrulhamento preventivo da GCM pelo bairro. Na ocasião, a equipe identificou rastros…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/motocicleta-furtada-e-encontrada-pela-gcm-em-mata-no-parque-das-laranjeiras/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:47",
-"t": "TJ-SP derruba lei de Marília contra adultização infantil e aponta censura",
-"p": "'Lei Felca' de Marília proibia apresentações de conteúdo erótico, sensual ou sexualmente explícito destinadas a crianças e adolescentes ou com a participação desse público.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/tj-sp-derruba-lei-de-marilia-contra-adultizacao-infantil-e-aponta-censura/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:46",
-"t": "Conferência Municipal debate políticas de proteção à infância e adolescência em Fernandópolis",
-"p": "A Secretaria Municipal de Assistência Social de Fernandópolis, por meio do Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA), promoveu na quarta-feira (25) a 13ª Conferência Municipal dos Direitos da Criança e do Adolescente. Realizado na Unifef, o encontro reuniu integrantes do poder público,…",
-"tema": "Assistência social",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/conferencia-municipal-debate-politicas-de-protecao-a-infancia-e-adolescencia-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:45",
-"t": "Urbana Bar tem festa disco e house music em Santos",
-"p": "Programação reúne festa disco dos anos 80, house music, coquetelaria e participação no Festival Petiscaria, no Centro Histórico de Santos.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/etc/urbana-bar-tem-festa-disco-e-house-music-em-santos/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:44",
-"t": "Preparativos do Presépio Vivo 2026 começam em Fernandópolis com abertura de vagas para voluntários",
-"p": "Os preparativos para o Presépio Vivo 2026, intitulado “Uma Luz na Manjedoura” e um dos destaques da programação oficial do FerNatal em Fernandópolis, tiveram início oficial nesta quarta-feira (25). O Coletivo Ciatria, grupo cultural encarregado da montagem, reuniu os primeiros voluntários no salão da Igreja Nossa…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/preparativos-do-presepio-vivo-2026-comecam-em-fernandopolis-com-abertura-de-vagas-para-voluntarios/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:43",
-"t": "Sessão extra de “O Mistério da Princesa Desaparecida” lota Teatro Municipal em Fernandópolis",
-"p": "A 29ª Mostra Estudantil de Teatro de Fernandópolis promoveu, na noite desta quarta-feira (25), uma apresentação extra do espetáculo “O Mistério da Princesa Desaparecida” no Teatro Municipal da cidade. Encenada por alunos da Escola Estadual Afonso Cáfaro, a peça reuniu público de diversas idades e registrou casa…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/sessao-extra-de-o-misterio-da-princesa-desaparecida-lota-teatro-municipal-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:42",
-"t": "Taça Brigadeiro Tobias tem jogos de quartas de final e semifinal neste sábado (28)",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria de Esporte e Qualidade de Vida (Sequav), promove neste sábado (28) seis jogos válidos pela 11ª semana da Taça Brigadeiro Tobias/Futebol de Menores 2026. Estão agendadas três partidas pela fase quartas de final das categorias Sub-11 e Sub-13 e outras três pelas…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/taca-brigadeiro-tobias-tem-jogos-de-quartas-de-final-e-semifinal-neste-sabado-28/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:41",
-"t": "Prefeitura de Macedônia abre cadastro e atualização para comerciantes e autônomos",
-"p": "A Prefeitura de Macedônia está realizando o cadastramento e a atualização de dados de comerciantes, prestadores de serviços, trabalhadores autônomos e estabelecimentos instalados no município. A iniciativa busca reunir informações atualizadas sobre o setor local para apoiar ações voltadas ao fortalecimento…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Macedônia"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-macedonia-abre-cadastro-e-atualizacao-para-comerciantes-e-autonomos/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:40",
-"t": "Com alerta de “super El Niño” e até cinco ondas de calor, São Vicente reforça drenagem e prepara Defesa Civil para período de chuvas",
-"p": "O Brasil pode enfrentar um período de maior instabilidade climática entre setembro e novembro, com a possibilidade de até cinco ondas de calor durante o trimestre. O alerta consta na atualização do boletim do Instituto Nacional de Meteorologia (Inmet) sobre o El Niño. A previsão indica de três a cinco episódios de…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/com-alerta-de-super-el-nino-e-ate-cinco-ondas-de-calor-sao-vicente-reforca-drenagem-e-prepara-defesa-civil-para-periodo-de-chuvas/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:37",
-"t": "Carreta tomba na Rodovia Euclides da Cunha entre Valentim Gentil e Meridiano",
-"p": "Uma carreta tombou na manhã desta quinta-feira (26) na Rodovia Euclides da Cunha (SP-320), no trecho que liga os municípios de Valentim Gentil e Meridiano, no noroeste paulista. De acordo com os primeiros relatos, o condutor perdeu o controle da direção por razões que ainda serão esclarecidas, fazendo com que o…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Valentim Gentil",
-"Meridiano",
-"Cunha"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/carreta-tomba-na-rodovia-euclides-da-cunha-entre-valentim-gentil-e-meridiano/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:36",
-"t": "Aparecida: muro desaba com chuva, atinge carros e interdita 16 apartamentos",
-"p": "Segundo a Defesa Civil, 22 pessoas ficaram desalojadas e foram levadas para casas de familiares. Uma nova avaliação técnica está prevista",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/aparecida-muro-desaba-com-chuva-atinge-carros-e-interdita-16-apartamentos",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:35",
-"t": "Desvio de lombada pela contramão provoca colisão entre duas motos e deixa jovem ferido em Fernandópolis",
-"p": "Uma batida envolvendo duas motocicletas mobilizou equipes do Corpo de Bombeiros, da Polícia Militar, da Defesa Civil e da Secretaria de Trânsito após os dois veículos colidirem enquanto trafegavam pela Rua Brasil, no sentido bairro-centro. De acordo com os primeiros levantamentos realizados no local, o acidente…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/desvio-de-lombada-pela-contramao-provoca-colisao-entre-duas-motos-e-deixa-jovem-ferido-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:33",
-"t": "Tarcísio confirma continuidade do secretário de Educação e do controlador-geral do Estado",
-"p": "",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4370867/tarcisio-confirma-continuidade-do-secretario-de-educacao-e-do-controlador-geral-do-estado",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:33",
-"t": "Atacante de gigante brasileiro é preso dentro do CT em investigação por tentativa de homicídio, tráfico de drogas e suposta ligação com facção criminosa",
-"p": "O atacante David Corrêa da Fonseca, conhecido como DVD, do Vasco da Gama, foi preso na manhã desta quinta-feira (26), dentro do centro de treinamento do clube, em Jacarepaguá, no Rio de Janeiro. O jogador é alvo de uma investigação da Polícia Civil do Espírito Santo que apura a atuação de uma organização criminosa.…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/esportes/atacante-de-gigante-brasileiro-e-preso-dentro-do-ct-em-investigacao-por-tentativa-de-homicidio-trafico-de-drogas-e-suposta-ligacao-com-faccao-criminosa/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:31",
-"t": "O Grande Brinde: Giffa celebra uma década de história com novos sabores de cerveja e show em Jundiaí",
-"p": "Foto: Divulgação/Giffa Cervejaria Programação especial reúne lançamentos de cervejas artesanais, pratos tradicionais de boteco e apresentação da banda Reprise Inédita neste sábado (28).",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/gastronomia/o-grande-brinde-giffa-celebra-uma-decada-de-historia-com-novos-sabores-de-cerveja-e-show-em-jundiai/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:29",
-"t": "Procurado por homicídio é preso pela PM durante abordagem em Itaquaquecetuba",
-"p": "Policiais realizavam apoio ao Poupatempo, instalado em um shopping da cidade, quando abordaram o homem; crime aconteceu em 2022",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Itaquaquecetuba"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/policia/procurado-por-homicidio-e-preso-pela-pm-durante-abordagem-em-itaqua/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:29",
-"t": "Ex-companheiro invade residência, agride mulher e acaba preso em Marília",
-"p": "Caso será investigado pela Polícia Civil de Marília Crime foi atendido por equipe da Polícia Militar na noite desta quarta-feira (25), no Jardim Teotônio Vilela.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/ex-companheiro-invade-residencia-agride-mulher-e-acaba-preso-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:26",
-"t": "Homem é atropelado por caminhão na rodovia Anhanguera em Ribeirão Preto",
-"p": "Acidente aconteceu na altura do quilômetro 323 da rodovia Anhanguera, na manhã desta quinta-feira (26)",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/homem-atropelado-por-caminhao-na-rodovia-anhanguera-em-ribeirao-preto/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:25",
-"t": "Instituto KondZilla recebe reconhecimento do Ministério da Cultura",
-"p": "Certificação integra a instituição à Rede Nacional de Escolas Livres de Formação em Arte e Cultura e reconhece o trabalho desenvolvido com jovens das periferias.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/etc/instituto-kondzilla-recebe-reconhecimento-do-ministerio-da-cultura/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:24",
-"t": "Mudança no transporte público do Litoral de SP vai alterar linhas de ônibus e permitir viagens com integração gratuita a partir de dezembro",
-"p": "O transporte público de Caraguatatuba, no litoral norte de São Paulo, terá mudanças a partir de 1º de dezembro. A implantação do sistema Conexão Caraguá vai alterar itinerários, horários e atendimento de linhas que circulam pela região central do município. A primeira etapa do projeto contemplará sete bairros:…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Caraguatatuba",
-"São Paulo"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/mudanca-no-transporte-publico-do-litoral-de-sp-vai-alterar-linhas-de-onibus-e-permitir-viagens-com-integracao-gratuita-a-partir-de-dezembro/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:23",
-"t": "Caminhão carregado com leite pega fogo na SP-294 entre Pompeia e Quintana",
-"p": "Caminhão pegou fogo na SP-294 em Pompeia Motorista agiu rápido ao estacionar no acostamento e saiu ileso do incêndio na rodovia Comandante João Ribeiro de Barros.",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Quintana"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/caminhao-carregado-com-leite-pega-fogo-na-sp-294-entre-pompeia-e-quintana/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:15",
-"t": "Decoração de Natal em São Paulo vira piada nas redes com críticas a projeto “feio e mal feito” de até R$ 7 milhões e denúncia ao Ministério Público",
-"p": "A decoração de Natal de São Paulo virou motivo de críticas e ironias nas redes sociais. Imagens de enfeites instalados na capital provocaram reclamações sobre a aparência das estruturas. A repercussão ganhou força em meio aos questionamentos sobre o orçamento da programação natalina da Prefeitura. O projeto Natal…",
-"tema": "Contas públicas",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/decoracao-de-natal-em-sao-paulo-vira-piada-nas-redes-com-criticas-a-projeto-feio-e-mal-feito-de-ate-r-7-milhoes-e-denuncia-ao-ministerio-publico/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:13",
-"t": "Chuvas intensas e calor extremo: Jundiaí busca novas estratégias com o Estado para enfrentar mudanças climáticas",
-"p": "Especialistas do Instituto de Pesquisas Ambientais estiveram em Jundiaí, em reunião com governantes no Paço Municipal - Foto: Prefeitura de Jundiaí Especialistas estaduais apresentaram ferramentas, planos e possibilidades de compartilhamento de dados para auxiliar o município no enfrentamento de eventos climáticos…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-estrategias-enfrentamento-mudancas-climaticas/",
 "auto": true
 }
 ]
