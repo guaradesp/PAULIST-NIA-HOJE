@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-19T14:38:08-03:00",
-"novos_nesta_coleta": 113,
+"atualizado": "2026-12-19T18:15:19-03:00",
+"novos_nesta_coleta": 31,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,7 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário, 87 cidades com edição recente)"
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
@@ -50,6 +50,417 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-19",
+"h": "18:04",
+"t": "Polícia localiza três envolvidos em atropelamento que deixou cinco feridos em Várzea Paulista",
+"p": "Foto: Tribuna de Jundiaí Homens foram localizados neste sábado (19), em Jundiaí e Várzea Paulista, após trabalho integrado das polícias Militar e Civil.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Várzea Paulista",
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/policia/policia-localiza-envolvidos-atropelamento-varzea-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:00",
+"t": "Mulher é atropelada por moto na Praça da Concórdia",
+"p": "Vítima de 35 anos sofreu fratura na perna após atropelamento e foi socorrida pelo Samu ao Hospital Mário Gatti.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/mulher-e-atropelada-por-moto-na-praca-da-concordia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:00",
+"t": "Santos entra em nível de atenção no Plano Calor após sensação térmica superar 36°C",
+"p": "Reprodução/Ilustração Prefeitura de Santos Santos entrou em nível 2 - Atenção do Plano Calor neste sábado (19), após o índice de calor ultrapassar 36°C por pelo menos quatro horas.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santos-entra-em-nivel-de-atencao-no-plano-calor-apos-sensacao-termica-superar-36c/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:00",
+"t": "Polícia cumpre mandado em Santos contra golpe do ‘falso advogado’ que fazia vítimas no RS",
+"p": "Divulgação/Polícia Civil Segundo a investigação, idosos caíram no golpe do 'falso advogado' por acreditarem que teriam direito a receber entre R$ 50 mil e R$ 94 mil.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/policia/policia-cumpre-mandado-em-santos-contra-golpe-do-falso-advogado-que-fazia-vitimas-no-rs/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:57",
+"t": "Moradores do Jardim Pantanal sofrem com enchentes: \"Ilhados e sem comida\"",
+"p": "Após dias de forte chuva, moradores do Jardim Pantanal seguem lidando com inundações que dificultam a chegada de água e comida",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/moradores-do-jardim-pantanal-sofrem-com-enchentes-ilhados-e-sem-comida",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:54",
+"t": "Homem de 51 anos é morto a facadas no bairro Banzato em Marília",
+"p": "Câmeras de segurança registraram o crime e imagens foram recolhidas pela Polícia Civil para investigação.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/homem-de-51-anos-e-morto-a-facadas-no-bairro-banzato-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:19",
+"t": "Balanço 2026: Jundiaí regulariza mais de mil imóveis e projeta novas moradias populares",
+"p": "Foto: Prefeitura de Jundiaí Balanço da habitação social aponta 1.061 imóveis regularizados desde 2025, novas moradias populares e investimentos em bairros da cidade.",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/noticias/habitacao-social-jundiai-balanco-2026/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:57",
+"t": "Operação ‘Várzea Paulista Mais Segura’ reúne 25 agentes e terá novas ações no fim de ano",
+"p": "Foto: Prefeitura de Várzea Paulista Iniciativa promove blitzes, fiscalização de veículos e patrulhamento nos bairros; novas operações estão previstas para os dias 24 e 31.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Várzea Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/varzea-paulista/operacao-varzea-paulista-mais-segura/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:36",
+"t": "São Paulo encaminha primeiro reforço para 2027",
+"p": "Fotos: Juan Rodrigues / Novorizontino Defensor vai assinar contrato por três temporadas",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-encaminha-primeiro-reforco-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:35",
+"t": "Chuva forte causa estragos em Jundiaí; telha atinge ônibus e deixa motorista ferido",
+"p": "Foto: Prefeitura de Jundiaí Temporal deste sábado (19) provocou quedas de árvores, postes e danos; equipes da Prefeitura atuam no atendimento às ocorrências.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-forte-estragos-jundiai-motorista-ferido/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:33",
+"t": "Tradicional travessia aquática de São Vicente abre 250 vagas para desafio de 1.500 metros no mar com inscrição solidária",
+"p": "Uma das provas mais tradicionais do esporte em São Vicente já tem data marcada. A cidade realiza a 53ª Travessia Aquática Martim Afonso de Souza no domingo, 17 de janeiro de 2027. O evento integra a programação oficial que comemora os 495 anos do município. Com percurso de 1.500 metros pelas praias vicentinas, a…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/tradicional-travessia-aquatica-de-sao-vicente-abre-250-vagas-para-desafio-de-1-500-metros-no-mar-com-inscricao-solidaria/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:21",
+"t": "Com aporte de R$ 3,3 mi, Jardim do Estádio ganha nova praça de esportes",
+"p": "Obras realizadas pela Prefeitura de Santo André incluem iluminação de LED, gramado sintético, vestiários, entre outras benfeitorias",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375436/com-aporte-de-rs-3-3-mi-jardim-do-estadio-ganha-nova-praca-de-esportes",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:18",
+"t": "Ex-vereador é suspeito de esfaquear vereador após briga por questão política no interior de SP; vídeo",
+"p": "Atual e ex-vereador de General Salgado entram em confronto Um ex-vereador de General Salgado, no interior de São Paulo, é suspeito de esfaquear um vereador após uma briga em frente a um bar no distrito de São Luiz do Japiúba na noite de quinta-feira (17). De acordo com o boletim de ocorrência, a confusão ocorreu […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"General Salgado"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/ex-vereador-e-suspeito-de-esfaquear-vereador-apos-briga-por-questao-politica-no-interior-de-sp-video/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:18",
+"t": "Sesc Verão 2027 anuncia programação esportiva para o interior de SP",
+"p": "Sesc Verão Sesc/Divulgação O Sesc Verão 2027 terá uma programação especial de atividades esportivas no interior de SP, entre os dias 9 de janeiro e 21 de fevereiro. Com o tema “Melhor Juntos!”, a iniciativa conta com apoio da TV TEM e busca aproximar pessoas por meio do esporte, com aulas, práticas coletivas e…",
+"tema": "Geral",
+"s": "anunciado",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sesc-verao-2027-anuncia-programacao-esportiva-para-o-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:13",
+"t": "Famílias atendidas pelos CRAS de Jundiaí vivem dia especial no Mundo das Crianças",
+"p": "Foto: Prefeitura de Jundiaí Mais de 200 pessoas participaram da confraternização de fim de ano, marcada por brincadeiras, experiências e fortalecimento de vínculos.",
+"tema": "Assistência social",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/cras-jundiai-familias-mundo-das-criancas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:11",
+"t": "Servidores de São Caetano conhecem o acervo do Museu Sagrada Família",
+"p": "A agenda cultural foi articulada pelo prefeito Tite Campanella junto à diretora do espaço, Jane Gomes Rodrigues",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Caetano do Sul"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375435/servidores-de-sao-caetano-conhecem-o-acervo-do-museu-sagrada-familia",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:09",
+"t": "Taubaté define quatro níveis de alerta e prevê retirada preventiva na temporada de chuvas",
+"p": "Plano municipal vale até 31 de março de 2027 e organiza o monitoramento de encostas, córregos e vias, além do acolhimento de famílias.",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [
+"Taubaté"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/taubate-plano-chuvas-verao-quatro-niveis-alerta-retirada-preventiva.html",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:08",
+"t": "Desabamento de laje deixa homem ferido e imóvel interditado na Grande SP",
+"p": "Segundo a Prefeitura de Francisco Morato, vítima foi socorrida consciente pelo Corpo de Bombeiros e encaminhada para hospital da região",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Francisco Morato"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/desabamento-de-laje-deixa-homem-ferido-e-imovel-interditado-na-grande-sp",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:02",
+"t": "Mineiro encontra 12 falhas em sistemas da NASA durante as férias e já recebe carta de reconhecimento da agência espacial americana",
+"p": "Durante uma semana de férias, o engenheiro Guilherme Vieira, de 25 anos, procurou falhas nos sistemas da NASA. Natural de Ouro Branco, em Minas Gerais, ele teve mais de 12 relatos aceitos pelo programa da agência espacial americana. Ao menos dez receberam a classificação P1, considerada crítica, e dois ficaram na…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/mineiro-encontra-12-falhas-em-sistemas-da-nasa-durante-as-ferias-e-ja-recebe-carta-de-reconhecimento-da-agencia-espacial-americana/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:01",
+"t": "Projeto da Mauá cria 150 brinquedos com sobras de MDF para creches",
+"p": "Projeto interdisciplinar de economia circular produziu cerca de 150 brinquedos, doados a instituições de Santo André e de Heliópolis, na capital paulista",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Santo André",
+"Mauá",
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375433/projeto-da-maua-cria-150-brinquedos-com-sobras-de-mdf-para-creches",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:58",
+"t": "Itupeva oferece acolhimento noturno a pessoas em situação de rua durante período de chuvas",
+"p": "Foto: Prefeitura de Itupeva Iniciativa terá duração de 60 dias e disponibiliza dormitórios, alimentação, estrutura de higiene e acompanhamento socioassistencial.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Itupeva"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/itupeva/acolhimento-noturno-itupeva/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:47",
+"t": "Chuva derruba 29 árvores e causa outros transtornos em Campinas",
+"p": "Defesa Civil registrou rajadas de vento de até 45,8 km/h; ocorrências foram em diversas partes da cidade",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/chuva-derruba-29-arvores-e-causa-outros-transtornos-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:44",
+"t": "Jardim Pantanal: moradores protestam por abertura de barragem após chuvas",
+"p": "Tarcísio de Freitas e Governo de São Paulo afirmam que Barragem da Penha não tem ligação com enchentes no bairro",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/jardim-pantanal-moradores-protestam-por-abertura-de-barragem-apos-chuvas",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:35",
+"t": "Moradora registra cratera em rua do Jd. Universo, em Mogi das Cruzes",
+"p": "Em nota, prefeitura informou que uma equipe esteve no local e que a implantação de um novo poço de vista está programada para a próxima semana",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/moradora-registra-cratera-em-rua-do-jd-universo-em-mogi-das-cruzes/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:20",
+"t": "MPSP cobra explicações sobre segurança do Réveillon na Avenida Paulista",
+"p": "Parecer técnico do Ministério Público pede esclarecimentos sobre capacidade de público e plano para eventos climáticos extremos",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/mpsp-cobra-explicacoes-sobre-seguranca-do-reveillon-na-avenida-paulista",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:03",
+"t": "Defesa Civil emite alerta para Praia Grande e Mongaguá com previsão de chuva forte, rajadas de vento e queda de granizo",
+"p": "Moradores de Praia Grande e Mongaguá devem ficar atentos à mudança no tempo neste fim de semana. A Defesa Civil emitiu um alerta para a possibilidade de pancadas de chuva, que podem ganhar intensidade e vir acompanhadas de raios, rajadas de vento e até queda de granizo. A previsão indica que a combinação de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Praia Grande",
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/defesa-civil-emite-alerta-para-praia-grande-e-mongagua-com-previsao-de-chuva-forte-rajadas-de-vento-e-queda-de-granizo/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:00",
+"t": "PIS/Pasep 2027 pode pagar até R$ 1.743 com novo salário mínimo, R$ 122 a mais, e 25,4 milhões de trabalhadores devem receber a partir de fevereiro",
+"p": "O abono salarial do PIS/Pasep 2027 vai pagar até R$ 1.743. Isso representa R$ 122 a mais que o valor máximo atual, de R$ 1.621. O aumento acompanha o novo salário mínimo, confirmado nesta sexta-feira (18/12) pelo Ministério do Planejamento e Orçamento. O decreto oficial deve sair antes do Natal. Os pagamentos…",
+"tema": "Decretos",
+"s": "decreto",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/pis-pasep-2027-pode-pagar-ate-r-1-743-com-novo-salario-minimo-r-122-a-mais-e-254-milhoes-de-trabalhadores-devem-receber-a-partir-de-fevereiro/",
+"auto": true,
+"org": "Prefeitura"
+},
+{
+"d": "2026-12-19",
+"h": "14:58",
+"t": "Governo de São Paulo anuncia pacote de R$ 230 milhões para cidades do Alto Tietê atingidas pelas chuvas",
+"p": "Do total anunciado, R$ 100 milhões serão destinados a linhas de crédito com juros subsidiados para empresas e empreendedores afetados pelos temporais e R$ 130 milhões serão reservados para a recuperação da infraestrutura das cidades",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/governo-de-sao-paulo-anuncia-pacote-de-r-230-milhoes-para-cidades-do-alto-tiete-atingidas-pelas-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "14:57",
+"t": "SP: Capital entra em estado de atenção para alagamentos por causa da chuva",
+"p": "Previsão é de chuva forte ao longo da tarde e início da noite. São Miguel Paulista permanece em alerta para transbordamentos",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sp-capital-entra-em-estado-de-atencao-para-alagamento-por-causa-da-chuva",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "14:50",
+"t": "Padre recebe alta hospitalar após grave acidente em Ribeirão",
+"p": "Padre, de 66 anos, foi uma das vítimas de acidente grave envolvendo caminhão",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/padre-recebe-alta-hospitalar-apos-grave-acidente-em-ribeirao/",
+"auto": true
+},
 {
 "d": "2026-12-19",
 "h": "14:38",
@@ -703,6 +1114,20 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/tj-sp-rejeita-recurso-por-unanimidade-e-mantem-cidinha-como-prefeita-de-icem/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "10:07",
+"t": "Aposentada de 88 anos é detida por dívida de pensão alimentícia em Rio Preto",
+"p": "Idosa tinha mandado de prisão civil expedido pela Justiça e a ordem determina reclusão de 30 dias",
+"tema": "Contas públicas",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/aposentada-de-88-anos-e-detida-por-divida-de-pensao-alimenticia-em-rio-preto/",
 "auto": true
 },
 {
@@ -55093,438 +55518,6 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-estrategias-enfrentamento-mudancas-climaticas/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:11",
-"t": "Presidente da Câmara quer abrir prazo extra para vereadores corrigirem emendas",
-"p": "Resolução permite complementação de documentos em até dois dias úteis, sem alteração dos valores, beneficiários ou destinação dos recursos do Orçamento de 2027",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/presidente-da-camara-quer-abrir-prazo-extra-para-vereadores-corrigirem-emendas/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:11",
-"t": "Bensaúde celebra 35 anos com evento gratuito para toda a família na Represa Municipal",
-"p": "Programação acontece neste sábado (28) com show infantil, personagens, atividades recreativas e atrações gratuitas para todas as idades",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/bensaude-celebra-35-anos-com-evento-gratuito-para-toda-a-familia-na-represa-municipal/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "11:00",
-"t": "Caraguatatuba apresenta ao DER propostas de mudanças em trechos da rodovia Rio-Santos",
-"p": "Prefeitura sugere lombada perto do Serramar Shopping, mudanças no trevo do Poiares e melhorias na sinalização; propostas aguardam aval do órgão",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Caraguatatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviariosantos/caraguatatuba-apresenta-ao-der-propostas-de-mudancas-em-trechos-da-rodovia-rio-santos.html",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:55",
-"t": "Confira a previsão do tempo para Marília nesta quinta-feira (26/11)",
-"p": "Temperaturas variam com possibilidade de chuva isolada.",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-nesta-quinta-feira-26-11/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:55",
-"t": "Prefeitura veta projeto que criava Conselho e Fundo de Proteção Animal",
-"p": "Proposta previa participação popular na gestão de políticas de bem-estar animal e criação de fundo municipal",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/prefeitura-veta-projeto-que-criava-conselho-e-fundo-de-protecao-animal/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:51",
-"t": "Várzea Paulista terá simulado de emergência com alarme sonoro e evacuação nesta sexta-feira (27)",
-"p": "Foto: Prefeitura de Várzea Paulista Exercício preventivo acontece a partir das 9h, nas proximidades da Advance Têxtil, e também prevê interdições em três vias",
-"tema": "Política",
-"s": "anunciado",
-"c": [
-"Várzea Paulista"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/varzea-paulista/simulado-emergencia-varzea-paulista-advance-textil/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:50",
-"t": "Jundiaí terá orçamento de R$ 4,7 bilhões em 2027; veja para onde vão os recursos",
-"p": "Moradores de Jundiaí poderão participar do processo de elaboração do orçamento - Foto: Prefeitura de Jundiaí Aprovado por unanimidade na Câmara Municipal, planejamento financeiro destina aproximadamente 47% dos recursos à Saúde e à Educação.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/orcamento-jundiai-2027-saude-educacao-2/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:46",
-"t": "Litoral de SP entra em alerta para chuva de até 110 mm, com raios e ventos fortes; temperatura cai após dias de calor acima de 30°C; veja a previsão",
-"p": "A chuva pode acumular até 110 milímetros em áreas do Sudeste nesta quinta-feira (26), com risco de alagamentos, inundações e rajadas fortes de vento. Segundo a Climatempo, os maiores volumes são esperados no litoral norte de São Paulo, no Rio de Janeiro, incluindo a capital e o norte fluminense, no sul do Espírito…",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/litoral-de-sp-entra-em-alerta-para-chuva-de-ate-110-mm-com-raios-e-ventos-fortes-temperatura-cai-apos-dias-de-calor-acima-de-30c-veja-a-previsao/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:44",
-"t": "Vereador quer distribuição gratuita de rastreadores para pessoas com autismo",
-"p": "Proposta estabelece diretrizes para fornecimento de dispositivos a pessoas com TEA e deficiência intelectual ou cognitiva que tenham risco de fuga ou desaparecimento",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/vereador-quer-distribuicao-gratuita-de-rastreadores-para-pessoas-com-autismo/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:43",
-"t": "Ribeirão Preto: IBGE prorroga prazo de inscrições para vagas de nível fundamental até dia 30",
-"p": "Processo seletivo para recenseador exige ensino fundamental e oferece auxílio-alimentação de R$ 1.192; com vagas em Ribeirão Preto, cadastro vai até 30 de novembro",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/ribeirao-preto-ibge-prorroga-prazo-de-inscricoes-para-vagas-de-nivel-fundamental-ate-dia-30/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:33",
-"t": "Confira as ofertas de emprego no PAT Marília nesta quinta-feira (26/11)",
-"p": "Mercado Livre seleciona candidatos em Marília em mutirão de emprego nos dias 20 e 21 Oportunidades contemplam funções na agricultura, indústria, comércio e serviços; salários chegam a R$ 2.847,61.",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/confira-as-ofertas-de-emprego-no-pat-marilia-nesta-quinta-feira-26-11/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:31",
-"t": "Chuva volta a derrubar árvores em Campinas; carro é atingido; veja registros",
-"p": "Defesa Civil registrou nove ocorrências nas últimas horas; Bosque dos Jequitibás e outros espaços seguem fechados por causa do volume acumulado de chuva",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/chuva-volta-a-derrubar-arvores-em-campinas-carro-e-atingido-veja-registros/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:30",
-"t": "Samsung amplia distribuição do Android 17 para celulares Galaxy, incluindo modelos intermediários, com novidades em inteligência artificial e segurança",
-"p": "A Samsung está ampliando a distribuição da One UI 9, nova versão de sua interface baseada no Android 17, para diferentes smartphones e tablets da família Galaxy. A atualização contempla desde aparelhos premium até modelos intermediários, incluindo dispositivos da linha Galaxy A. A novidade traz melhorias de…",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/samsung-amplia-distribuicao-do-android-17-para-celulares-galaxy-incluindo-modelos-intermediarios-com-novidades-em-inteligencia-artificial-e-seguranca/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:29",
-"t": "MPSP sugere compensação de 30 passagens para afetados por falhas em trens",
-"p": "Recomendação foi feita durante uma reunião entre promotoria e representantes das linhas 8 e 9 de trens e do governo de SP",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/mpsp-sugere-compensacao-de-30-passagens-para-afetados-por-falhas-em-trens",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:28",
-"t": "Justiça de Tanabi condena réu a mais de 15 anos de prisão em regime fechado por assalto a loja de doces e uso de carro adulterado",
-"p": "A 1ª Vara da Comarca de Tanabi condenou Donizete de Oliveira à pena total de 15 anos, oito meses e 13 dias de reclusão, em regime inicial fechado, além do pagamento de 50 dias-multa, pelos crimes de roubo majorado pelo emprego de arma branca, receptação e adulteração de sinal identificador de veículo automotor. A…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Tanabi"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-tanabi-condena-reu-a-mais-de-15-anos-de-prisao-em-regime-fechado-por-assalto-a-loja-de-doces-e-uso-de-carro-adulterado/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:27",
-"t": "Deputada eleita de Campinas recebe homenagem na Câmara do RJ após polêmica",
-"p": "Eduarda Campopiano (PL) recebeu a Medalha Chiquinha Gonzaga na terça-feira (24); cerimônia foi antecipada após críticas e tentativas de suspender a homenagem",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/deputada-eleita-de-campinas-recebe-homenagem-na-camara-do-rj-apos-polemica/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:27",
-"t": "Educação de SP abre inscrições para concurso com 5.000 vagas de professores",
-"p": "Prazo segue até 15 de fevereiro de 2027 e provas estão previstas para abril do próximo ano",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/educacao-de-sp-abre-inscricoes-para-concurso-com-5-000-vagas-de-professores/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:27",
-"t": "Justiça de Jales condena homem em regime fechado por furto de botijão e latinhas em Mesópolis e absolve irmão por receptação",
-"p": "A 2ª Vara Criminal da Comarca de Jales condenou José Magno Marques Lopes à pena de dois anos e quatro meses de reclusão, em regime inicial fechado, além do pagamento de 11 dias-multa, pelo crime de furto qualificado mediante rompimento de obstáculo ocorrido em Mesópolis. Na mesma sentença, assinada pelo juiz…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Mesópolis",
-"Jales"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-jales-condena-homem-em-regime-fechado-por-furto-de-botijao-e-latinhas-em-mesopolis-e-absolve-irmao-por-receptacao/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:23",
-"t": "Justiça de Ouroeste condena tutora por maus-tratos que levaram cadela à morte e proíbe guarda de animais por mais de três anos",
-"p": "A Vara Única da Comarca de Ouroeste condenou Elines Rufino da Silva à pena de três anos, dois meses e três dias de reclusão, em regime inicial aberto — substituída por prestação de serviços à comunidade e pagamento de um salário mínimo (R$ 1.621), preferencialmente destinados a entidades de proteção animal —, além…",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Ouroeste"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-ouroeste-condena-tutora-por-maus-tratos-que-levaram-cadela-a-morte-e-proibe-guarda-de-animais-por-mais-de-tres-anos/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:21",
-"t": "Mulheres terão ônibus gratuito durante evento na Praça Rui Barbosa",
-"p": "Isenção da tarifa será válida das 6h às 13h para passageiras do transporte coletivo municipal, em razão do evento Mulheres na Praça",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/mulheres-terao-onibus-gratuito-durante-evento-na-praca-rui-barbosa/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:18",
-"t": "Dani Alonso e Damasceno discutem investimentos em segurança pública para Marília",
-"p": "Vereador e comandante da Polícia Militar se reuniram com a deputada estadual na capital paulista.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Marília",
-"São Paulo"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/dani-alonso-e-damasceno-discutem-investimentos-em-seguranca-publica-para-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:13",
-"t": "Prefeitura define datas para entrega de cestas natalinas aos servidores",
-"p": "Distribuição também contemplará funcionários do Ipremm e da Amae.",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-define-datas-para-entrega-de-cestas-natalinas-aos-servidores/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:06",
-"t": "Câmara de Mirassol libera projeto de aumento de vereadores dois dias após votação",
-"p": "Documento estava pronto desde o dia 17 e só foi publicado no portal nesta quarta-feira (25)",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Mirassol"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/camara-de-mirassol-libera-projeto-de-aumento-de-vereadores-dois-dias-apos-votacao/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:03",
-"t": "Terminal Rodoviário de Itupeva é revitalizado e ganha mais segurança e conforto",
-"p": "Foto: Prefeitura de Itupeva Espaço recebe cerca de mil passageiros por dia e agora conta com monitoramento, nova iluminação e melhorias na acessibilidade.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Itupeva"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/itupeva/terminal-rodoviario-itupeva/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:00",
-"t": "Litoral paulista tem alerta de tempestade acima de 100 mm nesta quinta",
-"p": "Raimundo Rosa/Divulgação Prefeitura de Santos A passagem de uma forte frente fria pela costa da região Sudeste deixa o tempo fechado e com condições para tempestade nesta quinta (26).",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/noticias/litoral-paulista-tem-alerta-de-tempestade-acima-de-100-mm-nesta-quinta/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:00",
-"t": "Homem é preso após quebrar vidro de carro para tentar furtar objetos em São Vicente",
-"p": "Divulgação Suspeito foi surpreendido pela GCM dentro do veículo, na Rua 13 de Maio, no Centro.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Vicente"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/policia/homem-e-preso-apos-quebrar-vidro-de-carro-para-tentar-furtar-objetos-em-sao-vicente/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:00",
-"t": "Jacaré de dois metros é resgatado pela PM Ambiental em Santos",
-"p": "Divulgação/PM Um jacaré-de-papo-amarelo, com aproximadamente dois metros de comprimento, foi resgatado pela Polícia Militar Ambiental em Santos.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/jacare-de-dois-metros-e-resgatado-pela-pm-ambiental-em-santos/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:00",
-"t": "Contribuintes de Santos têm até sexta para aderir ao Refis",
-"p": "Francisco Arrais/Divulgação Prefeitura de Santos Os contribuintes que não foram inscritos na Dívida Ativa têm até esta sexta para aderirem ao Refis da Prefeitura de Santos.",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/contribuintes-de-santos-tem-ate-sexta-para-aderir-ao-refis/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "10:00",
-"t": "Cobra-d’água é flagrada na areia em Praia Grande; VÍDEO",
-"p": "Reprodução/Instagram @victor.filmaker Uma cobra-d'água foi resgatada pela Guarda Ambiental na manhã desta quarta-feira (25), após ser encontrada na faixa de areia.",
-"tema": "Água",
-"s": "fato",
-"c": [
-"Praia Grande"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/cobra-dagua-e-flagrada-na-areia-em-praia-grande-video/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "09:51",
-"t": "Operação contra lavagem de dinheiro de crimes e apostas ilegais cumpre mandados em São Bernardo",
-"p": "Operação do Ministério Público e da Polícia Civil, deflagrada nesta quinta-feira (26), apura uso de empresas de pagamento para ocultar recursos de bets ilegais, golpes, roubos e sequestros",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4370824/operacao-contra-lavagem-de-dinheiro-de-crimes-e-apostas-ilegais-cumpre-mandados-em-sao-bernardo",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "09:51",
-"t": "Parque Maurílio Biagi recebe atendimento gratuito e sigiloso para mulheres",
-"p": "Ação do Governo de São Paulo funciona no parque nesta quinta (26) e sexta (27) com psicóloga e assistente social em Ribeirão Preto",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/parque-maurilio-biagi-recebe-atendimento-gratuito-e-sigiloso-para-mulheres/",
 "auto": true
 }
 ]

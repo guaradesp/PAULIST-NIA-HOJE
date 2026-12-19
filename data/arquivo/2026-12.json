@@ -3,6 +3,417 @@
 "itens": [
 {
 "d": "2026-12-19",
+"h": "18:04",
+"t": "Polícia localiza três envolvidos em atropelamento que deixou cinco feridos em Várzea Paulista",
+"p": "Foto: Tribuna de Jundiaí Homens foram localizados neste sábado (19), em Jundiaí e Várzea Paulista, após trabalho integrado das polícias Militar e Civil.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Várzea Paulista",
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/policia/policia-localiza-envolvidos-atropelamento-varzea-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:00",
+"t": "Mulher é atropelada por moto na Praça da Concórdia",
+"p": "Vítima de 35 anos sofreu fratura na perna após atropelamento e foi socorrida pelo Samu ao Hospital Mário Gatti.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/mulher-e-atropelada-por-moto-na-praca-da-concordia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:00",
+"t": "Santos entra em nível de atenção no Plano Calor após sensação térmica superar 36°C",
+"p": "Reprodução/Ilustração Prefeitura de Santos Santos entrou em nível 2 - Atenção do Plano Calor neste sábado (19), após o índice de calor ultrapassar 36°C por pelo menos quatro horas.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santos-entra-em-nivel-de-atencao-no-plano-calor-apos-sensacao-termica-superar-36c/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "18:00",
+"t": "Polícia cumpre mandado em Santos contra golpe do ‘falso advogado’ que fazia vítimas no RS",
+"p": "Divulgação/Polícia Civil Segundo a investigação, idosos caíram no golpe do 'falso advogado' por acreditarem que teriam direito a receber entre R$ 50 mil e R$ 94 mil.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/policia/policia-cumpre-mandado-em-santos-contra-golpe-do-falso-advogado-que-fazia-vitimas-no-rs/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:57",
+"t": "Moradores do Jardim Pantanal sofrem com enchentes: \"Ilhados e sem comida\"",
+"p": "Após dias de forte chuva, moradores do Jardim Pantanal seguem lidando com inundações que dificultam a chegada de água e comida",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/moradores-do-jardim-pantanal-sofrem-com-enchentes-ilhados-e-sem-comida",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:54",
+"t": "Homem de 51 anos é morto a facadas no bairro Banzato em Marília",
+"p": "Câmeras de segurança registraram o crime e imagens foram recolhidas pela Polícia Civil para investigação.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/homem-de-51-anos-e-morto-a-facadas-no-bairro-banzato-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "17:19",
+"t": "Balanço 2026: Jundiaí regulariza mais de mil imóveis e projeta novas moradias populares",
+"p": "Foto: Prefeitura de Jundiaí Balanço da habitação social aponta 1.061 imóveis regularizados desde 2025, novas moradias populares e investimentos em bairros da cidade.",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/noticias/habitacao-social-jundiai-balanco-2026/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:57",
+"t": "Operação ‘Várzea Paulista Mais Segura’ reúne 25 agentes e terá novas ações no fim de ano",
+"p": "Foto: Prefeitura de Várzea Paulista Iniciativa promove blitzes, fiscalização de veículos e patrulhamento nos bairros; novas operações estão previstas para os dias 24 e 31.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Várzea Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/varzea-paulista/operacao-varzea-paulista-mais-segura/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:36",
+"t": "São Paulo encaminha primeiro reforço para 2027",
+"p": "Fotos: Juan Rodrigues / Novorizontino Defensor vai assinar contrato por três temporadas",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-encaminha-primeiro-reforco-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:35",
+"t": "Chuva forte causa estragos em Jundiaí; telha atinge ônibus e deixa motorista ferido",
+"p": "Foto: Prefeitura de Jundiaí Temporal deste sábado (19) provocou quedas de árvores, postes e danos; equipes da Prefeitura atuam no atendimento às ocorrências.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-forte-estragos-jundiai-motorista-ferido/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:33",
+"t": "Tradicional travessia aquática de São Vicente abre 250 vagas para desafio de 1.500 metros no mar com inscrição solidária",
+"p": "Uma das provas mais tradicionais do esporte em São Vicente já tem data marcada. A cidade realiza a 53ª Travessia Aquática Martim Afonso de Souza no domingo, 17 de janeiro de 2027. O evento integra a programação oficial que comemora os 495 anos do município. Com percurso de 1.500 metros pelas praias vicentinas, a…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/tradicional-travessia-aquatica-de-sao-vicente-abre-250-vagas-para-desafio-de-1-500-metros-no-mar-com-inscricao-solidaria/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:21",
+"t": "Com aporte de R$ 3,3 mi, Jardim do Estádio ganha nova praça de esportes",
+"p": "Obras realizadas pela Prefeitura de Santo André incluem iluminação de LED, gramado sintético, vestiários, entre outras benfeitorias",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375436/com-aporte-de-rs-3-3-mi-jardim-do-estadio-ganha-nova-praca-de-esportes",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:18",
+"t": "Ex-vereador é suspeito de esfaquear vereador após briga por questão política no interior de SP; vídeo",
+"p": "Atual e ex-vereador de General Salgado entram em confronto Um ex-vereador de General Salgado, no interior de São Paulo, é suspeito de esfaquear um vereador após uma briga em frente a um bar no distrito de São Luiz do Japiúba na noite de quinta-feira (17). De acordo com o boletim de ocorrência, a confusão ocorreu […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"General Salgado"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/ex-vereador-e-suspeito-de-esfaquear-vereador-apos-briga-por-questao-politica-no-interior-de-sp-video/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:18",
+"t": "Sesc Verão 2027 anuncia programação esportiva para o interior de SP",
+"p": "Sesc Verão Sesc/Divulgação O Sesc Verão 2027 terá uma programação especial de atividades esportivas no interior de SP, entre os dias 9 de janeiro e 21 de fevereiro. Com o tema “Melhor Juntos!”, a iniciativa conta com apoio da TV TEM e busca aproximar pessoas por meio do esporte, com aulas, práticas coletivas e…",
+"tema": "Geral",
+"s": "anunciado",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sesc-verao-2027-anuncia-programacao-esportiva-para-o-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:13",
+"t": "Famílias atendidas pelos CRAS de Jundiaí vivem dia especial no Mundo das Crianças",
+"p": "Foto: Prefeitura de Jundiaí Mais de 200 pessoas participaram da confraternização de fim de ano, marcada por brincadeiras, experiências e fortalecimento de vínculos.",
+"tema": "Assistência social",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/cras-jundiai-familias-mundo-das-criancas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:11",
+"t": "Servidores de São Caetano conhecem o acervo do Museu Sagrada Família",
+"p": "A agenda cultural foi articulada pelo prefeito Tite Campanella junto à diretora do espaço, Jane Gomes Rodrigues",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Caetano do Sul"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375435/servidores-de-sao-caetano-conhecem-o-acervo-do-museu-sagrada-familia",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:09",
+"t": "Taubaté define quatro níveis de alerta e prevê retirada preventiva na temporada de chuvas",
+"p": "Plano municipal vale até 31 de março de 2027 e organiza o monitoramento de encostas, córregos e vias, além do acolhimento de famílias.",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [
+"Taubaté"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/taubate-plano-chuvas-verao-quatro-niveis-alerta-retirada-preventiva.html",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:08",
+"t": "Desabamento de laje deixa homem ferido e imóvel interditado na Grande SP",
+"p": "Segundo a Prefeitura de Francisco Morato, vítima foi socorrida consciente pelo Corpo de Bombeiros e encaminhada para hospital da região",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Francisco Morato"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/desabamento-de-laje-deixa-homem-ferido-e-imovel-interditado-na-grande-sp",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:02",
+"t": "Mineiro encontra 12 falhas em sistemas da NASA durante as férias e já recebe carta de reconhecimento da agência espacial americana",
+"p": "Durante uma semana de férias, o engenheiro Guilherme Vieira, de 25 anos, procurou falhas nos sistemas da NASA. Natural de Ouro Branco, em Minas Gerais, ele teve mais de 12 relatos aceitos pelo programa da agência espacial americana. Ao menos dez receberam a classificação P1, considerada crítica, e dois ficaram na…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/mineiro-encontra-12-falhas-em-sistemas-da-nasa-durante-as-ferias-e-ja-recebe-carta-de-reconhecimento-da-agencia-espacial-americana/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "16:01",
+"t": "Projeto da Mauá cria 150 brinquedos com sobras de MDF para creches",
+"p": "Projeto interdisciplinar de economia circular produziu cerca de 150 brinquedos, doados a instituições de Santo André e de Heliópolis, na capital paulista",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Santo André",
+"Mauá",
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375433/projeto-da-maua-cria-150-brinquedos-com-sobras-de-mdf-para-creches",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:58",
+"t": "Itupeva oferece acolhimento noturno a pessoas em situação de rua durante período de chuvas",
+"p": "Foto: Prefeitura de Itupeva Iniciativa terá duração de 60 dias e disponibiliza dormitórios, alimentação, estrutura de higiene e acompanhamento socioassistencial.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Itupeva"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/itupeva/acolhimento-noturno-itupeva/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:47",
+"t": "Chuva derruba 29 árvores e causa outros transtornos em Campinas",
+"p": "Defesa Civil registrou rajadas de vento de até 45,8 km/h; ocorrências foram em diversas partes da cidade",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/chuva-derruba-29-arvores-e-causa-outros-transtornos-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:44",
+"t": "Jardim Pantanal: moradores protestam por abertura de barragem após chuvas",
+"p": "Tarcísio de Freitas e Governo de São Paulo afirmam que Barragem da Penha não tem ligação com enchentes no bairro",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/jardim-pantanal-moradores-protestam-por-abertura-de-barragem-apos-chuvas",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:35",
+"t": "Moradora registra cratera em rua do Jd. Universo, em Mogi das Cruzes",
+"p": "Em nota, prefeitura informou que uma equipe esteve no local e que a implantação de um novo poço de vista está programada para a próxima semana",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/moradora-registra-cratera-em-rua-do-jd-universo-em-mogi-das-cruzes/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:20",
+"t": "MPSP cobra explicações sobre segurança do Réveillon na Avenida Paulista",
+"p": "Parecer técnico do Ministério Público pede esclarecimentos sobre capacidade de público e plano para eventos climáticos extremos",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/mpsp-cobra-explicacoes-sobre-seguranca-do-reveillon-na-avenida-paulista",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:03",
+"t": "Defesa Civil emite alerta para Praia Grande e Mongaguá com previsão de chuva forte, rajadas de vento e queda de granizo",
+"p": "Moradores de Praia Grande e Mongaguá devem ficar atentos à mudança no tempo neste fim de semana. A Defesa Civil emitiu um alerta para a possibilidade de pancadas de chuva, que podem ganhar intensidade e vir acompanhadas de raios, rajadas de vento e até queda de granizo. A previsão indica que a combinação de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Praia Grande",
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/defesa-civil-emite-alerta-para-praia-grande-e-mongagua-com-previsao-de-chuva-forte-rajadas-de-vento-e-queda-de-granizo/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "15:00",
+"t": "PIS/Pasep 2027 pode pagar até R$ 1.743 com novo salário mínimo, R$ 122 a mais, e 25,4 milhões de trabalhadores devem receber a partir de fevereiro",
+"p": "O abono salarial do PIS/Pasep 2027 vai pagar até R$ 1.743. Isso representa R$ 122 a mais que o valor máximo atual, de R$ 1.621. O aumento acompanha o novo salário mínimo, confirmado nesta sexta-feira (18/12) pelo Ministério do Planejamento e Orçamento. O decreto oficial deve sair antes do Natal. Os pagamentos…",
+"tema": "Decretos",
+"s": "decreto",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/pis-pasep-2027-pode-pagar-ate-r-1-743-com-novo-salario-minimo-r-122-a-mais-e-254-milhoes-de-trabalhadores-devem-receber-a-partir-de-fevereiro/",
+"auto": true,
+"org": "Prefeitura"
+},
+{
+"d": "2026-12-19",
+"h": "14:58",
+"t": "Governo de São Paulo anuncia pacote de R$ 230 milhões para cidades do Alto Tietê atingidas pelas chuvas",
+"p": "Do total anunciado, R$ 100 milhões serão destinados a linhas de crédito com juros subsidiados para empresas e empreendedores afetados pelos temporais e R$ 130 milhões serão reservados para a recuperação da infraestrutura das cidades",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/governo-de-sao-paulo-anuncia-pacote-de-r-230-milhoes-para-cidades-do-alto-tiete-atingidas-pelas-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "14:57",
+"t": "SP: Capital entra em estado de atenção para alagamentos por causa da chuva",
+"p": "Previsão é de chuva forte ao longo da tarde e início da noite. São Miguel Paulista permanece em alerta para transbordamentos",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sp-capital-entra-em-estado-de-atencao-para-alagamento-por-causa-da-chuva",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "14:50",
+"t": "Padre recebe alta hospitalar após grave acidente em Ribeirão",
+"p": "Padre, de 66 anos, foi uma das vítimas de acidente grave envolvendo caminhão",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/padre-recebe-alta-hospitalar-apos-grave-acidente-em-ribeirao/",
+"auto": true
+},
+{
+"d": "2026-12-19",
 "h": "14:38",
 "t": "Acidente envolvendo três veículos deixa feridos leves na Rodovia Percy Waldir Semeghini, em Fernandópolis",
 "p": "Três veículos se envolveram em um acidente de trânsito registrado no início da tarde deste sábado (19), na Rodovia Percy Waldir Semeghini, em frente a uma barraca de suco, em Fernandópolis. De acordo com informações colhidas no local, a colisão envolveu duas picapes e um automóvel de passeio. Conforme as primeiras…",
@@ -654,6 +1065,20 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/tj-sp-rejeita-recurso-por-unanimidade-e-mantem-cidinha-como-prefeita-de-icem/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "10:07",
+"t": "Aposentada de 88 anos é detida por dívida de pensão alimentícia em Rio Preto",
+"p": "Idosa tinha mandado de prisão civil expedido pela Justiça e a ordem determina reclusão de 30 dias",
+"tema": "Contas públicas",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/aposentada-de-88-anos-e-detida-por-divida-de-pensao-alimenticia-em-rio-preto/",
 "auto": true
 },
 {
