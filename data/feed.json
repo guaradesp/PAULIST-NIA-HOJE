@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-18T22:16:03-03:00",
-"novos_nesta_coleta": 52,
+"atualizado": "2026-12-19T03:18:21-03:00",
+"novos_nesta_coleta": 14,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -50,6 +50,188 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-19",
+"h": "02:20",
+"t": "Em 1 semana, Cantareira recebeu volume para 20 dias de abastecimento",
+"p": "Volume útil do Cantareira passou de 67,1% para 72,4% em sete dias; chuvas no manancial já superaram série histórica de dezembro",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/em-1-semana-cantareira-recebeu-volume-para-20-dias-de-abastecimento",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "02:00",
+"t": "Defesa de PM da Rota que matou policial civil quer adiar reconstituição",
+"p": "Defesa questiona agendamento da Polícia Técnico-Científica. Presença de sargento da Rota na reconstituição dos fatos é facultativa",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/defesa-de-pm-da-rota-que-matou-policial-civil-quer-adiar-reconstituicao",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "01:28",
+"t": "PM apreende quase 160 kg de drogas e prende quatro suspeitos",
+"p": "A Polícia Militar de São Paulo prendeu em flagrante três homens e uma mulher, com idades entre 29 e 46 anos, suspeitos de tráfico de drogas na quinta-feira (17), no bairro Jardim Tropical, em Campinas. A operação resultou na apreensão de cerca de 160 quilos de entorpecentes, três armas de fogo e mais de R$ […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo",
+"Campinas"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-apreende-quase-160-kg-de-drogas-e-prende-quatro-suspeitos/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "01:28",
+"t": "Sábado no estado de São Paulo terá calor, abafamento e pancadas isoladas de chuva",
+"p": "A previsão do tempo para este sábado (19) indica manutenção das instabilidades em grande parte do estado de São Paulo, sob influência de um cavado meteorológico no interior do país somado à umidade vinda do oceano. Ao longo do dia, devem ocorrer pancadas isoladas de chuva, com possibilidade de raios e rajadas de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sabado-no-estado-de-sao-paulo-tera-calor-abafamento-e-pancadas-isoladas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:29",
+"t": "Justiça rejeita por unanimidade recurso e mantém prefeita de Icém no cargo",
+"p": "A 7ª Câmara de Direito Público do Tribunal de Justiça de São Paulo (TJ-SP) rejeitou por unanimidade o recurso apresentado para derrubar a decisão que reconduziu Aparecida Salisso, conhecida como Cidinha (PSD), ao cargo de prefeita de Icém. Os três desembargadores acompanharam o relator e mantiveram a liminar que…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Icém"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/justica-rejeita-por-unanimidade-recurso-e-mantem-prefeita-de-icem-no-cargo/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:03",
+"t": "Verão no Clima prepara nova edição com ações de educação ambiental",
+"p": "O Governo de São Paulo, por meio da Secretaria de Meio Ambiente, Infraestrutura e Logística (Semil), prepara a próxima edição do Verão no Clima, iniciativa que promove educação ambiental, sustentabilidade e participação social nas praias paulistas durante a temporada de verão. Com início em janeiro , o projeto…",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/verao-no-clima-prepara-nova-edicao-com-acoes-de-educacao-ambiental/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:03",
+"t": "Governo de SP recebe equipes do Consórcio Novo Centro e da Ópera Quatro para visita ao Palácio dos Bandeirantes",
+"p": "Nesta sexta-feira (18), profissionais que atuarão na implantação do Novo Centro Administrativo dos Campos Elíseos participaram de uma visita guiada ao Palácio dos Bandeirantes, conduzida pelo secretário de Projetos Estratégicos, Guilherme Afif Domingos, e pela equipe do Acervo Artístico-Cultural dos Palácios do…",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-recebe-equipes-do-consorcio-novo-centro-e-da-opera-quatro-para-visita-ao-palacio-dos-bandeirantes/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:03",
+"t": "Feirão Casa Paulista disponibiliza mais de R$ 6,7 milhões em subsídios para apoiar famílias na compra do primeiro imóvel em mais de dez municípios",
+"p": "O programa Casa Paulista, da Secretaria de Desenvolvimento Urbano e Habitação (SDUH), disponibiliza mais de R$ 6,7 milhões em subsídios para apoiar famílias de baixa renda na compra do primeiro imóvel. Os recursos correspondem a 618 novas Cartas de Crédito Imobiliário (CCI), oferecidas durante mais uma edição do…",
+"tema": "Habitação",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/feirao-casa-paulista-disponibiliza-mais-de-r-67-milhoes-em-subsidios-para-apoiar-familias-na-compra-do-primeiro-imovel-em-mais-de-dez-municipios/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "23:48",
+"t": "Forte chuva arrasta carros em Jaú, interior de São Paulo",
+"p": "Carros são arrastados pela força da enxurrada após forte chuvas em Jaú nesta sexta-feira (18/12)",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Jaú"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/forte-chuva-arrasta-carros-em-jau-interior-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:41",
+"t": "Lula diz que R$ 68,7 bilhões em emendas parlamentares é “quase um assalto”",
+"p": "\"É um Congresso que tem mais dinheiro do que o governo\", disse Lula em evento na cidade de São Bernardo do Campo, na Grande São Paulo",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/lula-diz-que-r-687-bilhoes-em-emendas-parlamentares-e-quase-um-assalto",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:25",
+"t": "Sábado no estado de São Paulo terá calor, abafamento e pancadas isoladas de chuva",
+"p": "A previsão do tempo para este sábado (19) indica manutenção das instabilidades em grande parte do estado de São Paulo, sob influência de um cavado meteorológico no interior do país somado à umidade vinda do oceano. Ao longo do dia, devem ocorrer pancadas isoladas de chuva, com possibilidade de raios e rajadas de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/sabado-no-estado-de-sao-paulo-tera-calor-abafamento-e-pancadas-isoladas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:23",
+"t": "PM apreende quase 160 kg de drogas e prende quatro suspeitos",
+"p": "A Polícia Militar de São Paulo prendeu em flagrante três homens e uma mulher, com idades entre 29 e 46 anos, suspeitos de tráfico de drogas na quinta-feira (17), no bairro Jardim Tropical, em Campinas. A operação resultou na apreensão de cerca de 160 quilos de entorpecentes, três armas de fogo e mais de R$ […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo",
+"Campinas"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/pm-apreende-quase-160-kg-de-drogas-e-prende-quatro-suspeitos/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:21",
+"t": "Ministério da Saúde envia 3 mil frascos de vacina contra mpox ao Estado de SP",
+"p": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de confirmações da doença no Brasil. Na aplicação intradérmica, cada frasco pode render até cinco doses, de acordo com a pasta. A remessa integra um lote maior de 25 […]",
+"tema": "Saúde",
+"s": "entregue",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/ministerio-da-saude-envia-3-mil-frascos-de-vacina-contra-mpox-ao-estado-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:17",
+"t": "Após crítica de Lula, SP diz que pagou 32% das moradias entregues por ele",
+"p": "Secretaria afirma que Casa Paulista, do governo de SP, investiu R$ 15 milhões em conjunto entregue por Lula em São Bernardo do Campo",
+"tema": "Habitação",
+"s": "entregue",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/apos-critica-de-lula-governo-de-sp-diz-que-pagou-32-de-moradias-entregues",
+"auto": true
+},
 {
 "d": "2026-12-18",
 "h": "22:07",
@@ -55101,199 +55283,6 @@
 ],
 "src": "Gazeta de S.Paulo",
 "u": "https://www.gazetasp.com.br/brasil/acidente-entre-viatura-da-pm-e-moto-deixa-mulher-prensada-contra-poste-aciona-helicoptero-aguia-e-interdita-rua-em-taboao-da-serra/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:30",
-"t": "Sidney Oliveira, dono da Ultrafarma, vira réu por suposto esquema de propina bilionário na Fazenda de SP envolvendo créditos de ICMS",
-"p": "O empresário Sidney Oliveira, fundador e dono da Ultrafarma, tornou-se réu sob acusação de integrar uma organização criminosa que teria atuado em um esquema de propinas na Secretaria da Fazenda do Estado de São Paulo. Segundo o Ministério Público de São Paulo (MP-SP), o grupo teria movimentado mais de R$ 1 bilhão…",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/sidney-oliveira-dono-da-ultrafarma-vira-reu-por-suposto-esquema-de-propina-bilionario-na-fazenda-de-sp-envolvendo-creditos-de-icms/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:21",
-"t": "Fundo Social e Defesa Civil de SP enviam ajuda humanitária a municípios atingidos pelas chuvas",
-"p": "O Fundo Social de São Paulo e a Defesa Civil do Estado mobilizaram ajuda humanitária para atender quatro municípios paulistas atingidos pelas fortes chuvas nesta semana: Suzano, Itaberá, Piedade e Descalvado. A assistência inclui alimentos, produtos de higiene, materiais de limpeza e itens para atender às…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Descalvado",
-"São Paulo",
-"Itaberá",
-"Suzano"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/fundo-social-e-defesa-civil-de-sp-enviam-ajuda-humanitaria-a-municipios-atingidos-pelas-chuvas/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:21",
-"t": "Governo de SP fortalece ações da Escola da Inclusão",
-"p": "Nesta quarta-feira (25), a Secretaria de Estado dos Direitos da Pessoa com Deficiência (SEDPcD) e a Universidade Virtual do Estado de São Paulo assinaram durante o III Congresso Acadêmico da Univesp o aditamento do contrato de parceria entre as instituições, ampliando sua vigência por mais 24 meses e garantindo a…",
-"tema": "Educação",
-"s": "obra",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/governo-de-sp-fortalece-acoes-da-escola-da-inclusao/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:21",
-"t": "Governo de SP promove congresso sobre políticas sobre drogas e apresenta experiências de cuidado e prevenção",
-"p": "O Governo de São Paulo realiza nos dias 30 de novembro e 1º de dezembro, no Memorial da América Latina, o II Congresso Estadual de Políticas sobre Drogas (CONPED). O encontro reunirá representantes dos governos estadual e municipais, especialistas e profissionais da saúde e da assistência social para debater…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/governo-de-sp-promove-congresso-sobre-politicas-sobre-drogas-e-apresenta-experiencias-de-cuidado-e-prevencao/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:06",
-"t": "Chuva forte e queda de temperatura: nova frente fria atinge Ribeirão Preto e interior de SP",
-"p": "Sistema ganha força entre esta quarta (25) e quinta-feira (26); Ribeirão Preto, Sertãozinho, Jardinópolis e o litoral paulista estão na rota das pancadas de chuva",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeirão Preto",
-"Jardinópolis",
-"Sertãozinho"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-forte-queda-de-temperatura-nova-frente-fria-atinge-ribeirao-preto-e-interior-de-sp/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:02",
-"t": "5 erros comuns ao pesquisar sintomas na internet e como evitá-los",
-"p": "A busca por respostas sobre saúde está cada vez mais digital. Uma pesquisa realizada pelo Research & Innovation Center da Afya — maior ecossistema de educação médica do Brasil —, em parceria com a Healthtech Conexa, mostra que 79% dos entrevistados utilizam ferramentas de inteligência artificial (IA) para…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/5-erros-comuns-ao-pesquisar-sintomas-na-internet-e-como-evita-los/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:02",
-"t": "Dificuldade para engravidar? Entenda como funcionam os 3 principais tratamentos",
-"p": "A infertilidade afeta cerca de uma em cada seis pessoas em idade reprodutiva no mundo, segundo dados da Organização Mundial da Saúde (OMS). Muitas mulheres não imaginam que sofrem do problema até começarem efetivamente as tentativas. Por isso, o acompanhamento médico regular e o planejamento familiar são…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/dificuldade-para-engravidar-entenda-como-funcionam-os-3-principais-tratamentos/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:02",
-"t": "Sabesp pede uso consciente da água na Baixada Santista após fortes chuvas afetarem sistemas de captação e tratamento",
-"p": "A Sabesp orienta os moradores da Baixada Santista a fazerem uso consciente da água até que os sistemas de captação e tratamento voltem a operar normalmente. Segundo a companhia, as fortes chuvas que atingem a região desde segunda-feira (23) afetaram o abastecimento. Durante os temporais, a enxurrada arrastou terra,…",
-"tema": "Saneamento",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/sabesp-pede-uso-consciente-da-agua-na-baixada-santista-apos-fortes-chuvas-afetarem-sistemas-de-captacao-e-tratamento/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:01",
-"t": "Projeto cultural proporcionado pela Secretaria da Educação leva diversão e conhecimento a alunos da rede municipal de ensino de Sorocaba",
-"p": "Fotos: Rose Campos/Secom A Prefeitura de Sorocaba, por meio da Secretaria da Educação (Sedu), está proporcionando a várias turmas de alunos da Educação Infantil apresentações de um projeto especial, que une diversão, informação e atenção ao meio ambiente. Trata-se do projeto infantojuvenil Nilton, o platelminto. O…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/projeto-cultural-proporcionado-pela-secretaria-da-educacao-leva-diversao-e-conhecimento-a-alunos-da-rede-municipal-de-ensino-de-sorocaba/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "18:00",
-"t": "Justiça mantém imóvel de ex-prefeito avaliado em R$ 600 mil e MP terá 15 dias para decidir se pretende levar o bem a leilão",
-"p": "A Justiça manteve em R$ 600 mil a avaliação de um imóvel do ex-prefeito Roberto Ângelo de Farias, penhorado em uma execução movida pelo Ministério Público de Mato Grosso. A decisão é do juiz Michell Lotfi Rocha da Silva, da 1ª Vara Cível de Barra do Garças. A defesa do ex-prefeito havia pedido uma nova […]",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/justica-mantem-imovel-de-ex-prefeito-avaliado-em-r-600-mil-e-mp-tera-15-dias-para-decidir-se-pretende-levar-o-bem-a-leilao/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "17:56",
-"t": "Reforma da Previdência volta à pauta da Câmara de Campinas hoje",
-"p": "Pedido foi encaminhado pela Prefeitura e já consta com 11 assinaturas de vereadores; solicitação não precisa passar por votação na Câmara",
-"tema": "Política",
-"s": "obra",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/reforma-da-previdencia-volta-a-pauta-da-camara-de-campinas-hoje/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "17:56",
-"t": "Andreas von Richthofen vive isolado, herdou fortuna milionária e responde a 27 processos por dívidas de IPTU após morte dos pais",
-"p": "Aos 39 anos, Andreas von Richthofen, irmão mais novo de Suzane von Richthofen, mantém uma vida longe dos holofotes. Ele vive em um sítio herdado dos pais, em São Roque, no interior de São Paulo, evita aparições públicas e não mantém contato com a irmã. Em novembro de 2026, também recusou o convite para participar […]",
-"tema": "Contas públicas",
-"s": "alerta",
-"c": [
-"São Roque"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/andreas-von-richthofen-vive-isolado-herdou-fortuna-milionaria-e-responde-a-27-processos-por-dividas-de-iptu-apos-morte-dos-pais/",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "17:54",
-"t": "Mogi-Bertioga tem interdição parcial por obras em Mogi das Cruzes nesta quarta-feira (25)",
-"p": "Obras provocam interdição parcial entre os km 56,65 e 63, em Mogi das Cruzes; demais trechos têm tráfego normal neste fim de tarde",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/mogi-bertioga-tem-interdicao-parcial-por-obras-em-mogi-das-cruzes-nesta-quarta-feira-25.html",
-"auto": true
-},
-{
-"d": "2026-11-25",
-"h": "17:50",
-"t": "Prefeitura anuncia dique de contenção para conter alagamentos no Mineirão",
-"p": "Fotos: Michelle Alves Equipes da Prefeitura de Sorocaba estiveram, na tarde de quarta-feira (25), reunidas com cerca de 60 moradores do bairro Mineirão, na Zona Norte da cidade. Na ocasião, a Administração Municipal anunciou a construção de um dique de contenção de águas de chuva, para evitar alagamentos, sobretudo…",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-anuncia-dique-de-contencao-para-conter-alagamentos-no-mineirao/",
 "auto": true
 }
 ]

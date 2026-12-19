@@ -2,6 +2,188 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-19",
+"h": "02:20",
+"t": "Em 1 semana, Cantareira recebeu volume para 20 dias de abastecimento",
+"p": "Volume útil do Cantareira passou de 67,1% para 72,4% em sete dias; chuvas no manancial já superaram série histórica de dezembro",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/em-1-semana-cantareira-recebeu-volume-para-20-dias-de-abastecimento",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "02:00",
+"t": "Defesa de PM da Rota que matou policial civil quer adiar reconstituição",
+"p": "Defesa questiona agendamento da Polícia Técnico-Científica. Presença de sargento da Rota na reconstituição dos fatos é facultativa",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/defesa-de-pm-da-rota-que-matou-policial-civil-quer-adiar-reconstituicao",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "01:28",
+"t": "PM apreende quase 160 kg de drogas e prende quatro suspeitos",
+"p": "A Polícia Militar de São Paulo prendeu em flagrante três homens e uma mulher, com idades entre 29 e 46 anos, suspeitos de tráfico de drogas na quinta-feira (17), no bairro Jardim Tropical, em Campinas. A operação resultou na apreensão de cerca de 160 quilos de entorpecentes, três armas de fogo e mais de R$ […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo",
+"Campinas"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-apreende-quase-160-kg-de-drogas-e-prende-quatro-suspeitos/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "01:28",
+"t": "Sábado no estado de São Paulo terá calor, abafamento e pancadas isoladas de chuva",
+"p": "A previsão do tempo para este sábado (19) indica manutenção das instabilidades em grande parte do estado de São Paulo, sob influência de um cavado meteorológico no interior do país somado à umidade vinda do oceano. Ao longo do dia, devem ocorrer pancadas isoladas de chuva, com possibilidade de raios e rajadas de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sabado-no-estado-de-sao-paulo-tera-calor-abafamento-e-pancadas-isoladas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:29",
+"t": "Justiça rejeita por unanimidade recurso e mantém prefeita de Icém no cargo",
+"p": "A 7ª Câmara de Direito Público do Tribunal de Justiça de São Paulo (TJ-SP) rejeitou por unanimidade o recurso apresentado para derrubar a decisão que reconduziu Aparecida Salisso, conhecida como Cidinha (PSD), ao cargo de prefeita de Icém. Os três desembargadores acompanharam o relator e mantiveram a liminar que…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Icém"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/justica-rejeita-por-unanimidade-recurso-e-mantem-prefeita-de-icem-no-cargo/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:03",
+"t": "Verão no Clima prepara nova edição com ações de educação ambiental",
+"p": "O Governo de São Paulo, por meio da Secretaria de Meio Ambiente, Infraestrutura e Logística (Semil), prepara a próxima edição do Verão no Clima, iniciativa que promove educação ambiental, sustentabilidade e participação social nas praias paulistas durante a temporada de verão. Com início em janeiro , o projeto…",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/verao-no-clima-prepara-nova-edicao-com-acoes-de-educacao-ambiental/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:03",
+"t": "Governo de SP recebe equipes do Consórcio Novo Centro e da Ópera Quatro para visita ao Palácio dos Bandeirantes",
+"p": "Nesta sexta-feira (18), profissionais que atuarão na implantação do Novo Centro Administrativo dos Campos Elíseos participaram de uma visita guiada ao Palácio dos Bandeirantes, conduzida pelo secretário de Projetos Estratégicos, Guilherme Afif Domingos, e pela equipe do Acervo Artístico-Cultural dos Palácios do…",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-recebe-equipes-do-consorcio-novo-centro-e-da-opera-quatro-para-visita-ao-palacio-dos-bandeirantes/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "00:03",
+"t": "Feirão Casa Paulista disponibiliza mais de R$ 6,7 milhões em subsídios para apoiar famílias na compra do primeiro imóvel em mais de dez municípios",
+"p": "O programa Casa Paulista, da Secretaria de Desenvolvimento Urbano e Habitação (SDUH), disponibiliza mais de R$ 6,7 milhões em subsídios para apoiar famílias de baixa renda na compra do primeiro imóvel. Os recursos correspondem a 618 novas Cartas de Crédito Imobiliário (CCI), oferecidas durante mais uma edição do…",
+"tema": "Habitação",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/feirao-casa-paulista-disponibiliza-mais-de-r-67-milhoes-em-subsidios-para-apoiar-familias-na-compra-do-primeiro-imovel-em-mais-de-dez-municipios/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "23:48",
+"t": "Forte chuva arrasta carros em Jaú, interior de São Paulo",
+"p": "Carros são arrastados pela força da enxurrada após forte chuvas em Jaú nesta sexta-feira (18/12)",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Jaú"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/forte-chuva-arrasta-carros-em-jau-interior-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:41",
+"t": "Lula diz que R$ 68,7 bilhões em emendas parlamentares é “quase um assalto”",
+"p": "\"É um Congresso que tem mais dinheiro do que o governo\", disse Lula em evento na cidade de São Bernardo do Campo, na Grande São Paulo",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/lula-diz-que-r-687-bilhoes-em-emendas-parlamentares-e-quase-um-assalto",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:25",
+"t": "Sábado no estado de São Paulo terá calor, abafamento e pancadas isoladas de chuva",
+"p": "A previsão do tempo para este sábado (19) indica manutenção das instabilidades em grande parte do estado de São Paulo, sob influência de um cavado meteorológico no interior do país somado à umidade vinda do oceano. Ao longo do dia, devem ocorrer pancadas isoladas de chuva, com possibilidade de raios e rajadas de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/sabado-no-estado-de-sao-paulo-tera-calor-abafamento-e-pancadas-isoladas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:23",
+"t": "PM apreende quase 160 kg de drogas e prende quatro suspeitos",
+"p": "A Polícia Militar de São Paulo prendeu em flagrante três homens e uma mulher, com idades entre 29 e 46 anos, suspeitos de tráfico de drogas na quinta-feira (17), no bairro Jardim Tropical, em Campinas. A operação resultou na apreensão de cerca de 160 quilos de entorpecentes, três armas de fogo e mais de R$ […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo",
+"Campinas"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/pm-apreende-quase-160-kg-de-drogas-e-prende-quatro-suspeitos/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:21",
+"t": "Ministério da Saúde envia 3 mil frascos de vacina contra mpox ao Estado de SP",
+"p": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de confirmações da doença no Brasil. Na aplicação intradérmica, cada frasco pode render até cinco doses, de acordo com a pasta. A remessa integra um lote maior de 25 […]",
+"tema": "Saúde",
+"s": "entregue",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/ministerio-da-saude-envia-3-mil-frascos-de-vacina-contra-mpox-ao-estado-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-18",
+"h": "22:17",
+"t": "Após crítica de Lula, SP diz que pagou 32% das moradias entregues por ele",
+"p": "Secretaria afirma que Casa Paulista, do governo de SP, investiu R$ 15 milhões em conjunto entregue por Lula em São Bernardo do Campo",
+"tema": "Habitação",
+"s": "entregue",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/apos-critica-de-lula-governo-de-sp-diz-que-pagou-32-de-moradias-entregues",
+"auto": true
+},
+{
 "d": "2026-12-18",
 "h": "22:07",
 "t": "Capivara invade garagem de residência e é resgatada por bombeiros",
