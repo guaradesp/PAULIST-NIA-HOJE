@@ -3,6 +3,691 @@
 "itens": [
 {
 "d": "2026-12-19",
+"h": "10:12",
+"t": "Acidente entre ambulância e carreta deixa motorista ferido em rodovia",
+"p": "Acidente com ambulância aconteceu na manhã deste sábado (19), em Jaboticabal, região de Ribeirão Preto",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Ribeirão Preto",
+"Jaboticabal"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/acidente-entre-ambulancia-e-carreta-deixa-motorista-ferido-em-rodovia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "10:11",
+"t": "Homem é encontrado morto com marcas de sangue em praça de Rio Preto",
+"p": "Um homem ainda não identificado foi encontrado morto na madrugada desta sexta-feira (19) em uma praça localizada na rua Capitão Faustino de Almeida, em frente ao posto Chiesa Park, no bairro Parque Industrial, em São José do Rio Preto. Por volta das 3h30, a Polícia Militar acionou uma Unidade de Suporte Avançado…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-e-encontrado-morto-com-marcas-de-sangue-em-praca-de-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "10:10",
+"t": "TJ-SP rejeita recurso por unanimidade e mantém Cidinha como prefeita de Icém",
+"p": "A 7ª Câmara de Direito Público do Tribunal de Justiça de São Paulo (TJ-SP) negou por unanimidade o recurso que tentava derrubar a decisão responsável por reconduzir Aparecida Salisso, conhecida como Cidinha (PSD), ao comando da Prefeitura de Icém. Com o julgamento, os três desembargadores acompanharam o…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Icém"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/tj-sp-rejeita-recurso-por-unanimidade-e-mantem-cidinha-como-prefeita-de-icem/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:59",
+"t": "Vera Cruz abre concurso público com salários de até R$ 3,4 mil",
+"p": "Seleção oferece três vagas imediatas, cadastro reserva e vale-alimentação mensal de R$ 920.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/vera-cruz-abre-concurso-publico-com-salarios-de-ate-r-34-mil/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:57",
+"t": "Zelador é preso após denúncia de tráfico em prédio público de Rio Preto",
+"p": "Imóvel está instalado em uma área que abriga três unidades escolares, além de serviços públicos de saúde e assistência social, como UBS, UPA e CRAS",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/zelador-e-preso-apos-denuncia-de-trafico-em-predio-publico-de-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:52",
+"t": "Natal Iluminado de Várzea Paulista tem último fim de semana com atrações gratuitas",
+"p": "Foto: Prefeitura de Várzea Paulista Programação acontece de sexta-feira (18) a domingo (20), com trenzinho iluminado, Papai Noel, feiras e espaço gastronômico.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Várzea Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/varzea-paulista/natal-iluminado-varzea-paulista-ultimo-fim-de-semana/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:47",
+"t": "Prefeitura abre licitação de R$ 4,4 milhões para compra de material didático",
+"p": "Edital prevê fornecimento de 9.593 kits para os anos iniciais do ensino fundamental; disputa ocorre em janeiro.",
+"tema": "Educação",
+"s": "obra",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-abre-licitacao-de-r-44-milhoes-para-compra-de-material-didatico/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:42",
+"t": "Tarcísio visita cidades do Alto Tietê atingidas pelas chuvas em SP",
+"p": "Governador de São Paulo deve passar por Mogi das Cruzes, Suzano e Itaquaquecetuba ainda neste sábado, no Alto Tietê",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Itaquaquecetuba",
+"Mogi das Cruzes",
+"Suzano"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/tarcisio-visita-cidades-do-alto-tiete-atingidas-pelas-chuvas-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:34",
+"t": "Tarcísio de Freitas visita cidades do Alto Tietê afetadas pelas chuvas",
+"p": "Governador deve inspecionar locais afetados pelo temporal em Mogi das Cruzes, Suzano e Itaquaquecetuba",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Itaquaquecetuba",
+"Mogi das Cruzes",
+"Suzano"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/tarcisio-de-freitas-visita-cidades-do-alto-tiete-afetadas-pelas-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:32",
+"t": "Litoral paulista deve abrir até 5 mil vagas de emprego durante o verão, com possibilidade de efetivação após a temporada",
+"p": "A Associação Brasileira de Bares e Restaurantes (Abrasel) da Baixada Santista projeta um verão aquecido no mercado de trabalho. Para a temporada 2026/2027, a entidade estima um aumento de 30% nas contratações na região. Luan Paiva, diretor da Abrasel SP Baixada Santista, calcula entre 4 mil e 5 mil vagas…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/litoral-paulista-deve-abrir-ate-5-mil-vagas-de-emprego-durante-o-verao/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:31",
+"t": "Calorão continua, mas chuva pode aparecer neste final de semana; Veja previsão",
+"p": "Termômetros chegam aos 32°C neste sábado (19) e possibilidade de pancadas de chuva à tarde e à noite",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/calorao-continua-mas-fim-de-semana-pode-ter-chuva-veja-previsao/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:30",
+"t": "Homem é preso em flagrante após atirar em outro durante cobrança de dívida em Valentim Gentil",
+"p": "Um homem foi preso em flagrante pela Polícia Militar após atirar contra outro durante uma discussão motivada pela cobrança de uma dívida ligada ao tráfico de drogas, em Valentim Gentil. A ocorrência começou quando policiais que atendiam a um acidente de trânsito sem vítimas na Rua Augusto Zanforlin foram abordados…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Valentim Gentil"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-e-preso-em-flagrante-apos-atirar-em-outro-durante-cobranca-de-divida-em-valentim-gentil/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:10",
+"t": "Dani Alonso e Capitão Augusto são diplomados para novos mandatos",
+"p": "Parlamentares do PL receberam diplomas da Justiça Eleitoral nesta sexta-feira (18) Cerimônia realizada na capital paulista marcou o encerramento do processo eleitoral de 2026.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/dani-alonso-e-capitao-augusto-sao-diplomados-para-novos-mandatos/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:05",
+"t": "GCM de São Bernardo apreende motos sem placa e detém suspeito no Montanhão",
+"p": "Levantamentos prévios da corporação apontam que o mesmo jovem figura em gravações divulgadas na internet realizando manobras arriscadas",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375336/gcm-de-sao-bernardo-apreende-motos-sem-placa-e-detem-suspeito-no-montanhao",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:03",
+"t": "Após mais de dois meses a bordo, 193 tripulantes desembarcam de cruzeiro em Santos após relatarem falta de água e condições precárias",
+"p": "Os tripulantes do navio de cruzeiros Buenavista começaram a desembarcar no Porto de Santos, no litoral de São Paulo. A saída ocorre após a Justiça do Trabalho ordenar o pagamento das verbas trabalhistas dos funcionários. Além disso, a decisão obriga a empresa a custear a volta para casa de cerca de 600…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/193-tripulantes-desembarcam-de-cruzeiro-em-santos-apos-relatarem-falta-de-agua-e-condicoes-precarias/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:02",
+"t": "Pedestre morre atropelado ao atravessar a Padre Manoel da Nóbrega, em Itanhaém",
+"p": "Vítima empurrava uma bicicleta pela pista quando foi atingida por um Fiat Cronos na noite de sexta (18); acidente provocou bloqueios na rodovia",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Itanhaém"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/pedestre-morre-atropelado-ao-atravessar-a-padre-manoel-da-nobrega-em-itanhaem.html",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "09:00",
+"t": "Mpox: SP recebe 3 mil frascos de vacina; veja quem pode se imunizar em Campinas",
+"p": "A vacinação contra a mpox não é destinada à população em geral; a imunização é indicada para grupos específicos",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/saude/mpox-sp-recebe-3-mil-frascos-de-vacina-veja-quem-pode-se-imunizar-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:52",
+"t": "Polícia Rodoviária reforça fiscalização no Vale e no litoral para o Natal e as férias",
+"p": "Vai subir a Campos do Jordão? Veja como consultar o trânsito e as obras na SP-123 e o que muda na fiscalização da Dutra e da Carvalho Pinto.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Campos do Jordão"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/policia-rodoviaria-reforca-fiscalizacao-no-vale-e-no-litoral-para-o-natal-e-as-ferias.html",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:48",
+"t": "Confira a previsão do tempo para Marília neste sábado (19/12)",
+"p": "Sol predomina durante a manhã, mas condições para chuvas aumentam.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-neste-sabado-19-12/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:47",
+"t": "Obituário | Falecimentos registrados neste sábado (19/12) em Marília e região",
+"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região neste sábado, 19 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-neste-sabado-19-12-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:36",
+"t": "Rodovias de acesso ao litoral de SP têm trânsito livre na manhã deste sábado (19) às vésperas do Natal, mesmo com céu encoberto na serra",
+"p": "O Sistema Anchieta-Imigrantes registrava boas condições de tráfego na manhã deste sábado (19). Segundo o boletim das 8h01 da Ecovias Imigrantes, o trânsito fluía em todos os trechos administrados pela concessionária, tanto para quem seguia em direção ao litoral quanto para quem viajava rumo à capital paulista. Já…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/rodovias-de-acesso-ao-litoral-de-sp-tem-transito-livre-na-manha-deste-sabado-19-as-vesperas-do-natal-mesmo-com-ceu-encoberto-na-serra/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:32",
+"t": "Histórias de superação em Jundiaí mostram que é possível vencer o alcoolismo e reconstruir a vida",
+"p": "Relatos emocionantes de pessoas que superaram a dependência se unem às explicações de médicos do Hospital São Vicente sobre a regeneração do organismo, a neurobiologia do vício e os tratamentos disponíveis",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/historias-de-superacao-em-jundiai-mostram-que-e-possivel-vencer-o-alcoolismo-e-reconstruir-a-vida/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:28",
+"t": "\"Curva da Morte\": polícia prende criminoso condenado por 3 homicídios em SP",
+"p": "Condenado por 3 homicídios em São José dos Campos, \"Curva da Morte\" já cumpriu 28 anos de prisão; ele é considerado de alta periculosidade",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José dos Campos"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/curva-da-morte-policia-prende-criminoso-condenado-por-3-homicidios-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:23",
+"t": "Resultado do Super Sete 936: prêmio acumula e vai a R$ 1,75 milhão",
+"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Duas primeiras faixas ficaram sem ganhadores; maior prêmio individual do concurso foi de R$ 1.024,06.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-936/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:21",
+"t": "Jovem de 24 anos é morto durante a madrugada na zona norte de Marília",
+"p": "Polícia Civil investiga as circunstâncias do crime e pede a prisão temporária de um suspeito.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/jovem-de-24-anos-e-assassinado-durante-a-madrugada-na-zona-norte-de-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:20",
+"t": "Resultado do Dia de Sorte 1376: prêmio acumula e chega a R$ 650 mil",
+"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Concurso teve 54 apostas premiadas com seis acertos; abril foi o Mês da Sorte sorteado pela segunda vez consecutiva.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1376/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:15",
+"t": "Policial militar Alexandre Grativol vivia com os filhos Ana Lívia, de 5 anos, e Antony, de 3, antes de sobrado desabar na zona leste de SP",
+"p": "Esposa e enteado conseguiram sobreviver, enquanto a Polícia Civil aguarda o resultado da perícia para esclarecer as causas da queda da estrutura",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/policial-militar-alexandre-grativol-vivia-com-os-filhos-ana-livia-de-5-anos-e-antony-de-3-antes-de-sobrado-desabar-na-zona-leste-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:10",
+"t": "Racha no PSol: entenda as motivações e rumos da legenda a partir de agora",
+"p": "Corrente de Guilherme Boulos e Erika Hilton migrou para Partido dos Trabalhadores (PT) após divergências sobre aproximação com governo Lula",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/racha-no-psol-entenda-as-motivacoes-e-rumos-da-legenda-a-partir-de-agora",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:09",
+"t": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+"p": "O Projeto de Integração do Rio São Francisco (PISF), considerado a maior obra de infraestrutura hídrica do país, funcionou como uma espécie de seguro durante momentos de seca mais intensa nas primeiras cidades beneficiadas. Além do reforço no abastecimento da população, a chegada da transposição proporcionou aos…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Francisco"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "08:08",
+"t": "Zoo tem programação especial de férias com mês temático dos macacos",
+"p": "Atividades lúdicas no Centro de Educação Ambiental, das 9h às 16h, convidam famílias a aprender brincando sobre os primatas e a conservação das espécies",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/zoo-tem-programacao-especial-de-ferias-com-mes-tematico-dos-macacos/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:48",
+"t": "Rodovia Floriano Rodrigues Pinheiro tem tráfego normal na manhã deste sábado (19)",
+"p": "Tráfego segue regular nos dois sentidos entre Taubaté e Campos do Jordão, com atenção para possibilidade de neblina no trecho de serra da rodovia",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campos do Jordão",
+"Taubaté"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/sp-123-floriano-rodrigues-pinheiro/rodovia-floriano-rodrigues-pinheiro-tem-trafego-normal-na-manha-deste-sabado-19.html",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:34",
+"t": "Hamburgueria premiada de Santos oferece hambúrguer e batata grátis para crianças em ação especial de Natal",
+"p": "A magia do Natal vai chegar ao Deli Deli Burguer, localizado na Rua Tolentino Filgueiras, no Gonzaga, em Santos, com uma ação especial voltada aos pequenos. A hamburgueria vai oferecer hambúrgueres e batatas fritas gratuitamente para crianças de até 7 anos, durante uma programação natalina preparada para as…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/santos/hamburgueria-premiada-de-santos-oferece-hamburguer-e-batata-gratis-para-criancas-em-acao-especial-de-natal/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:29",
+"t": "Detran-SP realiza ação de conscientização no trânsito com foco em motociclistas em Mira Estrela",
+"p": "A Prefeitura de Mira Estrela recebeu representantes do Detran-SP para uma atividade educativa voltada à segurança viária, com atenção especial aos condutores de motocicletas. O encontro reuniu servidores no Paço Municipal e incluiu a entrega de materiais informativos da campanha. Participaram da agenda o chefe de…",
+"tema": "Transporte",
+"s": "entregue",
+"c": [
+"Mira Estrela"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/detran-sp-realiza-acao-de-conscientizacao-no-transito-com-foco-em-motociclistas-em-mira-estrela/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:29",
+"t": "Mira Estrela recebe show gospel de Renata Marin no evento Aviva Mira em 26 de dezembro",
+"p": "O município de Mira Estrela realizará no próximo dia 26 de dezembro de 2026 o evento religioso Aviva Mira, que contará com apresentação musical da cantora Renata Marin. A programação está marcada para ter início às 20h, na Praça Central da cidade. Conhecida no cenário da música cristã por interpretar sucessos como…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mira-estrela-recebe-show-gospel-de-renata-marin-no-evento-aviva-mira-em-26-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:29",
+"t": "Prefeitura de Fernandópolis amplia EJA em 2027 e abre matrículas em janeiro",
+"p": "A Prefeitura de Fernandópolis vai expandir o atendimento da Educação de Jovens e Adultos (EJA) em 2027 com a criação de uma nova turma na EMEF “Antônio Maurício da Silva”. A medida busca alcançar moradores que não concluíram a escolaridade na idade regular e ampliar o acesso ao ensino ao longo da vida. As aulas […]",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/prefeitura-de-fernandopolis-amplia-eja-em-2027-e-abre-matriculas-em-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:29",
+"t": "Santa Casa de Fernandópolis recebe doação de brinquedos para a ala de Pediatria",
+"p": "A Santa Casa de Fernandópolis recebeu uma doação de brinquedos realizada por dona Fátima e sua família, destinada à Brinquedoteca da Pediatria da instituição. Os itens foram entregues para ampliar as opções de lazer e acolhimento das crianças em tratamento no hospital, tornando a rotina de internação mais leve.…",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/santa-casa-de-fernandopolis-recebe-doacao-de-brinquedos-para-a-ala-de-pediatria/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "07:29",
+"t": "Secretário de Saúde de Fernandópolis anuncia novos remédios, exames e insumos para 2027",
+"p": "A rede municipal de saúde de Fernandópolis terá ampliação nos serviços a partir de 2027, com a incorporação de medicamentos, exames e insumos. O anúncio foi feito pelo secretário municipal de Saúde, professor José Martins, em entrevista ao jornalista Jean Braida, do portal Área17. Entre as medidas previstas está a…",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/secretario-de-saude-de-fernandopolis-anuncia-novos-remedios-exames-e-insumos-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:03",
+"t": "Secretário de Saúde de Fernandópolis anuncia novos remédios, exames e insumos para 2027",
+"p": "A rede municipal de saúde de Fernandópolis terá ampliação nos serviços a partir de 2027, com a incorporação de medicamentos, exames e insumos. O anúncio foi feito pelo secretário municipal de Saúde, professor José Martins, em entrevista ao jornalista Jean Braida, do portal Área17. Entre as medidas previstas está a…",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/secretario-de-saude-de-fernandopolis-anuncia-novos-remedios-exames-e-insumos-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:02",
+"t": "Santa Casa de Fernandópolis recebe doação de brinquedos para a ala de Pediatria",
+"p": "A Santa Casa de Fernandópolis recebeu uma doação de brinquedos realizada por dona Fátima e sua família, destinada à Brinquedoteca da Pediatria da instituição. Os itens foram entregues para ampliar as opções de lazer e acolhimento das crianças em tratamento no hospital, tornando a rotina de internação mais leve.…",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/santa-casa-de-fernandopolis-recebe-doacao-de-brinquedos-para-a-ala-de-pediatria/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:02",
+"t": "Prefeitura de Fernandópolis amplia EJA em 2027 e abre matrículas em janeiro",
+"p": "A Prefeitura de Fernandópolis vai expandir o atendimento da Educação de Jovens e Adultos (EJA) em 2027 com a criação de uma nova turma na EMEF “Antônio Maurício da Silva”. A medida busca alcançar moradores que não concluíram a escolaridade na idade regular e ampliar o acesso ao ensino ao longo da vida. As aulas […]",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prefeitura-de-fernandopolis-amplia-eja-em-2027-e-abre-matriculas-em-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:01",
+"t": "Mira Estrela recebe show gospel de Renata Marin no evento Aviva Mira em 26 de dezembro",
+"p": "O município de Mira Estrela realizará no próximo dia 26 de dezembro de 2026 o evento religioso Aviva Mira, que contará com apresentação musical da cantora Renata Marin. A programação está marcada para ter início às 20h, na Praça Central da cidade. Conhecida no cenário da música cristã por interpretar sucessos como…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mira-estrela-recebe-show-gospel-de-renata-marin-no-evento-aviva-mira-em-26-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:01",
+"t": "Detran-SP realiza ação de conscientização no trânsito com foco em motociclistas em Mira Estrela",
+"p": "A Prefeitura de Mira Estrela recebeu representantes do Detran-SP para uma atividade educativa voltada à segurança viária, com atenção especial aos condutores de motocicletas. O encontro reuniu servidores no Paço Municipal e incluiu a entrega de materiais informativos da campanha. Participaram da agenda o chefe de…",
+"tema": "Transporte",
+"s": "entregue",
+"c": [
+"Mira Estrela"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/detran-sp-realiza-acao-de-conscientizacao-no-transito-com-foco-em-motociclistas-em-mira-estrela/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:00",
+"t": "Defesa Civil alerta para temporais em Campinas no fim de semana",
+"p": "Defesa Civil alerta para chuvas fortes neste sábado (19) e domingo (20); temperaturas devem chegar aos 29 °C",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/defesa-civil-alerta-para-temporais-em-campinas-no-fim-de-semana/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "06:00",
+"t": "Motoristas poderão receber água e alimentação após longos bloqueios em rodovias de SP",
+"p": "Divulgação Proposta aprovada pela Alesp foi apresentada após bloqueio de mais de 12 horas na Rodovia Anchieta, em Cubatão.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/motoristas-poderao-receber-agua-e-alimentacao-apos-longos-bloqueios-em-rodovias-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "05:38",
+"t": "‘Quem Ama Cuida’: Heitor denuncia Ademir à polícia e delegada pede celular de casamento no capítulo desta segunda-feira (21)",
+"p": "O ator Renato Góes atua na novela da Globo",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/quem-ama-cuida-heitor-denuncia-ademir-a-policia-e-delegada-pede-celular-de-casamento-no-capitulo-desta-segunda-feira-21/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "04:16",
+"t": "Previsão do tempo hoje para Votuporanga (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+"p": "Previsão do tempo hoje em Votuporanga g1 A previsão do tempo para este sábado (19) para Votuporanga (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-votuporanga-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "04:16",
+"t": "Previsão do tempo hoje para Turmalina (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+"p": "Previsão do tempo hoje em Turmalina g1 A previsão do tempo para este sábado (19) para Turmalina (SP) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Turmalina"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-turmalina-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "04:16",
+"t": "Previsão do tempo hoje para Urânia (SP): Dia nublado com possibilidade de garoa de manhã e aberturas de sol à tarde; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Urânia g1 A previsão do tempo para este sábado (19) para Urânia (SP) é de dia nublado com possibilidade de garoa de manhã e aberturas de sol à tarde. À noite ocorrem pancadas de chuva. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Urânia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-urania-sp-dia-nublado-com-possibilidade-de-garoa-de-manha-e-aberturas-de-sol-a-tarde-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "04:16",
+"t": "Previsão do tempo hoje para Valparaíso (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+"p": "Previsão do tempo hoje em Valparaíso g1 A previsão do tempo para este sábado (19) para Valparaíso (SP) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Valparaíso"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-valparaiso-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-19",
 "h": "02:20",
 "t": "Em 1 semana, Cantareira recebeu volume para 20 dias de abastecimento",
 "p": "Volume útil do Cantareira passou de 67,1% para 72,4% em sete dias; chuvas no manancial já superaram série histórica de dezembro",
