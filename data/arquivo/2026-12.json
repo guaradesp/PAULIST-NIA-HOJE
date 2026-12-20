@@ -2,6 +2,175 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-20",
+"h": "01:36",
+"t": "Polícia Civil prende casal suspeito de liderar quadrilha de roubo de cargas e sequestro",
+"p": "A Polícia Civil prendeu, na sexta-feira (18), um casal apontado como integrante de uma organização criminosa especializada em roubos de carga e extorsão mediante sequestro ao longo da Rodovia Fernão Dias, na altura do Jaçanã, zona norte da capital paulista. Durante a operação, os agentes também recuperaram um lote…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-prende-casal-suspeito-de-liderar-quadrilha-de-roubo-de-cargas-e-sequestro/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "01:36",
+"t": "Polícia Civil liberta quatro reféns e prende cinco suspeitos de roubo a transportadora",
+"p": "Uma ação da Polícia Civil resultou no resgate de quatro pessoas mantidas em cativeiro e na prisão em flagrante de cinco homens na última quinta-feira (17), em Guarulhos, na Região Metropolitana de São Paulo. Os detidos são investigados por envolvimento no assalto a uma transportadora e por participação no tráfico…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos",
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-liberta-quatro-refens-e-prende-cinco-suspeitos-de-roubo-a-transportadora/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "00:28",
+"t": "PM de SP emprega drones para reforçar segurança na Baixada Santista neste fim de semana",
+"p": "A Polícia Militar realiza, neste sábado (19) e domingo (20), a Operação Impacto Drones, com o emprego integrado de aeronaves remotamente pilotadas para reforçar o policiamento ostensivo e preventivo durante a Operação Verão Integrada 2026/2027, na Baixada Santista. LEIA TAMBÉM: Operação Verão Integrada reforça…",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "00:00",
+"t": "Mais de 60.000 espécimes foram apreendidos em operação global contra o tráfico ilegal de animais selvagens realizada em 139 países",
+"p": "A Operação Thunder, coordenada pela Organização Internacional de Polícia Criminal (INTERPOL) e pela Organização Mundial das Alfândegas (OMA), apreendeu mais de 60 mil animais silvestres e produtos derivados em 2026. Além disso, a ação identificou mais de 1.100 suspeitos e resultou em aproximadamente 3.300…",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/mais-de-60-000-especimes-foram-apreendidos-em-operacao-global-contra-o-trafico-ilegal-de-animais-selvagens-realizada-em-139-paises/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "23:59",
+"t": "Bloqueio de 12 horas na Anchieta, em Cubatão, expôs falta de assistência e inspirou projeto que prevê apoio a motoristas nas rodovias",
+"p": "Uma interdição na Rodovia Anchieta, em Cubatão, que deixou motoristas retidos por mais de 12 horas, acabou provocando uma mobilização política que pode mudar a assistência oferecida aos usuários das estradas paulistas. O episódio, registrado em março de 2025, inspirou um projeto que estabelece obrigações para…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Cubatão"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/bloqueio-de-12-horas-na-anchieta-em-cubatao-expos-falta-de-assistencia-e-inspirou-projeto-que-preve-apoio-a-motoristas-nas-rodovias/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "22:23",
+"t": "Tarcísio diz não ter \"solução mágica\" para alagamentos em São Paulo",
+"p": "Governador concedeu entrevista coletiva após visitar cidades do Alto Tietê neste sábado (19/12)",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/tarcisio-diz-nao-ter-solucao-magica-para-alagamentos-em-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "22:00",
+"t": "Apostar em aniversários na Mega da Virada de R$ 1 bilhão pode sair caro e matemática explica o risco de escolher apenas números entre 1 e 31",
+"p": "Dezembro avança, a fila da lotérica dobra a esquina e a cena se repete pelo país inteiro. Com a caneta suspensa sobre o volante verde, nós começamos a fazer contas silenciosas: o dia do nascimento da mãe, o mês do casamento, a idade do filho e aquele número que apareceu em um sonho confuso na […]",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/apostar-em-aniversarios-na-mega-da-virada-de-r-1-bilhao-pode-sair-caro-e-matematica-explica-o-risco-de-escolher-apenas-numeros-entre-1-e-31/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "21:30",
+"t": "Especialistas revelam o melhor horário para abrir as janelas em dias chuvosos e outros 5 cuidados para evitar mofo dentro de casa",
+"p": "Quando a chuva não dá trégua, alguns problemas logo aparecem dentro de casa, e o mofo lidera essa lista. Além de danificar móveis, paredes e objetos, o excesso de umidade prejudica diretamente a qualidade do ar. Por isso, saber como combater o mofo e o bolor evita que as manchas avancem pelos cômodos. Para mostrar […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/especialistas-revelam-o-melhor-horario-para-abrir-as-janelas-em-dias-chuvosos-e-outros-5-cuidados-para-evitar-mofo-dentro-de-casa/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "21:27",
+"t": "MP dá 3 dias para Prefeitura de SP comprovar segurança do Réveillon na Paulista",
+"p": "",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375470/mp-da-3-dias-para-prefeitura-de-sp-comprovar-seguranca-do-reveillon-na-paulista",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "21:08",
+"t": "Nova lei aprovada em São Paulo prevê assistência especial a idosos, crianças e pessoas com deficiência durante bloqueios prolongados nas rodovias",
+"p": "Ficar horas parado dentro de um veículo durante um bloqueio rodoviário pode ser especialmente difícil para quem precisa de cuidados específicos. Idosos, crianças, pessoas com deficiência e pacientes em tratamento médico estão entre os grupos que poderão receber assistência especial caso um projeto aprovado pela…",
+"tema": "Saúde",
+"s": "anunciado",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/nova-lei-aprovada-em-sao-paulo-preve-assistencia-especial-a-idosos-criancas-e-pessoas-com-deficiencia-durante-bloqueios-prolongados-nas-rodovias/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "21:07",
+"t": "Saiu o resultado da Quina 7191 e Lotofácil 3859 deste sábado quarta-feira (19): confira as dezenas sorteadas pela Caixa",
+"p": "A Caixa Econômica Federal sorteou na noite deste sábado (19/12) as dezenas dos concursos 7191 da Quina, com prêmio acumulado em R$ 1,3 milhão, e 3859 da Lotofácil, que pode pagar R$ 2 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7191 Os números […]",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/saiu-o-resultado-da-quina-7191-e-lotofacil-3859-deste-sabado-quarta-feira-19-confira-as-dezenas-sorteadas-pela-caixa/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "21:05",
+"t": "Turistas de Minas Gerais se afogam em praia do litoral de SP",
+"p": "Buscas mobilizaram equipes de salvamento, embarcações e o helicóptero Águia da Polícia Militar (PM)",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/turistas-de-minas-gerais-se-afogam-em-praia-do-litoral-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "21:00",
+"t": "Após calor superar 36°C neste sábado, Defesa Civil coloca Santos em alerta para altas temperaturas e riscos à saúde no fim de semana",
+"p": "As altas temperaturas levaram Santos a entrar em nível 2 – Atenção do Plano Calor neste sábado (19). A cidade atingiu a classificação depois que o índice de calor ultrapassou 36°C por pelo menos quatro horas. Com o calor intenso, a Defesa Civil reforçou o alerta para que moradores e visitantes adotem cuidados…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/apos-calor-superar-36c-neste-sabado-defesa-civil-coloca-santos-em-alerta-para-altas-temperaturas-e-riscos-a-saude-no-fim-de-semana/",
+"auto": true
+},
+{
 "d": "2026-12-19",
 "h": "20:49",
 "t": "Atendimento telefônico do Saae/Sorocaba é restabelecido neste sábado (19)",
@@ -25,6 +194,21 @@
 "c": [],
 "src": "Diário do Litoral",
 "u": "https://www.diariodolitoral.com.br/estilo-de-vida/especie-de-arvore-da-america-do-sul-foi-levada-ao-exterior-para-salvar-solo-mas-150-anos-depois-virou-praga-capaz-de-secar-reservas-de-agua-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-19",
+"h": "20:30",
+"t": "Turistas que vão de carro a Ubatuba pagam R$ 13,86 por dia, de taxa ambiental por veículo, e não quitar cobrança pode gerar multa",
+"p": "Os turistas que planejam viajar rumo a Ubatuba, no Litoral Norte de São Paulo, durante as férias de verão precisam incluir no planejamento financeiro a Taxa de Preservação Ambiental (TPA). Cobrada pela Prefeitura por meio da concessionária EcoUbatuba, a tarifa varia entre R$ 3,72 e R$ 98,03 por dia em 2026. Com…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo",
+"Ubatuba"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/turistas-que-vao-de-carro-a-ubatuba-pagam-r-1386-por-dia-por-veiculo-de-taxa-ambiental-e-nao-quitar-cobranca-pode-gerar-multa/",
 "auto": true
 },
 {
