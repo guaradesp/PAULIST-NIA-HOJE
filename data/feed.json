@@ -1,11 +1,12 @@
 {
-"atualizado": "2026-12-20T17:02:41-03:00",
-"novos_nesta_coleta": 20,
+"atualizado": "2026-12-20T20:31:50-03:00",
+"novos_nesta_coleta": 19,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
 "Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
 "Diário do Litoral",
@@ -13,28 +14,25 @@
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
-"Região Noroeste",
 "Prefeitura de Presidente Prudente",
+"Prefeitura de Sorocaba",
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário)"
+"Diário Oficial (via Alesp)"
 ],
 "fontes_com_erro": [
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
 },
 {
 "fonte": "A Tribuna",
@@ -45,23 +43,250 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
 },
 {
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
+"fonte": "Região Noroeste",
+"erro": "<urlopen error _ssl.c:994: The handshake operation timed out>"
 },
 {
-"fonte": "Prefeitura de Sorocaba",
-"erro": "<urlopen error timed out>"
+"fonte": "Diários Oficiais municipais (Querido Diário)",
+"erro": "The read operation timed out | The read operation timed out | curl: "
 }
 ],
 "itens": [
+{
+"d": "2026-12-20",
+"h": "20:29",
+"t": "Adolescente de 16 anos morre afogado na ‘Lagoa Azul’, em Suzano",
+"p": "Segundo o Corpo de Bombeiros, óbito foi constatado ainda no local e a polícia assumiu a ocorrência",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Suzano"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/adolescente-de-16-anos-morre-afogado-na-lagoa-azul-em-suzano/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "19:48",
+"t": "Jovem de 22 anos morre após motocicleta atropelar pedestre e bater em poste",
+"p": "Um grave acidente de trânsito resultou na morte de um jovem de 22 anos na madrugada deste sábado (19), na região central de Penápolis, na área de Araçatuba. A vítima fatal, identificada como Saulo Barbosa de Souza Júnior, estava em uma motocicleta que atropelou um pedestre e, logo em seguida, colidiu violentamente…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Araçatuba",
+"Penápolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/jovem-de-22-anos-morre-apos-motocicleta-atropelar-pedestre-e-bater-em-poste/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "19:48",
+"t": "PM prende três suspeitos e recupera carro furtado em Tanabi após tentativa de roubo em Votuporanga",
+"p": "Uma operação integrada da Polícia Militar mobilizou equipes entre os municípios de Votuporanga e Tanabi neste sábado (19), culminando na prisão em flagrante de três homens, na apreensão de um simulacro de arma de fogo e na recuperação de um automóvel com registro de furto. A ação teve início após uma tentativa…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga",
+"Tanabi"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-prende-tres-suspeitos-e-recupera-carro-furtado-em-tanabi-apos-tentativa-de-roubo-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "19:48",
+"t": "Bicicleta furtada de idoso no Jardim Barbosa é recuperada após denúncia em Fernandópolis",
+"p": "A bicicleta furtada de um idoso na tarde deste sábado (19), na Avenida Carlos Barozzi, no bairro Jardim Barbosa, em Fernandópolis, foi recuperada após uma denúncia anônima. O veículo foi encontrado na calçada nas imediações do ponto de ônibus da Cervejaria Crystal, no bairro Ipanema. Questionado sobre a posse da…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/bicicleta-furtada-de-idoso-no-jardim-barbosa-e-recuperada-apos-denuncia-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "19:33",
+"t": "Professor sofre parada cardíaca durante formatura em Santos (SP) e morre após discurso emocionante que comoveu alunos e familiares",
+"p": "O professor João Gilberto, da Escola Estadual Olga Cury, morreu na tarde de sábado (19), após sofrer um infarto durante uma cerimônia de formatura em Santos. O educador participava do evento quando passou mal, logo depois de concluir um discurso. Segundo relato publicado pelo diretor da unidade, Alexandre Schmidt,…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/professor-sofre-parada-cardiaca-durante-formatura-em-santos-sp-e-morre-apos-discurso-emocionante-que-comoveu-alunos-e-familiares/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "19:00",
+"t": "São Paulo terá calor de 34°C e mínimas na casa dos 20ºC na semana do Natal, com previsão de chuva e mudanças no tempo variando em cada dia",
+"p": "Céu ensolarado",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/sao-paulo-tera-calor-de-34c-e-minimas-na-casa-dos-20oc-na-semana-do-natal-com-previsao-de-chuva-e-mudancas-no-tempo-variando-em-cada-dia/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "18:51",
+"t": "Aposentado de Rio Preto leva prejuízo após tentar vaga de emprego pela internet",
+"p": "Um aposentado de 63 anos perdeu R$ 3 mil após cair em um golpe envolvendo um falso anúncio de emprego para motorista de caminhão pela internet, em Rio Preto. O caso foi registrado na Polícia Civil na manhã de sábado (19/12). Segundo o boletim de ocorrência, na semana anterior, o homem encontrou um anúncio em […]",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/aposentado-de-rio-preto-leva-prejuizo-apos-tentar-vaga-de-emprego-pela-internet/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "18:51",
+"t": "Semae instala estações de hidratação na Represa e no Parque do Rio Preto",
+"p": "Duas estações de hidratação foram instaladas pelo Serviço Municipal Autônomo de Água e Esgoto (Semae) em pontos de grande circulação e lazer de Rio Preto. Os equipamentos ficam no entorno da Represa Municipal e no Parque do Rio Preto e oferecem água para consumo, espaço para hidratação de animais de estimação e…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/semae-instala-estacoes-de-hidratacao-na-represa-e-no-parque-do-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "18:41",
+"t": "Governo de SP abre comportas da Barragem da Penha, na zona leste",
+"p": "Após alagamentos, moradores do Jardim Pantanal protestaram pela abertura das comportas; governo nega influência da barragem nas cheias",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/governo-de-sp-abre-comportas-da-barragem-da-penha-na-zona-leste",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "18:34",
+"t": "Caminhão de bombeiros avaliado em R$ 9,5 milhões estreia na 25 de Março para combater incêndio com plataforma de 42 metros de alcance em SP",
+"p": "Um caminhão do Corpo de Bombeiros equipado com uma plataforma de 42 metros de alcance estreou nesta segunda-feira (14) no combate ao incêndio que atingiu imóveis comerciais na região da 25 de Março, no centro de São Paulo. As equipes usaram o veículo para lançar água em pontos elevados e de difícil acesso.…",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/caminhao-de-bombeiros-avaliado-em-r-95-milhoes-estreia-na-25-de-marco-para-combater-incendio-com-plataforma-de-42-metros-de-alcance-em-sp/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "18:15",
+"t": "Onda de calor histórica causada pelo El Niño deixa Natal e Ano Novo extremamente quentes, com temperaturas até 10ºC acima da média para o verão",
+"p": "O El Niño em estágio maduro muda a circulação sobre a América do Sul e deve tirar a chuva de boa parte do Brasil. O modelo ECMWF projeta temperatura entre 6°C e mais de 10°C acima da média entre o Nordeste e o norte do Sudeste, com máximas perto de 40°C.",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/onda-de-calor-historica-causada-pelo-el-nino-deixa-natal-e-ano-novo-extremamente-quentes-com-temperaturas-ate-10oc-acima-da-media-para-o-verao/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "18:00",
+"t": "Motorista perde controle da direção e carreta com carga de algodão tomba na Anchieta",
+"p": "Reprodução/CCI/Artesp Um caminhão transportando carga de algodão tombou na tarde deste sábado (19) na Rodovia Anchieta, na altura de Cubatão.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/motorista-perde-controle-da-direcao-e-carreta-com-carga-de-algodao-tomba-na-anchieta/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "17:54",
+"t": "Unilever investe R$ 1 bilhão em fábricas de Indaiatuba e Vinhedo",
+"p": "Investimento será destinado a unidades da Unilever em Indaiatuba e Vinhedo; obras começaram em 2026 e seguem em 2027",
+"tema": "Investimentos",
+"s": "obra",
+"c": [
+"Indaiatuba",
+"Vinhedo"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/economia/unilever-investe-r-1-bilhao-em-fabricas-de-indaiatuba-e-vinhedo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "17:50",
+"t": "Rio Grande da Serra estuda linha de ônibus para interligar unidades de saúde",
+"p": "Circular atenderá à UPA Vila Figueiredo, Apae, Ceme e UBS Central; prefeito pretende inaugurar serviço em maio do próximo ano",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Rio Grande da Serra"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375556/rio-grande-da-serra-estuda-linha-de-onibus-para-interligar-unidades-de-saude",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "17:36",
+"t": "José Antonio Marina, aos 87 anos: “O esperto é aquele que cuida da sua própria vida, o inteligente tenta fazer com que os outros também sejam inteligentes.”",
+"p": "No dia a dia, a gente costuma confundir esperteza com inteligência como se as duas palavras significassem a mesma coisa. O sujeito que dá um jeito de escapar do trânsito antes dos outros, que protege o próprio interesse sem olhar para o lado ou que resolve tudo pensando apenas no benefício imediato costuma ser…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/jose-antonio-marina-aos-87-anos-o-esperto-e-aquele-que-cuida-da-sua-propria-vida-o-inteligente-tenta-fazer-com-que-os-outros-tambem-sejam-inteligentes/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "17:33",
+"t": "Tarcísio e Adnet discutem sobre verba do governo para combater enchentes",
+"p": "Governador e humorista se desentenderam nas redes sociais ao falarem sobre valor liberado para o estado de São Paulo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/tarcisio-e-adnet-discutem-sobre-verba-do-governo-para-combater-enchentes",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "17:24",
+"t": "Itupeva premia 12 escolas por iniciativas de combate ao desperdício de alimentos",
+"p": "Foto: Prefeitura de Itupeva Projeto Desperdício Zero mobilizou estudantes, educadores e profissionais da merenda ao longo de 2026 para incentivar o consumo consciente.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Itupeva"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-escolas-combate-desperdicio-alimentos/",
+"auto": true
+},
 {
 "d": "2026-12-20",
 "h": "16:48",
@@ -88,6 +313,20 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-arboleda-avancam-para-rescisao-contratual/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "16:42",
+"t": "Inmet renova alerta de chuva, vento e granizo em regiões de SP",
+"p": "Inmet renovou alerta de tempestade para duas regiões do estado paulista nesta segunda-feia (21), incluindo a cidade de Ribeirão Preto",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/inmet-renova-alerta-de-chuva-vento-e-granizo-em-regioes-de-sp/",
 "auto": true
 },
 {
@@ -282,6 +521,20 @@
 "c": [],
 "src": "Costa Norte",
 "u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-neste-domingo-20.html",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "14:00",
+"t": "GCM de Mogi das Cruzes localiza e recupera carga de cigarros de R$ 58,8 mil roubada em Jundiapeba",
+"p": "Suspeitos foram abordados pela ROMU e confessaram o roubo; produtos foram localizados durante a vistoria do veículo",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/gcm-de-mogi-das-cruzes-localiza-e-recupera-carga-de-cigarros-de-r-588-mil-roubada-em-jundiapeba/",
 "auto": true
 },
 {
@@ -55362,263 +55615,6 @@
 ],
 "src": "Agência Brasil",
 "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/sp-lanca-edital-em-busca-de-patrocinio-para-780-blocos-de-carnaval",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:35",
-"t": "Chegada da água tratada melhora atendimento a turistas do Caminho da Fé e beneficia comércio rural em São Bento do Sapucaí",
-"p": "A chegada da água tratada ao bairro rural do Cantagalo, em São Bento do Sapucaí, no interior paulista, transforma a rotina de moradores e comerciantes da comunidade. Para Valter Ricardo de Carvalho, proprietário de um bar e de uma pousada na região, a implantação do sistema representa uma melhoria importante para o…",
-"tema": "Água",
-"s": "fato",
-"c": [
-"São Bento do Sapucaí"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/chegada-da-agua-tratada-melhora-atendimento-a-turistas-do-caminho-da-fe-e-beneficia-comercio-rural-em-sao-bento-do-sapucai/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:35",
-"t": "Governo de SP envia 850 refeições do Bom Prato a cidades atingidas pelas chuvas na região de Campinas",
-"p": "O Programa Bom Prato, da Secretaria de Desenvolvimento Social do Estado de São Paulo (SEDS), começou a entregar na quarta-feira (25) 850 marmitas gratuitas a Sumaré, Nova Odessa e Monte Mor, atingidas pelas fortes chuvas dos últimos dias. Sumaré recebeu 600 refeições e Nova Odessa, 170. Monte Mor recebe 80 entre…",
-"tema": "Meio ambiente",
-"s": "entregue",
-"c": [
-"Nova Odessa",
-"Monte Mor",
-"Campinas",
-"Sumaré"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/governo-de-sp-envia-850-refeicoes-do-bom-prato-a-cidades-atingidas-pelas-chuvas-na-regiao-de-campinas/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:33",
-"t": "Câmara de Diadema aprova contas de Filippi em decisão contrária ao TCE-SP",
-"p": "Foram 19 votos favoráveis à aprovação da prestação de contas e 2 contrários, apesar de a Corte ter mantido parecer desfavorável à gestão financeira",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Diadema"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4370971/camara-de-diadema-aprova-contas-de-filippi-em-decisao-contraria-ao-tce-sp",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:22",
-"t": "Navio romano de 2 mil anos revela truque com cera de abelha contra o mar e grãos de pólen presos no casco mostram sua rota secreta",
-"p": "Uma embarcação romana que naufragou há cerca de 2.200 anos na costa da Croácia revelou técnicas sofisticadas de impermeabilização utilizadas pelos antigos construtores navais. Os pesquisadores identificaram duas fórmulas aplicadas ao casco para proteger a madeira da água salgada, incluindo uma mistura de alcatrão…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/mundo/navio-romano-de-2-mil-anos-revela-truque-com-cera-de-abelha-contra-o-mar-e-graos-de-polen-presos-no-casco-mostram-sua-rota-secreta/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:19",
-"t": "Qual o estado de saúde de Bolsonaro? Veja o novo boletim médico",
-"p": "Jair Bolsonaro segue internado na UTI com obstrução intestinal e pneumonia. Veja o boletim médico, os sinais de melhora e quando ele poderá ter alta",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/qual-o-estado-de-saude-de-bolsonaro-veja-o-novo-boletim-medico/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:15",
-"t": "Três praias de Guarujá representam risco à saúde de banhistas, aponta Cetesb",
-"p": "Boletim divulgado nesta quinta (26) aponta pontos impróprios nas praias de Astúrias, Enseada e Perequê; nova atualização sai na quinta (3)",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/guaruja/tres-praias-de-guaruja-representam-risco-a-saude-de-banhistas-aponta-cetesb.html",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:04",
-"t": "TCU recomenda suspender compra de R$ 5,8 milhões em tablets pela Câmara",
-"p": "Tribunal de Contas da União sugeriu que licitação seja interrompida após representação feita pelo deputado estadual Leo Siqueira (Novo)",
-"tema": "Investimentos",
-"s": "obra",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/tcu-recomenda-suspender-compra-de-r-58-milhoes-em-tablets-pela-camara",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:02",
-"t": "HBO Max: confira 5 filmes e séries que chegam ao catálogo em dezembro",
-"p": "Dezembro chega com uma programação pensada para aproveitar os últimos dias de 2026. A HBO Max reúne no período histórias de amor, investigações cheias de suspense, comédias inusitadas e transformações que inspiram mudanças no dia a dia, além de um dos lançamentos mais esperados do ano. Entre continuações de séries…",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/hbo-max-confira-5-filmes-e-series-que-chegam-ao-catalogo-em-dezembro/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:56",
-"t": "Ensino superior tem evasão de 69% no EaD e 60% no presencial, aponta censo",
-"p": "Levantamento também aponta recorde de estudantes matriculados em cursos de graduação no Brasil em 2025",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/educacao/ensino-superior-registra-evasao-de-69-no-ead-e-60-no-presencial-aponta-censo/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:50",
-"t": "Chuvas intensas: saiba como evitar problemas na rede de esgoto em Jundiaí",
-"p": "Foto: DAE Jundiaí DAE Jundiaí intensifica trabalhos preventivos e alerta sobre o descarte inadequado de resíduos e a importância da separação das redes de esgoto e águas pluviais.",
-"tema": "Saneamento",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-prevencao-problemas-rede-esgoto/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:49",
-"t": "Criminosos usam dormente nos trilhos da Linha-8 para assaltar trens em SP",
-"p": "O objeto foi usado para atrapalhar o trânsito do trem e facilitar assaltos contra passageiros. A PM foi acionada e o dormente retirado",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/criminosos-usam-dormente-nos-trilhos-da-linha-8-para-realizar-assaltos",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:45",
-"t": "Aos 90 anos, Dedé Santana mantém mansão de 27 cômodos avaliada em R$ 3,4 milhões, trabalha em circos e recebe ajuda de Renato Aragão com plano de saúde",
-"p": "Uma propriedade com 27 cômodos, avaliada em aproximadamente R$ 3,4 milhões, chama atenção pelo tamanho e pela história de seu proprietário. Aos 90 anos, Dedé Santana, conhecido pelo sucesso em Os Trapalhões, mantém uma mansão na Praia de Cabeçudas, em Itajaí, Santa Catarina, mesmo depois de enfrentar dificuldades…",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/aos-90-anos-dede-santana-mantem-mansao-de-27-comodos-avaliada-em-r-34-milhoes-trabalha-em-circos-e-recebe-ajuda-de-renato-aragao-com-plano-de-saude/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:44",
-"t": "Obras na Alameda Armênio Mendes provocam mudanças no trânsito em Santos",
-"p": "A CET-Santos recomenda aos motoristas que utilizem o aplicativo Waze para o planejamento dos trajetos",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/cidades/obras-na-alameda-armenio-mendes-provocam-alteracoes-no-transito-em-santos/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:39",
-"t": "Câmara de Diadema vota contabilidade de Filippi referente a 2022",
-"p": "Legislativo decide se segue ou derruba recomendação da Corte, que apontou desequilíbrio fiscal e dívida previdenciária opinando pela rejeição",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Diadema"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4370959/camara-de-diadema-vota-contabilidade-de-filippi-referente-a-2022",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:23",
-"t": "Havan investe mais de R$ 100 milhões em megaloja no Nordeste, promete 200 empregos e encerra 2026 com presença em todo o Brasil",
-"p": "A Havan inaugura em 12 de dezembro sua primeira megaloja no Ceará, em Fortaleza, com investimento superior a R$ 100 milhões. A unidade, que ficará na avenida Washington Soares, terá mais de 10 mil metros quadrados e deve gerar 200 empregos diretos. Com a abertura, o Ceará deixará de ser o único estado brasileiro…",
-"tema": "Investimentos",
-"s": "entregue",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/havan-investe-mais-de-r-100-milhoes-em-megaloja-no-nordeste-promete-200-empregos-e-encerra-2026-com-presenca-em-todo-o-brasil/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:21",
-"t": "Hospital da PUC-Campinas e HC da Unicamp enfrentam superlotação nos prontos-socorros do SUS",
-"p": "Hospital de Clínicas da Unicamp tem 226% de ocupação; Puc tem 46 pacientes estão acomodados em macas nos corredores e pede que novos pacientes procurem outro hospital",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/hospital-da-puc-campinas-e-hc-da-unicamp-enfrentam-superlotacao-nos-prontos-socorros-do-sus/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:18",
-"t": "Centro de Jundiaí terá horário estendido no comércio para as compras de Natal; confira",
-"p": "Foto: Prefeitura de Jundiaí Lojas terão funcionamento ampliado a partir de 1º de dezembro, incluindo atendimento aos domingos e na véspera de Natal.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/centro-de-jundiai-horario-estendido-no-comercio-natal/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:08",
-"t": "Falsas promessas de cidadania italiana na Black Friday acendem alerta para golpes que podem causar prejuízos de R$ 30 mil; saiba como se proteger",
-"p": "Com a chegada da Black Friday, nesta sexta-feira (27), brasileiros interessados em obter a cidadania italiana precisam redobrar a atenção diante de ofertas que prometem processos rápidos, descontos elevados e aprovação garantida. Embora condições especiais de pagamento possam parecer vantajosas, algumas propostas…",
-"tema": "Investimentos",
-"s": "anunciado",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/turismo/falsas-promessas-de-cidadania-italiana-na-black-friday-acendem-alerta-para-golpes-que-podem-causar-prejuizos-de-r-30-mil-saiba-como-se-proteger/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "17:04",
-"t": "MP investiga Estado em caso de professor suspeito de abuso em escola de Ribeirão Preto; entenda",
-"p": "MP quer apurar se o Estado falhou na seleção e fiscalização de profissionais da rede estadual",
-"tema": "Educação",
-"s": "alerta",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/mp-investiga-estado-em-caso-de-professor-suspeito-de-abuso-em-escola-de-ribeirao-preto-entenda/",
 "auto": true
 }
 ]
