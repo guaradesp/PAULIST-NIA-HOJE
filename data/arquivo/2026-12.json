@@ -3,6 +3,268 @@
 "itens": [
 {
 "d": "2026-12-20",
+"h": "16:48",
+"t": "Felipe Albuquerque é apresentado como novo executivo do São Bernardo e mira novas contratações",
+"p": "Em entrevista de apresentação nas redes sociais, gestor disse que dialoga com diretoria para fortalecer elenco e cita experiência na Série B para ajudar Tigre na competição",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375550/felipe-albuquerque-e-apresentado-como-novo-executivo-do-sao-bernardo-e-mira-novas-contratacoes",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "16:44",
+"t": "São Paulo e Arboleda avançam para rescisão contratual",
+"p": "Créditos: Rubens Chiri e Miguel Schincariol / São Paulo FC A diretoria tricolor deseja que o equatoriano abra mão dos pagamentos atrasados",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-arboleda-avancam-para-rescisao-contratual/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "16:32",
+"t": "China dá aula de engenharia com robôs que pavimentam até 1.600 metros por dia enquanto Brasil tem quase 66 mil km de rodovias com problemas no asfalto",
+"p": "Robôs gigantes, sistemas de navegação por satélite e máquinas pesadas que trabalham sem motoristas nas cabines estão transformando a pavimentação de rodovias na China. A tecnologia já permitiu que uma frota de equipamentos autônomos pavimentasse 1.600 metros de estrada em um único dia. Enquanto fabricantes chinesas…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/china-da-aula-de-engenharia-com-robos-que-pavimentam-ate-1-600-metros-por-dia-enquanto-brasil-tem-quase-66-mil-km-de-rodovias-com-problemas-no-asfalto/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "16:28",
+"t": "Ultrapassagem proibida provoca acidente com duas mortes em rodovia de Guarani d’Oeste",
+"p": "Homem e mulher morrem em acidente em rodovia de Guarani d’Oeste (SP) Reprodução/Facebook Duas pessoas morreram e outras duas ficaram feridas em um acidente na madrugada deste domingo (20), na Rodovia Percy Waldir Semeghini (SP-543), em Guarani d’Oeste (SP). De acordo com a Polícia Rodoviária Estadual (PRE) de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarani d'Oeste"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/ultrapassagem-proibida-provoca-acidente-com-duas-mortes-em-rodovia-de-guarani-doeste/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "16:00",
+"t": "Litoral de SP confirma 19 casos de mpox em cinco cidades em 2026",
+"p": "Casos foram confirmados em Santos, Praia Grande, Guarujá, São Vicente e Bertioga, na Baixada Santista; prefeituras não informam mortes pela doença",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Bertioga",
+"Guarujá",
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/saude/litoral-de-sp-confirma-19-casos-de-mpox-em-cinco-cidades-em-2026.html",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "15:57",
+"t": "Itupeva realiza mais de mil castrações de cães e gatos em 2026",
+"p": "Foto: Prefeitura de Itupeva Município contabilizou 1.017 procedimentos ao longo do ano e prevê novos mutirões de castração para o ano de 2027.",
+"tema": "Política",
+"s": "anunciado",
+"c": [
+"Itupeva"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-castracao-caes-gatos-2026/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "15:45",
+"t": "Praia paradisíaca do Nordeste tem condomínios de luxo, acesso de pescadores espremido entre muros e disputa judicial com pedido de R$ 2,7 milhões",
+"p": "A Praia do Toque aparece como ‘privativa’ em anúncio de condomínio. Entenda o que a Justiça decidiu sobre o acesso ao mar e o seu futuro",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/turismo/em-sao-miguel-dos-milagres-um-caminho-ate-o-mar-desapareceu-e-outro-ficou-mais-estreito-segundo-o-mpf-orgao-pede-r-27-milhoes-por-danos-morais-coletivos/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "15:33",
+"t": "Motorista é preso após acidente e fuga na contramão da Rodovia dos Bandeirantes",
+"p": "Foto: Reprodução/ POP TV Condutor apresentava sinais de embriaguez, recusou o teste do bafômetro e foi encaminhado ao Plantão Policial.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/policia/motorista-preso-acidente-contramao-rodovia-bandeirantes/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "15:30",
+"t": "Além de Deltan, mais cinco candidatos eleitos podem perder os mandatos",
+"p": "Entre os casos pendentes de julgamento está o de Ney Santos, cuja eventual cassação pode beneficiar o ex-prefeito de São Bernardo Orlando Morando",
+"tema": "Eleições",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375542/alem-de-deltan-mais-cinco-candidatos-eleitos-podem-perder-os-mandatos",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "15:30",
+"t": "Concurso público no litoral de SP com salários de até R$ 25 mil e vagas para quem tem Ensino Fundamental encerra inscrições em breve",
+"p": "Quem deseja disputar uma vaga no concurso da Prefeitura de Praia Grande tem pouco tempo para se inscrever. O prazo de participação no certame do litoral de São Paulo termina nesta segunda-feira (21). Ao todo, o edital reúne oportunidades distribuídas entre os setores administrativo, operacional, cultural e da…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Praia Grande",
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/concurso-publico-no-litoral-de-sp-com-salarios-de-ate-r-25-mil-e-vagas-para-quem-tem-ensino-fundamental-encerra-inscricoes-em-breve/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "15:06",
+"t": "Coleta seletiva em Jundiaí ganha novos caminhões; entenda o que muda",
+"p": "Foto: Prefeitura de Jundiaí Veículos reforçam a operação de recolhimento de recicláveis, ampliam a segurança dos trabalhadores e modernizam o serviço de limpeza urbana.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/coleta-seletiva-em-jundiai-novos-caminhoes/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "14:51",
+"t": "Mega-Sena não tem sorteio neste domingo; veja próxima data",
+"p": "Caixa suspendeu concursos regulares para apostas exclusivas na Mega da Virada, com prêmio estimado em R$ 1 bilhão",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/economia/mega-sena-nao-tem-sorteio-neste-domingo-veja-proxima-data/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "14:25",
+"t": "Gato macho de 6 meses é confundido com fêmea e é cortado em castração da Prefeitura de São Vicente",
+"p": "Um gato de seis meses foi confundido com uma fêmea durante uma castração em São Vicente, no litoral de São Paulo. A equipe veterinária fez uma incisão de cerca de 1 centímetro antes de perceber que o animal era macho. A informação inicial foi divulgada pelo “G1”. O caso aconteceu na quinta-feira (17/12), na Unidade […]",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Vicente",
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/gato-macho-de-6-meses-e-confundido-com-femea-e-e-cortado-em-castracao-da-prefeitura-de-sao-vicente/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "14:20",
+"t": "Expresso Encantado Inclusivo leva crianças para ver o Natal de Santo André",
+"p": "Iniciativa contabilizou seis passeios no total. Ao longo da programação, 234 moradores, entre pessoas com deficiência e acompanhantes, embarcaram no veículo iluminado",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375533/expresso-encantado-inclusivo-leva-criancas-para-ver-o-natal-de-santo-andre",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "14:20",
+"t": "Bicicleta furtada de idoso no Jardim Barbosa é recuperada após denúncia em Fernandópolis",
+"p": "A bicicleta furtada de um idoso na tarde deste sábado (19), na Avenida Carlos Barozzi, no bairro Jardim Barbosa, em Fernandópolis, foi recuperada após uma denúncia anônima. O veículo foi encontrado na calçada nas imediações do ponto de ônibus da Cervejaria Crystal, no bairro Ipanema. Questionado sobre a posse da…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/bicicleta-furtada-de-idoso-no-jardim-barbosa-e-recuperada-apos-denuncia-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "14:14",
+"t": "Rodovia Presidente Dutra registra tráfego normal neste domingo (20)",
+"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 14 horas",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/rodovia-presidente-dutra-registra-trafego-normal-neste-domingo-20.html",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "13:44",
+"t": "Passageira que denunciou motorista de aplicativo por xenofobia contesta pedido de arquivamento do MP",
+"p": "A baiana Elizabeth Arruda de Jesus Batista, de 43 anos, que denunciou um motorista de aplicativo por xenofobia durante uma corrida em São José do Rio Preto, manifestou revolta e discordância diante do pedido de arquivamento do inquérito policial feito pelo Ministério Público do Estado de São Paulo (MP-SP). A…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/passageira-que-denunciou-motorista-de-aplicativo-por-xenofobia-contesta-pedido-de-arquivamento-do-mp/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "13:24",
+"t": "Chuva em Campinas supera média em 75%; veja como será o verão",
+"p": "Cidade registrou 859,3 mm desde outubro; nova estação começa nesta segunda-feira (21), com previsão de calor acima da média",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/chuva-em-campinas-supera-media-em-75-veja-como-sera-o-verao/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "13:11",
+"t": "Trabalhador sofre choque de 13,8 mil volts ao pintar sobrado no litoral de SP",
+"p": "Pintor de 30 anos teve queimaduras de segundo grau, após atingir a rede elétrica com uma haste metálica; bombeiros fizeram resgate em altura",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/trabalhador-sofre-choque-de-138-mil-volts-ao-pintar-sobrado-no-litoral-de-sp.html",
+"auto": true
+},
+{
+"d": "2026-12-20",
 "h": "13:07",
 "t": "Semae instala estações de hidratação na Represa e no Parque do Rio Preto",
 "p": "Equipamentos oferecem água natural e gelada, bebedouro exclusivo para animais de estimação e vaporizador para amenizar o calor",
@@ -13,6 +275,18 @@
 ],
 "src": "Gazeta de Rio Preto",
 "u": "https://www.gazetaderiopreto.com.br/semae-instala-estacoes-de-hidratacao-na-represa-e-no-parque-do-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "13:01",
+"t": "Tarcísio admite não saber como resolver enchentes na Grande SP e anuncia pacote de R$ 230 milhões para municípios atingidos",
+"p": "Para conter os prejuízos deixados pelos temporais da última semana, o governo paulista anunciou um reforço financeiro de R$ 230 milhões voltado às cidades atingidas na Grande São Paulo. A administração estadual confirmou ainda o pagamento de R$ 1 mil para cada família prejudicada pelas águas. No entanto, apesar da…",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/tarcisio-admite-nao-saber-como-resolver-as-enchentes-na-grande-sp/",
 "auto": true
 },
 {
