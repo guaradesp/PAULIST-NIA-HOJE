@@ -3,6 +3,267 @@
 "itens": [
 {
 "d": "2026-12-20",
+"h": "07:43",
+"t": "Rede municipal de saúde de Fernandópolis terá 29 novos medicamentos e 12 exames pelo SUS em 2027",
+"p": "A população de Fernandópolis contará com uma ampliação significativa na oferta de medicamentos e exames laboratoriais na rede pública de saúde a partir de 2027. A medida foi confirmada pelo secretário municipal de Saúde, José Martins, que detalhou a inclusão de 29 novos itens na Relação Municipal de Medicamentos…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/rede-municipal-de-saude-de-fernandopolis-tera-29-novos-medicamentos-e-12-exames-pelo-sus-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "07:43",
+"t": "Polícia captura cinco procurados pela Justiça em diferentes pontos de Rio Preto, incluindo unidade do Poupatempo",
+"p": "Cinco pessoas com mandados de prisão em aberto foram capturadas entre a tarde e a noite de sexta-feira (18) em São José do Rio Preto, em ações da Polícia Militar e apresentação espontânea na delegacia: No Poupatempo: Por volta das 17h15, policiais militares prenderam a aposentada L.P.S.C., de 88 anos, nas…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-captura-cinco-procurados-pela-justica-em-diferentes-pontos-de-rio-preto-incluindo-unidade-do-poupatempo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "07:34",
+"t": "Polícia captura cinco procurados pela Justiça em diferentes pontos de Rio Preto, incluindo unidade do Poupatempo",
+"p": "Cinco pessoas com mandados de prisão em aberto foram capturadas entre a tarde e a noite de sexta-feira (18) em São José do Rio Preto, em ações da Polícia Militar e apresentação espontânea na delegacia: No Poupatempo: Por volta das 17h15, policiais militares prenderam a aposentada L.P.S.C., de 88 anos, nas…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-captura-cinco-procurados-pela-justica-em-diferentes-pontos-de-rio-preto-incluindo-unidade-do-poupatempo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "07:15",
+"t": "Enchente invade casa durante a madrugada, idosa fica cercada pela água com tomadas ligadas e relata o que viveu ao escapar da enxurrada que derrubou quatro imóveis na Zona Norte de São Paulo",
+"p": "\"Eu estava sozinha, dormindo, quando senti que havia algo errado\", contou Maria Oliveira ao recordar os momentos de perigo dentro da residência",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/enchente-invade-casa-durante-a-madrugada-idosa-fica-cercada-pela-agua-com-tomadas-ligadas-e-relata-o-que-viveu-ao-escapar-da-enxurrada-que-derrubou-quatro-imoveis-na-zona-norte-de-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "07:04",
+"t": "De olho na rota: Câmara de Ribeirão Preto instala GPS nos 22 carros oficiais",
+"p": "Além de rastrear os 22 veículos da frota da Câmara de Ribeirão Preto, serviço identifica quem dirige cada carro",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/nevio-archibald/de-olho-na-rota-camara-de-ribeirao-preto-instala-gps-nos-22-carros-oficiais/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:57",
+"t": "Diadema aprova novo estatuto da GCM com impacto de R$ 21,4 milhões até 2028",
+"p": "Projeto passou por unanimidade na Câmara e prevê reajustes escalonados além de novos níveis na carreira",
+"tema": "Segurança",
+"s": "anunciado",
+"c": [
+"Diadema"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375474/diadema-aprova-novo-estatuto-da-gcm-com-impacto-de-rs-21-4-milhoes-ate-2028",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:42",
+"t": "Votuporanga entra em alerta para tempestade com risco de granizo neste domingo",
+"p": "Inmet prevê ventos de até 60 km/h e chuvas que podem atingir 50 milímetros ao longo do dia. O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de perigo potencial para tempestades em Votuporanga neste domingo (20). O aviso permanece válido até as 23h59. A previsão indica chuvas entre 20 e 30 milímetros…",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/votuporanga-entra-em-alerta-para-tempestade-com-risco-de-granizo-neste-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:32",
+"t": "Chuvas elevam nível das represas da região e Água Vermelha abre comportas",
+"p": "Hidrelétrica aumenta a liberação de água no Rio Grande; moradores ribeirinhos, pescadores e proprietários de ranchos devem redobrar os cuidados As chuvas dos últimos dias e o aumento do volume de água que chega às hidrelétricas da região provocaram mudanças na operação das usinas. Em Água Vermelha, no Rio Grande, a…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/chuvas-elevam-nivel-das-represas-da-regiao-e-agua-vermelha-abre-comportas/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:02",
+"t": "Rede municipal de saúde de Fernandópolis terá 29 novos medicamentos e 12 exames pelo SUS em 2027",
+"p": "A população de Fernandópolis contará com uma ampliação significativa na oferta de medicamentos e exames laboratoriais na rede pública de saúde a partir de 2027. A medida foi confirmada pelo secretário municipal de Saúde, José Martins, que detalhou a inclusão de 29 novos itens na Relação Municipal de Medicamentos…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/rede-municipal-de-saude-de-fernandopolis-tera-29-novos-medicamentos-e-12-exames-pelo-sus-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:00",
+"t": "Parada de Natal terá 140 artistas, alegorias e neve no Centro Histórico de Santos",
+"p": "Carlos Nogueira/Arquivo Prefeitura de Santos O desfile gratuito da Parada de Natal será realizado no domingo (20) e na segunda-feira (21), sempre às 20h, na Praça Mauá e seu entorno.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos",
+"Mauá"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/parada-de-natal-tera-140-artistas-alegorias-e-neve-no-centro-historico-de-santos/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:00",
+"t": "Governo de SP lança Guia do Turista Consciente com dicas de segurança para a temporada de verão 2026/2027",
+"p": "Com o início do verão e o aumento esperado no fluxo de viajantes pelas rodovias, praias e áreas naturais paulistas, a Secretaria de Turismo e Viagens do Estado de São Paulo (Setur-SP) lançou a edição atualizada do Guia do Turista Consciente para a temporada 2026/2027. Integrante das ações da Operação Verão do…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/governo-de-sp-lanca-guia-do-turista-consciente-com-dicas-de-seguranca-para-a-temporada-de-verao-2026-2027/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "06:00",
+"t": "Programa Casa Paulista alcança marca de 97 mil moradias entregues desde 2023",
+"p": "O Governo do Estado de São Paulo, por meio da Secretaria de Desenvolvimento Urbano e Habitação (SDUH), atingiu a marca de 97 mil unidades habitacionais entregues pelo programa Casa Paulista desde 2023 — ritmo que corresponde a uma média de 67 imóveis entregues por dia, ou cerca de três por hora. Com aportes que…",
+"tema": "Habitação",
+"s": "entregue",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/programa-casa-paulista-alcanca-marca-de-97-mil-moradias-entregues-desde-2023/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "04:32",
+"t": "‘Por Você’: Vanessa ameaça Aroldo após segredo exposto e impõe sua vontade no hospital nos capítulos de 21 a 26 de dezembro",
+"p": "A atriz Alinne Moraes atua em novela da Globo",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/variedades/por-voce-vanessa-ameaca-aroldo-apos-segredo-exposto-e-impoe-sua-vontade-no-hospital-nos-capitulos-de-21-a-26-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "04:21",
+"t": "Previsão do tempo hoje para Urânia (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+"p": "Previsão do tempo hoje em Urânia g1 A previsão do tempo para este domingo (20) para Urânia (SP) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Urânia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-urania-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "04:21",
+"t": "Previsão do tempo hoje para Vitória Brasil (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+"p": "Previsão do tempo hoje em Vitória Brasil g1 A previsão do tempo para este domingo (20) para Vitória Brasil (SP) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Vitória Brasil"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-vitoria-brasil-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "04:21",
+"t": "Previsão do tempo hoje para Zacarias (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+"p": "Previsão do tempo hoje em Zacarias g1 A previsão do tempo para este domingo (20) para Zacarias (SP) é de sol o dia todo. Pancadas de chuva de manhã e à noite. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Zacarias"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-zacarias-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "04:20",
+"t": "Previsão do tempo hoje para Valentim Gentil (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+"p": "Previsão do tempo hoje em Valentim Gentil g1 A previsão do tempo para este domingo (20) para Valentim Gentil (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Valentim Gentil"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-valentim-gentil-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "04:20",
+"t": "Previsão do tempo hoje para Valparaíso (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+"p": "Previsão do tempo hoje em Valparaíso g1 A previsão do tempo para este domingo (20) para Valparaíso (SP) é de sol o dia todo. Pancadas de chuva de manhã e à noite. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Valparaíso"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-valparaiso-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "02:00",
+"t": "Farra do semiaberto: polícia desmonta rede de tráfico em cadeia do litoral",
+"p": "Prisão de três mulheres levou polícia a descobrir esquema de tráfico em presídio de Mongaguá; celulares e chips também entravam na cadeia",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mongaguá"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/farra-do-semiaberto-policia-desmonta-rede-de-trafico-em-cadeia-do-litoral",
+"auto": true
+},
+{
+"d": "2026-12-20",
 "h": "01:36",
 "t": "Polícia Civil prende casal suspeito de liderar quadrilha de roubo de cargas e sequestro",
 "p": "A Polícia Civil prendeu, na sexta-feira (18), um casal apontado como integrante de uma organização criminosa especializada em roubos de carga e extorsão mediante sequestro ao longo da Rodovia Fernão Dias, na altura do Jaçanã, zona norte da capital paulista. Durante a operação, os agentes também recuperaram um lote…",
