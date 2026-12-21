@@ -1,41 +1,50 @@
 {
-"atualizado": "2026-12-20T20:31:50-03:00",
-"novos_nesta_coleta": 19,
+"atualizado": "2026-12-21T02:35:53-03:00",
+"novos_nesta_coleta": 4,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
+"Região Noroeste",
 "Prefeitura de Presidente Prudente",
 "Prefeitura de Sorocaba",
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)"
+"Diário Oficial (via Alesp)",
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
+{
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "A Tribuna",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -43,19 +52,62 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Gazeta de Rio Preto",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
 },
 {
-"fonte": "Região Noroeste",
-"erro": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-},
-{
-"fonte": "Diários Oficiais municipais (Querido Diário)",
-"erro": "The read operation timed out | The read operation timed out | curl: "
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-12-21",
+"h": "00:33",
+"t": "Defesa Civil prevê verão mais quente e chuvoso que a média histórica em São Paulo",
+"p": "O verão começa na próxima segunda-feira (21), com previsão de temperaturas e volumes de chuva acima da média histórica no estado de São Paulo. As projeções para o trimestre de janeiro a março de 2027 indicam uma estação mais quente, com possibilidade de períodos prolongados de calor intenso, noites mais abafadas e…",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-preve-verao-mais-quente-e-chuvoso-que-a-media-historica-em-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "23:45",
+"t": "Ilhabela abre 15 vagas para aulas bilíngues em duas escolas em 2027",
+"p": "Seleção interna recebe inscrições até 30 de dezembro e prevê turmas para 272 estudantes da Educação Infantil e do Ensino Fundamental.",
+"tema": "Educação",
+"s": "anunciado",
+"c": [
+"Ilhabela"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/ilhabela-abre-15-vagas-aulas-bilingues-duas-escolas-2027.html",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "21:14",
+"t": "Natal Criativo prossegue com atrações no Centro Histórico até terça (22)",
+"p": "Programação natalina ocorre na Praça Mauá, no Centro Histórico de Santos, com diversas atrações nesta segunda e terça. Confira a programação gratuita.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos",
+"Mauá"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/etc/programacao-de-natal-no-centro-historico-de-santos/",
+"auto": true
+},
 {
 "d": "2026-12-20",
 "h": "20:29",
@@ -68,6 +120,20 @@
 ],
 "src": "O Diário de Mogi",
 "u": "https://www.odiariodemogi.net.br/alto-tiete/adolescente-de-16-anos-morre-afogado-na-lagoa-azul-em-suzano/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "20:18",
+"t": "São Bernardo assina ordem para construir unidade de saúde 24 horas no Pós-Balsa",
+"p": "Com investimento de R$ 1,8 milhão no bairro, Pronto Atendimento pode receber 4.500 moradores por mês",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375565/sao-bernardo-assina-ordem-para-construir-unidade-de-saude-24-horas-no-pos-balsa",
 "auto": true
 },
 {
@@ -55562,59 +55628,6 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/cotidiano/campinas-tera-sistema-de-reconhecimento-facial-similar-ao-da-capital/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "19:00",
-"t": "Cobra mais pesada do mundo, sucuri-verde é flagrada devorando pássaro durante passeio de guia em fazenda no interior de Mato Grosso do Sul",
-"p": "Uma caminhada no fim da tarde em uma fazenda de Ribas do Rio Pardo, em Mato Grosso do Sul, terminou com um encontro inesperado com duas sucuris. Uma delas estava enrolada em um pássaro, enquanto a outra foi encontrada em uma poça d’água. A cena foi registrada pelo guia e influenciador de aventura Roger Regis. […]",
-"tema": "Água",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/cobra-mais-pesada-do-mundo-sucuri-verde-e-flagrada-devorando-passaro-durante-passeio-de-guia-em-fazenda-no-interior-de-mato-grosso-do-sul/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:46",
-"t": "Nomeação de Tarcísio afasta Ivan Silva da cadeira de deputado estadual",
-"p": "Governador anuncia manutenção de Claudia Carletto na Pasta de Esportes, antes especulada para o Podemos",
-"tema": "Política",
-"s": "anunciado",
-"c": [],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4370973/nomeacao-de-tarcisio-afasta-ivan-silva-da-cadeira-de-deputado-estadual",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:36",
-"t": "Governo de SP envia ajuda humanitária a famílias atingidas pelas chuvas em Sumaré",
-"p": "A Defesa Civil do Estado e o Fundo Social de SP enviaram, na manhã desta quinta-feira (26), ajuda humanitária a Sumaré, na região de Campinas, para atender 280 famílias atingidas pelas fortes chuvas. De acordo com a prefeitura, os temporais registrados na quarta-feira (25) provocaram alagamentos em cinco bairros do…",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Campinas",
-"Sumaré"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/governo-de-sp-envia-ajuda-humanitaria-a-familias-atingidas-pelas-chuvas-em-sumare/",
-"auto": true
-},
-{
-"d": "2026-11-26",
-"h": "18:36",
-"t": "SP lança edital em busca de patrocínio para 780 blocos de carnaval",
-"p": "A prefeitura de São Paulo abriu novo edital para selecionar patrocinadores dos 780 blocos que desfilarão na capital nos oito dias de carnaval em 2027. Empresas interessadas poderão oferecer a cota mínima de R$ 36 milhões no pregão. As ofertas serão conhecidas em 16 de dezembro. Notícias relacionadas: Cocos do…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Agência Brasil",
-"u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/sp-lanca-edital-em-busca-de-patrocinio-para-780-blocos-de-carnaval",
 "auto": true
 }
 ]

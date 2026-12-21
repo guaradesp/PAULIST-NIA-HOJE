@@ -2,6 +2,49 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-21",
+"h": "00:33",
+"t": "Defesa Civil prevê verão mais quente e chuvoso que a média histórica em São Paulo",
+"p": "O verão começa na próxima segunda-feira (21), com previsão de temperaturas e volumes de chuva acima da média histórica no estado de São Paulo. As projeções para o trimestre de janeiro a março de 2027 indicam uma estação mais quente, com possibilidade de períodos prolongados de calor intenso, noites mais abafadas e…",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-preve-verao-mais-quente-e-chuvoso-que-a-media-historica-em-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "23:45",
+"t": "Ilhabela abre 15 vagas para aulas bilíngues em duas escolas em 2027",
+"p": "Seleção interna recebe inscrições até 30 de dezembro e prevê turmas para 272 estudantes da Educação Infantil e do Ensino Fundamental.",
+"tema": "Educação",
+"s": "anunciado",
+"c": [
+"Ilhabela"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/ilhabela-abre-15-vagas-aulas-bilingues-duas-escolas-2027.html",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "21:14",
+"t": "Natal Criativo prossegue com atrações no Centro Histórico até terça (22)",
+"p": "Programação natalina ocorre na Praça Mauá, no Centro Histórico de Santos, com diversas atrações nesta segunda e terça. Confira a programação gratuita.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos",
+"Mauá"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/etc/programacao-de-natal-no-centro-historico-de-santos/",
+"auto": true
+},
+{
 "d": "2026-12-20",
 "h": "20:29",
 "t": "Adolescente de 16 anos morre afogado na ‘Lagoa Azul’, em Suzano",
@@ -13,6 +56,20 @@
 ],
 "src": "O Diário de Mogi",
 "u": "https://www.odiariodemogi.net.br/alto-tiete/adolescente-de-16-anos-morre-afogado-na-lagoa-azul-em-suzano/",
+"auto": true
+},
+{
+"d": "2026-12-20",
+"h": "20:18",
+"t": "São Bernardo assina ordem para construir unidade de saúde 24 horas no Pós-Balsa",
+"p": "Com investimento de R$ 1,8 milhão no bairro, Pronto Atendimento pode receber 4.500 moradores por mês",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375565/sao-bernardo-assina-ordem-para-construir-unidade-de-saude-24-horas-no-pos-balsa",
 "auto": true
 },
 {
