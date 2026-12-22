@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-21T19:37:48-03:00",
-"novos_nesta_coleta": 91,
+"atualizado": "2026-12-22T00:55:07-03:00",
+"novos_nesta_coleta": 28,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -25,8 +25,10 @@
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
 "Prefeitura de Sorocaba",
+"Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
+"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -45,17 +47,378 @@
 {
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
-},
-{
-"fonte": "Prefeitura de Santos",
-"erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-},
-{
-"fonte": "Diário Oficial (via Alesp)",
-"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-12-22",
+"h": "00:48",
+"t": "Defesa Civil e Fundo Social destinam mais de 15 mil litros de água e 4,2 mil itens de ajuda humanitária após as fortes chuvas",
+"p": "A Defesa Civil do Estado e o Fundo Social de São Paulo reforçaram, entre sexta-feira (18) e segunda-feira (21), as ações de ajuda humanitária às famílias afetadas pelas fortes chuvas dos últimos dias. Ao todo, foram realizados sete atendimentos em cinco localidades, sendo dois em Itaquaquecetuba e dois no Jardim…",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Itaquaquecetuba",
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-42-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "00:48",
+"t": "Governo de SP reúne secretarias e órgãos públicos para reforçar ajuda a moradores do Jardim Pantanal",
+"p": "O Governo de São Paulo está reforçando a ajuda aos moradores afetados por enchentes no bairro Jardim Pantanal, zona leste da capital. As ações foram discutidas nesta segunda-feira (21) em reunião liderada pelo governador Tarcísio de Freitas no Centro de Gerenciamento de Emergências (CGE), com representantes de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-reune-secretarias-e-orgaos-publicos-para-reforcar-ajuda-a-moradores-do-jardim-pantanal/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "23:40",
+"t": "Barco-escola, reciclagem e metas sustentáveis garantem dois selos ambientais e elevam antigo ‘Vale da Morte’ a uma das cidades mais verdes de SP",
+"p": "Cubatão conquistou, pelo segundo ano consecutivo, a certificação do Programa Município VerdeAzul (PMVA), iniciativa do Governo de São Paulo que avalia a gestão ambiental das cidades paulistas. No ciclo 2025-2026, o município alcançou 78,75 pontos e ficou na 21ª posição entre as cidades do grupo 4, formado por…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Cubatão"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/barco-escola-reciclagem-e-metas-sustentaveis-garantem-dois-selos-ambientais-e-elevam-antigo-vale-da-morte-a-uma-das-cidades-mais-verdes-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:47",
+"t": "Verão inicia sob influência do El Niño e Inmet prevê calor acima da média",
+"p": "São Paulo deve ter chuva mais intensa; prefeituras adotam estratégias para amenizar impactos",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375772/verao-inicia-sob-influencia-do-el-ni%C3%B1o-e-inmet-preve-calor-acima-da-media",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:34",
+"t": "Ônibus SP Por Todas oferece atendimento gratuito a mulheres em Ilhabela",
+"p": "Unidade móvel do Pacto Verão acolhe moradoras e turistas sem agendamento nas UBS Itaquanduba e Água Branca, nos dias 22 e 23, das 9h às 17 horas",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/ilhabela/onibus-sp-por-todas-oferece-atendimento-gratuito-a-mulheres-em-ilhabela.html",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:21",
+"t": "Lula confirma nomes de oito dos cerca de 40 ministros para novo governo e deve anunciar restante da lista até o fim da semana",
+"p": "O Presidente Luiz Inácio Lula da Silva (PT) confirmou oito ministros para o seu quarto mandato, que terá início em 5 de janeiro de 2027. Quatro desses nomes foram anunciados neste domingo (20/12), durante uma transmissão ao vivo realizada no Palácio da Alvorada e mediada pelo deputado federal André Janones…",
+"tema": "Política",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/lula-confirma-nomes-de-oito-dos-cerca-de-40-ministros-para-novo-governo-e-deve-anunciar-restante-da-lista-ate-o-fim-da-semana/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:20",
+"t": "Atual mandato de Lula terá mais de quatro anos após mudança na Constituição aprovada durante governo Bolsonaro e que altera regra de 1988",
+"p": "O atual mandato do presidente Luiz Inácio Lula da Silva (PT) terá duração superior a quatro anos devido a uma mudança na Constituição Federal aprovada durante o governo do ex-presidente Jair Bolsonaro (PL). A alteração modifica uma regra estabelecida em 1988 e será aplicada pela primeira vez na transição…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/atual-mandato-de-lula-tera-mais-de-quatro-anos-apos-mudanca-na-constituicao-aprovada-durante-governo-bolsonaro-e-que-altera-regra-de-1988/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "21:42",
+"t": "Com 2 mil munições e reforço na fiscalização contra som alto, GCM se prepara para chegada de 550 mil turistas ao litoral de SP",
+"p": "Com a expectativa de receber cerca de 550 mil turistas durante a temporada de verão 2027, Mongaguá, na Baixada Santista, reforçou a estrutura da Guarda Civil Municipal (GCM) com 2 mil munições e novos equipamentos destinados à fiscalização da poluição sonora, à comunicação e ao treinamento dos agentes. Entre as…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/com-2-mil-municoes-e-reforco-na-fiscalizacao-contra-som-alto-gcm-se-prepara-para-chegada-de-550-mil-turistas-ao-litoral-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "21:10",
+"t": "Saiu o resultado da Quina 7192 e Lotofácil 3860 desta segunda-feira (21): confira as dezenas sorteadas pela Caixa",
+"p": "A Caixa Econômica Federal sorteou na noite desta segunda-feira (21/12) as dezenas dos concursos 7192 da Quina, com prêmio acumulado em R$ 2,1 milhões, e 3860 da Lotofácil, que pode pagar R$ 6 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7192 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/saiu-o-resultado-da-quina-7192-e-lotofacil-3860-desta-segunda-feira-21-confira-as-dezenas-sorteadas-pela-caixa/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "21:01",
+"t": "Cidade do litoral de SP inaugura centro médico de três andares com 12 especialidades, amplia leitos e reforça atendimento com nova Central de Ambulâncias",
+"p": "Mongaguá, na Baixada Santista, inaugurou nesta segunda-feira (21) um novo Centro Médico de Especialidades. Instalado em um prédio de três andares, o espaço reúne 12 especialidades médicas e integra um conjunto de entregas na área da saúde previstas para o mesmo dia. Além do novo centro médico, a programação da…",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/cidade-do-litoral-de-sp-inaugura-centro-medico-de-tres-andares-com-12-especialidades-amplia-leitos-e-reforca-atendimento-com-nova-central-de-ambulancias/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:56",
+"t": "Saiba como a Sabesp atua na avaliação da qualidade da água que você consome",
+"p": "A água precisa atender a parâmetros definidos pelo Ministério da Saúde. Assim, a Sabesp conta com 192 especialistas, que realizam 2 milhões de ensaios por ano, avaliando características como turbidez, cor e presença de cloro, entre outros indicadores",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/sabesp-qualidade-da-agua/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:56",
+"t": "Motorista morre após passar mal em motel durante encontro em Auriflama",
+"p": "Um motorista de 45 anos morreu na noite deste sábado (19) após sofrer um mal súbito dentro de um motel em Auriflama, no interior de São Paulo. Identificado no boletim de ocorrência como Alessandro Lopes dos Santos, morador da zona rural de Sud Mennucci, ele chegou a ser atendido no local e encaminhado ao hospital […]",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Sud Mennucci",
+"Auriflama"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-morre-apos-passar-mal-em-motel-durante-encontro-em-auriflama/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:54",
+"t": "Tarcísio anuncia plano emergencial e obras de longo prazo para conter enchentes no Estado",
+"p": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), divulgou um conjunto de medidas emergenciais e estruturais para combater os alagamentos históricos que atingem o estado, com foco na Grande São Paulo. Definido após uma reunião técnica realizada neste domingo (20) no Centro de Gerenciamento de…",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/tarcisio-anuncia-plano-emergencial-e-obras-de-longo-prazo-para-conter-enchentes-no-estado/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:48",
+"t": "Calor e umidade favorecem pancadas de chuva e temporais isolados nesta terça-feira",
+"p": "A combinação entre o calor intenso e o fluxo contínuo de umidade vinda da Região Amazônica deve provocar áreas de instabilidade em praticamente todo o território paulista nesta terça-feira (22). De acordo com informações divulgadas pela Agência SP, o dia será marcado por períodos de sol entre nuvens e forte…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/calor-e-umidade-favorecem-pancadas-de-chuva-e-temporais-isolados-nesta-terca-feira/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:40",
+"t": "Ouvidor da Polícia cobra acionamento automático de câmeras corporais em todas as ocorrências",
+"p": "A Ouvidoria da Polícia do Estado de São Paulo criticou o atual modelo de funcionamento das câmeras operacionais portáteis (COP) utilizadas pelos policiais militares, apontando que a dependência de ativação pelo Centro de Operações da Polícia Militar (Copom) ou pelo próprio agente faz com que diversos episódios…",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-corporais-em-todas-as-ocorrencias/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:19",
+"t": "Ensinar é traduzir o mundo, mesmo quando ele não cabe no papel",
+"p": "Alberto Martins Cesário, professor e escritor O menino levantou a mão no meio da explicação, olhou para o quadro e perguntou quem tinha inventado o mundo desse jeito… A pergunta não estava no planejamento, aliás, poucas coisas que realmente importam na escola costumam estar. Parei por alguns segundos, percebi que a…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/ensinar-e-traduzir-o-mundo-mesmo-quando-ele-nao-cabe-no-papel/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:17",
+"t": "Grande ABC recebe 56 frascos da vacina contra mpox",
+"p": "Imunizantes foram destinados ao Grupo de Vigilância Epidemiológica de Santo André, responsável pelas sete cidades",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375757/grande-abc-recebe-56-frascos-da-vacina-contra-mpox",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:05",
+"t": "Verão começa nesta segunda-feira e Votuporanga pode registrar até 40°C durante a semana",
+"p": "Nova estação tem início às 17h50, com o dia mais longo do ano; previsão apresentada para o município indica temperaturas elevadas e possibilidade de pancadas de chuva durante a semana. O verão 2026/2027 começa oficialmente nesta segunda-feira (21.dez), às 17h50, pelo horário de Brasília, trazendo a expectativa de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/verao-comeca-nesta-segunda-feira-e-votuporanga-pode-registrar-ate-40c-durante-a-semana/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:03",
+"t": "PM prende três suspeitos de tentativas de roubo em Votuporanga e Tanabi",
+"p": "Policiais recuperaram veículo furtado em Barueri, apreenderam simulacro de arma de fogo e diversos objetos; quarto suspeito conseguiu fugir. Uma grande mobilização da Polícia Militar terminou com três homens presos em flagrante, um veículo furtado recuperado e um simulacro de arma de fogo apreendido, na tarde de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga",
+"Barueri",
+"Tanabi"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/pm-prende-tres-suspeitos-de-tentativas-de-roubo-em-votuporanga-e-tanabi/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:01",
+"t": "Ribeirão Pires avança com mapeamento aéreo para modernizar a gestão territorial",
+"p": "Levantamento prevê atualização de dados dos imóveis e mapeamento de 479 quilômetros de vias para modernizar serviços municipais",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Ribeirão Pires"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375755/ribeirao-pires-avanca-com-mapeamento-aereo-para-modernizar-a-gestao-territorial-",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:01",
+"t": "Dívida de R$ 48 milhões e reforma da Previdência: impasse fica para 2027",
+"p": "Prefeitura retira projeto da pauta da Câmara e prevê reapresentação em janeiro. Executivo afirma que mudanças na legislação são necessárias para manter condições especiais de parcelamento que reduziriam o débito para R$ 21 milhões. Jorge Honorio jorgehonoriojornalista@gmail.com A Prefeitura de Votuporanga anunciou,…",
+"tema": "Contas públicas",
+"s": "anunciado",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/divida-de-r-48-milhoes-e-reforma-da-previdencia-impasse-fica-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:00",
+"t": "Briosa contrata goleiro do Santos e anuncia mais dois reforços para a A2",
+"p": "João Jardim/Agência Briosa Entre as novidades está o goleiro João Fernandes, de 22 anos, que chega por empréstimo do Santos.",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/esporte/briosa-contrata-goleiro-do-santos-e-anuncia-mais-dois-reforcos-para-a-a2/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:00",
+"t": "Transformador do datacenter pega fogo e prédio da Prefeitura de Santos é evacuado",
+"p": "Reprodução Falha atingiu estrutura onde ficam armazenados arquivos das pastas de rede e parte dos sistemas utilizados pela administração municipal.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/transformador-do-datacenter-pega-fogo-e-predio-da-prefeitura-de-santos-e-evacuado/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:00",
+"t": "Verão começa com 56 praias impróprias para banhistas no litoral paulista",
+"p": "Renato Cobel/Prefeitura de Praia Grande A temporada de verão 2026/27 começou nesta segunda-feira (21) com 56 praias do litoral de São Paulo impróprias para banho.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Praia Grande",
+"São Paulo"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/verao-comeca-com-56-praias-improprias-para-banhistas-no-litoral-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "19:54",
+"t": "Discussão por dívida de drogas termina com tiro e prisão em Valentim Gentil",
+"p": "Polícia Militar apreendeu arma com numeração suprimida, munições, 18 porções de substância semelhante à cocaína e R$ 1 mil. Um homem foi preso em flagrante pela Polícia Militar suspeito de balear outro durante uma discussão motivada por uma suposta dívida relacionada ao tráfico de drogas, em Valentim Gentil/SP. A…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Valentim Gentil"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/discussao-por-divida-de-drogas-termina-com-tiro-e-prisao-em-valentim-gentil/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "19:45",
+"t": "Santa Casa de Votuporanga recebe visita do Conselho Municipal de Saúde",
+"p": "Encontro permitiu aos conselheiros conhecer a estrutura hospitalar, acompanhar a aplicação dos recursos públicos e esclarecer dúvidas sobre os serviços prestados pela instituição. A Santa Casa de Votuporanga recebeu, na manhã da última sexta-feira (18.dez), integrantes do Conselho Municipal de Saúde para uma visita…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/santa-casa-de-votuporanga-recebe-visita-do-conselho-municipal-de-saude/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "19:39",
+"t": "Motorista é flagrado descartando entulho irregularmente em Votuporanga",
+"p": "Homem foi surpreendido pela Polícia Ambiental despejando galhos e restos de construção em estrada rural; infração pode resultar em multa superior a R$ 9 mil. Um motorista foi flagrado pela Polícia Militar Ambiental realizando o descarte irregular de resíduos sólidos em uma estrada rural localizada nos fundos do…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/motorista-e-flagrado-descartando-entulho-irregularmente-em-votuporanga/",
+"auto": true
+},
 {
 "d": "2026-12-21",
 "h": "19:34",
@@ -690,6 +1053,20 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/politica/camara-jundiai-sessao-extraordinaria-natal-parcelamento-impostos-ppipa/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "16:49",
+"t": "Câmara de Jundiaí vota projeto que permite parcelar dívidas municipais em até 60 vezes",
+"p": "Foto: Reprodução/YouTube Câmara Municipal de Jundiaí Encontro está marcado para terça-feira (22), às 9h, e deve analisar propostas que permitem parcelar débitos municipais em até 60 vezes e prorrogam o prazo de adesão ao PPIPA-VI",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/camara-de-jundiai-vota-projeto-que-permite-parcelar-dividas-municipais-em-ate-60-vezes/",
 "auto": true
 },
 {
@@ -55179,394 +55556,6 @@
 "c": [],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/quatro-suspeitos-de-integrar-gangue-do-quebra-vidro-sao-presos-em-sp",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:20",
-"t": "Poupatempo com atendimentos cancelados? Entenda o que aconteceu com os serviços",
-"p": "Rompimento de dois cabos de fibra óptica durante uma obra na Grande São Paulo afetou os serviços estaduais e provocou instabilidade no Poupatempo; cidadãos com horários agendados terão atendimento reagendado",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/poupatempo-com-atendimentos-cancelados-entenda-o-que-aconteceu-com-os-servicos/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:08",
-"t": "Nota de Pesar – Valdir Ezzo",
-"p": "A Prefeitura de Sorocaba decreta luto oficial de um dia e manifesta profundo pesar pelo falecimento do desportista Valdir Edison de Oliveira (Valdir Ezzo), aos 68 anos, ocorrido quinta-feira (26). Nascido em Sorocaba, foi atleta profissional no Palmeiras e atuou por equipes do futebol varzeano sorocabano, como o…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/nota-de-pesar-valdir-edison-de-oliveira/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:07",
-"t": "Sua clínica tem CNPJ, mas isso não significa que o nome pertence a você",
-"p": "Ausência de registro de marca pode colocar em risco a reputação, os investimentos e o patrimônio construído por profissionais da saúde.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/colunistas/sua-clinica-tem-cnpj-mas-isso-nao-significa-que-o-nome-pertence-a-voce/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:05",
-"t": "Três praias do litoral de SP terão estacionamento pago durante todo o verão, com cobrança de até R$ 13 por vaga e fiscalização por câmeras",
-"p": "Motoristas que pretendem aproveitar a temporada de verão em Itanhaém, no litoral de São Paulo, precisarão preparar o bolso. A partir de 1º de dezembro, três praias do município contarão com estacionamento rotativo pago, com tarifa de R$ 2,60 por hora. A Zona Azul abrangerá as praias dos Pescadores, do Sonho e do…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo",
-"Itanhaém"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/tres-praias-do-litoral-de-sp-terao-estacionamento-pago-durante-todo-o-verao-com-cobranca-de-ate-r-13-por-vaga-e-fiscalizacao-por-cameras/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:05",
-"t": "Caraguatatuba oferece 223 vagas com salários de até R$4 mil; confira as funções",
-"p": "Oportunidades abrangem diferentes setores e incluem funções no comércio, hotelaria, alimentação, construção civil, transporte e serviços",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Caraguatatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/caraguatatuba/caraguatatuba-oferece-223-vagas-com-salarios-de-ate-r4-mil-confira-as-funcoes.html",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:02",
-"t": "Prefeitura de Taquarivaí sofre ataque cibernético e suspende temporariamente serviços administrativos",
-"p": "A Prefeitura de Taquarivaí (SP) informou, por meio de comunicado publicado em suas redes sociais, que foi vítima de um ataque cibernético criminoso que comprometeu os sistemas integrados de gestão pública. O caso foi divulgado nesta quinta-feira (26). Segundo a administração municipal, as autoridades competentes já…",
-"tema": "Política",
-"s": "anunciado",
-"c": [
-"Taquarivaí"
-],
-"src": "Jornal Ita News",
-"u": "https://jornalitanews.com.br/ataque-cibernetico-taquarivai/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:00",
-"t": "Inscrições para processo seletivo em Itanhaém terminam neste sábado",
-"p": "Divulgação/Prefeitura de Itanhaém As inscrições para o processo seletivo simplificado da Prefeitura de Itanhaém com 25 vagas terminam neste sábado (28).",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Itanhaém"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/inscricoes-para-processo-seletivo-em-itanhaem-terminam-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "11:00",
-"t": "Mongaguá amplia em 20% o número de alvarás para ambulantes",
-"p": "Dyego Gonçalves/Divulgação Prefeitura de Mongaguá A iniciativa tem como prioridade transformar o crescimento do turismo em oportunidades concretas para quem vive em Mongaguá.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Mongaguá"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/mongagua-amplia-em-20-o-numero-de-alvaras-para-ambulantes/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:58",
-"t": "Mogi-Bertioga tem interdição parcial em três trechos nesta sexta-feira (27)",
-"p": "Obras provocam interdições parciais em três segmentos da rodovia; tempo fica nublado em Bertioga e Mogi das Cruzes nesta manhã",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Mogi das Cruzes",
-"Bertioga"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/mogi-bertioga-tem-interdicao-parcial-em-tres-trechos-nesta-sexta-feira-27.html",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:57",
-"t": "PM de folga flagra assalto a casal, atira e fere 2 suspeitos em SP",
-"p": "Câmera de segurança filmou momento em que PM flagra assalto, intervém e atira contra suspeitos na zona sul de São Paulo",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/pm-de-folga-flagra-assalto-a-casal-atira-e-fere-2-suspeitos-em-sp",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:57",
-"t": "Chuva de 100 mm e ventos de 100 km/h: fenômeno atmosférico coloca 3 estados em alerta para temporais nesta sexta-feira",
-"p": "Uma frente fria associada a um ciclone extratropical avança pela costa brasileira e aumenta o risco de temporais nesta sexta-feira (27). O Instituto Nacional de Meteorologia (Inmet) colocou Paraná, Santa Catarina e Rio Grande do Sul sob alerta laranja para tempestades, com previsão de chuva que pode chegar a 100…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/chuva-de-100-mm-e-ventos-de-100-km-h-fenomeno-atmosferico-coloca-3-estados-em-alerta-para-temporais-nesta-sexta-feira/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:54",
-"t": "Saúde reforça importância da vacinação contra a Covid-19 em Registro",
-"p": "Imunização",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Registro"
-],
-"src": "Prefeitura de Registro",
-"u": "https://registro.sp.gov.br/saude-reforca-importancia-da-vacinacao-contra-a-covid-19-em-registro/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:48",
-"t": "Minha Casa, Minha Vida em Ribeirão Preto: veja quem foi convocado e os documentos exigidos pela Caixa",
-"p": "Prefeitura chama famílias selecionadas para o residencial Francisco Izidoro da Silva 2; entrega da documentação define quem recebe os imóveis da Faixa 1 do Minha Casa, Minha Vida",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/minha-casa-minha-vida-em-ribeirao-preto-veja-quem-foi-convocado-e-os-documentos-exigidos-pela-caixa/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:45",
-"t": "Obras no entorno de shopping no litoral de SP interditam ruas, mudam acesso ao estacionamento e alteram nove linhas de ônibus às vésperas do Natal",
-"p": "Quem pretende fazer as compras de fim de ano no Shopping Praiamar ou circular pelo bairro Aparecida, em Santos, terá de ficar atento aos novos caminhos. As obras de reurbanização da Alameda Armênio Mendes provocaram mudanças no trânsito da região, com inversão de sentido de circulação, interdições de ruas e…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/obras-no-entorno-de-shopping-no-litoral-de-sp-interditam-ruas-mudam-acesso-ao-estacionamento-e-alteram-nove-linhas-de-onibus-as-vesperas-do-natal/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:43",
-"t": "Homenagens e reconhecimento aos profissionais marcam a celebração dos 77 anos da GM de Jundiaí",
-"p": "Foto: Prefeitura de Jundiaí Cerimônia reuniu autoridades, agentes da ativa e aposentados, além de reconhecer 28 profissionais pelos serviços prestados à população.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/guarda-municipal-de-jundiai-77-anos/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:35",
-"t": "Consultório Veterinário Móvel estará na Vila Barão na próxima semana",
-"p": "O Consultório Veterinário Móvel atenderá, na próxima semana, de 30 de novembro a 4 de dezembro, das 8h30 às 14h, cães e gatos de tutores de Sorocaba no estacionamento do CEI-121 “Antonieta da Silva Gomes”, localizado na Avenida Percito de Sousa Queiroz, 890. As vagas são limitadas e as inscrições devem ser feitas…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/consultorio-veterinario-movel-estara-na-vila-barao-na-proxima-semana/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:30",
-"t": "Free flow na Anchieta e Imigrantes começa em dezembro com isenção; veja quem tem direito e como evitar multas",
-"p": "Motoristas que utilizam o Sistema Anchieta-Imigrantes terão uma regra especial de isenção durante a implantação do pedágio eletrônico free flow, que começa a operar à meia-noite da próxima segunda-feira (1º/12). Quem desceu a serra em direção à Baixada Santista entre 15 e 30 de novembro e retornar a partir do…",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/free-flow-na-anchieta-e-imigrantes-comeca-em-dezembro-com-isencao-veja-quem-tem-direito-e-como-evitar-multas/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:26",
-"t": "Homem é preso por furtar fiação elétrica de praça em Rio Preto",
-"p": "Suspeito foi localizado pela GCM queimando fios embaixo de pontilhão",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/homem-e-preso-por-furtar-fiacao-eletrica-de-praca-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:21",
-"t": "RIC Ambiental inaugura poço de 150 mil litros por hora na zona norte de Marília",
-"p": "Estrutura instalada na região da Figueirinha capta água do Aquífero Guarani e terá operação gradual.",
-"tema": "Água",
-"s": "entregue",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/ric-ambiental-inaugura-poco-de-150-mil-litros-por-hora-na-zona-norte-de-marilia/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:21",
-"t": "Prefeitura de Sorocaba entrega quadra poliesportiva do bairro Júlio de Mesquita Filho",
-"p": "Fotos: Michelle Alves/Secom A Prefeitura de Sorocaba, por meio da Secretaria de Serviços Públicos e Obras (Serpo), entregou, nesta quinta-feira (26), as obras de implantação da quadra poliesportiva do bairro Júlio de Mesquita Filho, na Zona Oeste da cidade. As melhorias foram executadas pela empresa MGT Bolina…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-entrega-quadra-poliesportiva-do-bairro-julio-de-mesquita-filho/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:20",
-"t": "Marcelo Rubens Paiva é atração da Virada Inclusiva em Santos; confira a programação",
-"p": "Evento ocorre entre sábado (28) e 5 de dezembro, com atividades esportivas, ações de saúde, encontros e apresentações culturais em diferentes locais",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/santos/marcelo-rubens-paiva-e-atracao-da-virada-inclusiva-em-santos-confira-a-programacao.html",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:20",
-"t": "Governo de SP promove Dia D de combate à dengue neste sábado com foco em vistorias residenciais",
-"p": "A Secretaria de Estado da Saúde de São Paulo (SES-SP) realiza neste sábado (28) o Dia D de prevenção e controle do mosquito Aedes aegypti, transmissor da dengue, chikungunya e Zika. A ação encerra a Semana de Intensificação das Ações de Controle do vetor, iniciada na última segunda-feira (23), e convoca os…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/governo-de-sp-promove-dia-d-de-combate-a-dengue-neste-sabado-com-foco-em-vistorias-residenciais/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:19",
-"t": "Homem é encontrado morto dentro de córrego em Poá",
-"p": "Vítima foi localizada por policiais militares por volta das 6h15, após moradores comunicarem a presença de uma pessoa na água",
-"tema": "Água",
-"s": "fato",
-"c": [
-"Poá"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/policia/homem-e-encontrado-morto-dentro-de-corrego-em-poa/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:18",
-"t": "Festival do Café reúne produtores e empreendedores neste fim de semana",
-"p": "Programação ocorre neste sábado e domingo, das 10h às 18h, com arrecadação de alimentos para o Fundo Social.",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/festival-do-cafe-reune-produtores-e-empreendedores-neste-fim-de-semana/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:10",
-"t": "Instabilidade afeta serviços do Poupatempo, Detran e delegacias nesta sexta-feira (27)",
-"p": "Diversos serviços públicos do estado de São Paulo estão indisponíveis ou funcionando de maneira instável nesta sexta-feira",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/geral/instabilidade-afeta-servicos-do-poupatempo-detran-e-delegacias-nesta-sexta-feira-27/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:10",
-"t": "APS abre consulta pública sobre mudanças em áreas do porto de Santos",
-"p": "Proposta prevê intervenções na Prainha, transferência do Terminal de Veículos (TEV) e novos investimentos na margem esquerda",
-"tema": "Investimentos",
-"s": "anunciado",
-"c": [
-"Santos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/porto/aps-abre-consulta-publica-sobre-mudancas-em-areas-do-porto-de-santos.html",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:07",
-"t": "Chuvas em Campo Limpo Paulista: Prefeitura oferece auxílio às famílias atingidas",
-"p": "Foto: Prefeitura de Campo Limpo Paulista Município registrou mais de 70 mm de chuva em 36 horas; moradores podem solicitar cestas básicas e kits de higiene e limpeza.",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campo Limpo Paulista"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/chuvas-campo-limpo-paulista/",
-"auto": true
-},
-{
-"d": "2026-11-27",
-"h": "10:02",
-"t": "Jovem desaparecido em Rio Preto é encontrado após viajar para visitar avó",
-"p": "Mãe procurou a polícia após receber mensagem do filho sobre a compra de passagem",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/jovem-desaparecido-em-rio-preto-e-encontrado-apos-viajar-para-visitar-avo/",
 "auto": true
 }
 ]

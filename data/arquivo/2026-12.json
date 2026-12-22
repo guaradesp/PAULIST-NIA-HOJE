@@ -2,6 +2,375 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-22",
+"h": "00:48",
+"t": "Defesa Civil e Fundo Social destinam mais de 15 mil litros de água e 4,2 mil itens de ajuda humanitária após as fortes chuvas",
+"p": "A Defesa Civil do Estado e o Fundo Social de São Paulo reforçaram, entre sexta-feira (18) e segunda-feira (21), as ações de ajuda humanitária às famílias afetadas pelas fortes chuvas dos últimos dias. Ao todo, foram realizados sete atendimentos em cinco localidades, sendo dois em Itaquaquecetuba e dois no Jardim…",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Itaquaquecetuba",
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-42-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "00:48",
+"t": "Governo de SP reúne secretarias e órgãos públicos para reforçar ajuda a moradores do Jardim Pantanal",
+"p": "O Governo de São Paulo está reforçando a ajuda aos moradores afetados por enchentes no bairro Jardim Pantanal, zona leste da capital. As ações foram discutidas nesta segunda-feira (21) em reunião liderada pelo governador Tarcísio de Freitas no Centro de Gerenciamento de Emergências (CGE), com representantes de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/governo-de-sp-reune-secretarias-e-orgaos-publicos-para-reforcar-ajuda-a-moradores-do-jardim-pantanal/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "23:40",
+"t": "Barco-escola, reciclagem e metas sustentáveis garantem dois selos ambientais e elevam antigo ‘Vale da Morte’ a uma das cidades mais verdes de SP",
+"p": "Cubatão conquistou, pelo segundo ano consecutivo, a certificação do Programa Município VerdeAzul (PMVA), iniciativa do Governo de São Paulo que avalia a gestão ambiental das cidades paulistas. No ciclo 2025-2026, o município alcançou 78,75 pontos e ficou na 21ª posição entre as cidades do grupo 4, formado por…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Cubatão"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/barco-escola-reciclagem-e-metas-sustentaveis-garantem-dois-selos-ambientais-e-elevam-antigo-vale-da-morte-a-uma-das-cidades-mais-verdes-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:47",
+"t": "Verão inicia sob influência do El Niño e Inmet prevê calor acima da média",
+"p": "São Paulo deve ter chuva mais intensa; prefeituras adotam estratégias para amenizar impactos",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375772/verao-inicia-sob-influencia-do-el-ni%C3%B1o-e-inmet-preve-calor-acima-da-media",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:34",
+"t": "Ônibus SP Por Todas oferece atendimento gratuito a mulheres em Ilhabela",
+"p": "Unidade móvel do Pacto Verão acolhe moradoras e turistas sem agendamento nas UBS Itaquanduba e Água Branca, nos dias 22 e 23, das 9h às 17 horas",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/ilhabela/onibus-sp-por-todas-oferece-atendimento-gratuito-a-mulheres-em-ilhabela.html",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:21",
+"t": "Lula confirma nomes de oito dos cerca de 40 ministros para novo governo e deve anunciar restante da lista até o fim da semana",
+"p": "O Presidente Luiz Inácio Lula da Silva (PT) confirmou oito ministros para o seu quarto mandato, que terá início em 5 de janeiro de 2027. Quatro desses nomes foram anunciados neste domingo (20/12), durante uma transmissão ao vivo realizada no Palácio da Alvorada e mediada pelo deputado federal André Janones…",
+"tema": "Política",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/lula-confirma-nomes-de-oito-dos-cerca-de-40-ministros-para-novo-governo-e-deve-anunciar-restante-da-lista-ate-o-fim-da-semana/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "22:20",
+"t": "Atual mandato de Lula terá mais de quatro anos após mudança na Constituição aprovada durante governo Bolsonaro e que altera regra de 1988",
+"p": "O atual mandato do presidente Luiz Inácio Lula da Silva (PT) terá duração superior a quatro anos devido a uma mudança na Constituição Federal aprovada durante o governo do ex-presidente Jair Bolsonaro (PL). A alteração modifica uma regra estabelecida em 1988 e será aplicada pela primeira vez na transição…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/atual-mandato-de-lula-tera-mais-de-quatro-anos-apos-mudanca-na-constituicao-aprovada-durante-governo-bolsonaro-e-que-altera-regra-de-1988/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "21:42",
+"t": "Com 2 mil munições e reforço na fiscalização contra som alto, GCM se prepara para chegada de 550 mil turistas ao litoral de SP",
+"p": "Com a expectativa de receber cerca de 550 mil turistas durante a temporada de verão 2027, Mongaguá, na Baixada Santista, reforçou a estrutura da Guarda Civil Municipal (GCM) com 2 mil munições e novos equipamentos destinados à fiscalização da poluição sonora, à comunicação e ao treinamento dos agentes. Entre as…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/com-2-mil-municoes-e-reforco-na-fiscalizacao-contra-som-alto-gcm-se-prepara-para-chegada-de-550-mil-turistas-ao-litoral-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "21:10",
+"t": "Saiu o resultado da Quina 7192 e Lotofácil 3860 desta segunda-feira (21): confira as dezenas sorteadas pela Caixa",
+"p": "A Caixa Econômica Federal sorteou na noite desta segunda-feira (21/12) as dezenas dos concursos 7192 da Quina, com prêmio acumulado em R$ 2,1 milhões, e 3860 da Lotofácil, que pode pagar R$ 6 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7192 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/saiu-o-resultado-da-quina-7192-e-lotofacil-3860-desta-segunda-feira-21-confira-as-dezenas-sorteadas-pela-caixa/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "21:01",
+"t": "Cidade do litoral de SP inaugura centro médico de três andares com 12 especialidades, amplia leitos e reforça atendimento com nova Central de Ambulâncias",
+"p": "Mongaguá, na Baixada Santista, inaugurou nesta segunda-feira (21) um novo Centro Médico de Especialidades. Instalado em um prédio de três andares, o espaço reúne 12 especialidades médicas e integra um conjunto de entregas na área da saúde previstas para o mesmo dia. Além do novo centro médico, a programação da…",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/cidade-do-litoral-de-sp-inaugura-centro-medico-de-tres-andares-com-12-especialidades-amplia-leitos-e-reforca-atendimento-com-nova-central-de-ambulancias/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:56",
+"t": "Saiba como a Sabesp atua na avaliação da qualidade da água que você consome",
+"p": "A água precisa atender a parâmetros definidos pelo Ministério da Saúde. Assim, a Sabesp conta com 192 especialistas, que realizam 2 milhões de ensaios por ano, avaliando características como turbidez, cor e presença de cloro, entre outros indicadores",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/sabesp-qualidade-da-agua/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:56",
+"t": "Motorista morre após passar mal em motel durante encontro em Auriflama",
+"p": "Um motorista de 45 anos morreu na noite deste sábado (19) após sofrer um mal súbito dentro de um motel em Auriflama, no interior de São Paulo. Identificado no boletim de ocorrência como Alessandro Lopes dos Santos, morador da zona rural de Sud Mennucci, ele chegou a ser atendido no local e encaminhado ao hospital […]",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Sud Mennucci",
+"Auriflama"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-morre-apos-passar-mal-em-motel-durante-encontro-em-auriflama/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:54",
+"t": "Tarcísio anuncia plano emergencial e obras de longo prazo para conter enchentes no Estado",
+"p": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), divulgou um conjunto de medidas emergenciais e estruturais para combater os alagamentos históricos que atingem o estado, com foco na Grande São Paulo. Definido após uma reunião técnica realizada neste domingo (20) no Centro de Gerenciamento de…",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/tarcisio-anuncia-plano-emergencial-e-obras-de-longo-prazo-para-conter-enchentes-no-estado/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:48",
+"t": "Calor e umidade favorecem pancadas de chuva e temporais isolados nesta terça-feira",
+"p": "A combinação entre o calor intenso e o fluxo contínuo de umidade vinda da Região Amazônica deve provocar áreas de instabilidade em praticamente todo o território paulista nesta terça-feira (22). De acordo com informações divulgadas pela Agência SP, o dia será marcado por períodos de sol entre nuvens e forte…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/calor-e-umidade-favorecem-pancadas-de-chuva-e-temporais-isolados-nesta-terca-feira/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:40",
+"t": "Ouvidor da Polícia cobra acionamento automático de câmeras corporais em todas as ocorrências",
+"p": "A Ouvidoria da Polícia do Estado de São Paulo criticou o atual modelo de funcionamento das câmeras operacionais portáteis (COP) utilizadas pelos policiais militares, apontando que a dependência de ativação pelo Centro de Operações da Polícia Militar (Copom) ou pelo próprio agente faz com que diversos episódios…",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-corporais-em-todas-as-ocorrencias/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:19",
+"t": "Ensinar é traduzir o mundo, mesmo quando ele não cabe no papel",
+"p": "Alberto Martins Cesário, professor e escritor O menino levantou a mão no meio da explicação, olhou para o quadro e perguntou quem tinha inventado o mundo desse jeito… A pergunta não estava no planejamento, aliás, poucas coisas que realmente importam na escola costumam estar. Parei por alguns segundos, percebi que a…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/ensinar-e-traduzir-o-mundo-mesmo-quando-ele-nao-cabe-no-papel/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:17",
+"t": "Grande ABC recebe 56 frascos da vacina contra mpox",
+"p": "Imunizantes foram destinados ao Grupo de Vigilância Epidemiológica de Santo André, responsável pelas sete cidades",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375757/grande-abc-recebe-56-frascos-da-vacina-contra-mpox",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:05",
+"t": "Verão começa nesta segunda-feira e Votuporanga pode registrar até 40°C durante a semana",
+"p": "Nova estação tem início às 17h50, com o dia mais longo do ano; previsão apresentada para o município indica temperaturas elevadas e possibilidade de pancadas de chuva durante a semana. O verão 2026/2027 começa oficialmente nesta segunda-feira (21.dez), às 17h50, pelo horário de Brasília, trazendo a expectativa de…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/verao-comeca-nesta-segunda-feira-e-votuporanga-pode-registrar-ate-40c-durante-a-semana/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:03",
+"t": "PM prende três suspeitos de tentativas de roubo em Votuporanga e Tanabi",
+"p": "Policiais recuperaram veículo furtado em Barueri, apreenderam simulacro de arma de fogo e diversos objetos; quarto suspeito conseguiu fugir. Uma grande mobilização da Polícia Militar terminou com três homens presos em flagrante, um veículo furtado recuperado e um simulacro de arma de fogo apreendido, na tarde de…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga",
+"Barueri",
+"Tanabi"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/pm-prende-tres-suspeitos-de-tentativas-de-roubo-em-votuporanga-e-tanabi/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:01",
+"t": "Ribeirão Pires avança com mapeamento aéreo para modernizar a gestão territorial",
+"p": "Levantamento prevê atualização de dados dos imóveis e mapeamento de 479 quilômetros de vias para modernizar serviços municipais",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Ribeirão Pires"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375755/ribeirao-pires-avanca-com-mapeamento-aereo-para-modernizar-a-gestao-territorial-",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:01",
+"t": "Dívida de R$ 48 milhões e reforma da Previdência: impasse fica para 2027",
+"p": "Prefeitura retira projeto da pauta da Câmara e prevê reapresentação em janeiro. Executivo afirma que mudanças na legislação são necessárias para manter condições especiais de parcelamento que reduziriam o débito para R$ 21 milhões. Jorge Honorio jorgehonoriojornalista@gmail.com A Prefeitura de Votuporanga anunciou,…",
+"tema": "Contas públicas",
+"s": "anunciado",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/divida-de-r-48-milhoes-e-reforma-da-previdencia-impasse-fica-para-2027/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:00",
+"t": "Briosa contrata goleiro do Santos e anuncia mais dois reforços para a A2",
+"p": "João Jardim/Agência Briosa Entre as novidades está o goleiro João Fernandes, de 22 anos, que chega por empréstimo do Santos.",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/esporte/briosa-contrata-goleiro-do-santos-e-anuncia-mais-dois-reforcos-para-a-a2/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:00",
+"t": "Transformador do datacenter pega fogo e prédio da Prefeitura de Santos é evacuado",
+"p": "Reprodução Falha atingiu estrutura onde ficam armazenados arquivos das pastas de rede e parte dos sistemas utilizados pela administração municipal.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/transformador-do-datacenter-pega-fogo-e-predio-da-prefeitura-de-santos-e-evacuado/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "20:00",
+"t": "Verão começa com 56 praias impróprias para banhistas no litoral paulista",
+"p": "Renato Cobel/Prefeitura de Praia Grande A temporada de verão 2026/27 começou nesta segunda-feira (21) com 56 praias do litoral de São Paulo impróprias para banho.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Praia Grande",
+"São Paulo"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/verao-comeca-com-56-praias-improprias-para-banhistas-no-litoral-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "19:54",
+"t": "Discussão por dívida de drogas termina com tiro e prisão em Valentim Gentil",
+"p": "Polícia Militar apreendeu arma com numeração suprimida, munições, 18 porções de substância semelhante à cocaína e R$ 1 mil. Um homem foi preso em flagrante pela Polícia Militar suspeito de balear outro durante uma discussão motivada por uma suposta dívida relacionada ao tráfico de drogas, em Valentim Gentil/SP. A…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Valentim Gentil"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/discussao-por-divida-de-drogas-termina-com-tiro-e-prisao-em-valentim-gentil/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "19:45",
+"t": "Santa Casa de Votuporanga recebe visita do Conselho Municipal de Saúde",
+"p": "Encontro permitiu aos conselheiros conhecer a estrutura hospitalar, acompanhar a aplicação dos recursos públicos e esclarecer dúvidas sobre os serviços prestados pela instituição. A Santa Casa de Votuporanga recebeu, na manhã da última sexta-feira (18.dez), integrantes do Conselho Municipal de Saúde para uma visita…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/santa-casa-de-votuporanga-recebe-visita-do-conselho-municipal-de-saude/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "19:39",
+"t": "Motorista é flagrado descartando entulho irregularmente em Votuporanga",
+"p": "Homem foi surpreendido pela Polícia Ambiental despejando galhos e restos de construção em estrada rural; infração pode resultar em multa superior a R$ 9 mil. Um motorista foi flagrado pela Polícia Militar Ambiental realizando o descarte irregular de resíduos sólidos em uma estrada rural localizada nos fundos do…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/motorista-e-flagrado-descartando-entulho-irregularmente-em-votuporanga/",
+"auto": true
+},
+{
 "d": "2026-12-21",
 "h": "19:34",
 "t": "Linha 6-Laranja terá operação assistida suspensa a partir de quinta (24)",
@@ -635,6 +1004,20 @@
 ],
 "src": "Tribuna de Jundiaí",
 "u": "https://tribunadejundiai.com.br/politica/camara-jundiai-sessao-extraordinaria-natal-parcelamento-impostos-ppipa/",
+"auto": true
+},
+{
+"d": "2026-12-21",
+"h": "16:49",
+"t": "Câmara de Jundiaí vota projeto que permite parcelar dívidas municipais em até 60 vezes",
+"p": "Foto: Reprodução/YouTube Câmara Municipal de Jundiaí Encontro está marcado para terça-feira (22), às 9h, e deve analisar propostas que permitem parcelar débitos municipais em até 60 vezes e prorrogam o prazo de adesão ao PPIPA-VI",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/camara-de-jundiai-vota-projeto-que-permite-parcelar-dividas-municipais-em-ate-60-vezes/",
 "auto": true
 },
 {
