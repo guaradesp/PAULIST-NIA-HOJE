@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-22T21:28:02-03:00",
-"novos_nesta_coleta": 62,
+"atualizado": "2026-12-23T04:13:08-03:00",
+"novos_nesta_coleta": 9,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -50,6 +50,108 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-23",
+"h": "02:40",
+"t": "PCC: motel suspeito de lavar dinheiro do tráfico movimentou R$ 30 milhões",
+"p": "Polícia Civil aponta empresário como dono oculto de estabelecimentos em nome de terceiros; motel de São Vicente registrou R$ 29,8 milhões",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pcc-motel-suspeito-de-lavar-dinheiro-do-trafico-movimentou-r-30-milhoes",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "02:33",
+"t": "Mozart, treinador do Mirassol, sofre acidente de carro no Paraná",
+"p": "O técnico do Mirassol, Mozart, sofreu um acidente de trânsito nesta terça-feira (22) enquanto viajava acompanhado da esposa e de uma funcionária na BR-277, rodovia que liga Curitiba ao litoral do Paraná. A colisão ocorreu na altura do quilômetro 35, em Morretes, cidade para onde o treinador seguia para passar as…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Mirassol"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mozart-treinador-do-mirassol-sofre-acidente-de-carro-no-parana/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "02:30",
+"t": "Cantareira tem melhor primavera no século e começa verão em alta com chuva",
+"p": "Sistema Cantareira ganhou 330 bilhões de litros em 3 meses, desde o fim de setembro, e começa verão com água entrando em dobro nas represas",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/cantareira-tem-melhor-primavera-no-seculo-e-comeca-verao-em-alta-com-chuva",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "01:05",
+"t": "Rodovias estaduais de SP devem receber mais de 105 milhões de veículos durante as festas de Natal e Ano Novo",
+"p": "As rodovias estaduais paulistas devem receber aproximadamente 105,6 milhões de veículos durante os feriados de Natal e Ano Novo. Para garantir a segurança dos usuários e a fluidez do trânsito, o Governo de São Paulo realiza operações especiais nas rodovias administradas pelo DER-SP e nas concedidas, com reforço das…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "23:05",
+"t": "Mozart, treinador do Mirassol, sofre acidente de carro no Paraná",
+"p": "O técnico do Mirassol, Mozart, sofreu um acidente de trânsito nesta terça-feira (22) enquanto viajava acompanhado da esposa e de uma funcionária na BR-277, rodovia que liga Curitiba ao litoral do Paraná. A colisão ocorreu na altura do quilômetro 35, em Morretes, cidade para onde o treinador seguia para passar as…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Mirassol"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mozart-treinador-do-mirassol-sofre-acidente-de-carro-no-parana/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "22:39",
+"t": "Em meio a calor recorde, chuva causa alagamentos, queda de árvores e apagão",
+"p": "Segundo o Centro de Gerenciamento de Emergências Climáticas da capital, foram registrados 19 pontos de alagamento na cidade nesta terça",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/em-meio-a-calor-recorde-chuva-causa-alagamentos-queda-de-arvores-e-apagao",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "22:15",
+"t": "Com régua, calculadora e uma fórmula simples, matemáticos ensinam a embrulhar presentes de Natal gastando menos papel e fita adesiva",
+"p": "Escolher o presente ideal já dá bastante trabalho, mas a etapa de embrulhar costuma testar a paciência de muita gente nesta época de festas. Mesmo com tesoura, fita adesiva e rolos de papel colorido sobre a mesa, o pacote frequentemente termina cheio de dobras tortas e remendos improvisados. Diante dessa…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/com-regua-calculadora-e-uma-formula-simples-matematicos-ensinam-a-embrulhar-presentes/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "21:12",
+"t": "Estado não tem prazo para desassoreamento do Rio Tamanduateí",
+"p": "SP Águas afirma que edital ainda não foi publicado e condiciona previsão de início das obras à conclusão da licitação",
+"tema": "Investimentos",
+"s": "obra",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375961/estado-nao-tem-prazo-para-desassoreamento-do-rio-tamanduatei-",
+"auto": true
+},
 {
 "d": "2026-12-22",
 "h": "21:05",
@@ -188,6 +290,20 @@
 ],
 "src": "Diário de Votuporanga",
 "u": "https://diariodevotuporanga.com.br/prefeitura-recupera-ponte-entre-votuporanga-e-parisi-apos-fortes-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "20:29",
+"t": "Árvore de grande porte destrói mecânica de São Bernardo",
+"p": "Dono do estacionamento estima prejuízo de R$ 350 mil após chuvas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375959/arvore-de-grande-porte-destroi-mecanica-de-sao-bernardo",
 "auto": true
 },
 {
@@ -55549,133 +55665,6 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/obras-de-drenagem-do-anel-viario-comecam-na-segunda-feira-e-interditam-trecho-em-fernandopolis/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:03",
-"t": "Cerimônia reúne autoridades e ex-dirigentes para celebrar os 50 anos da Unifef",
-"p": "A comunidade acadêmica, autoridades locais, ex-alunos e moradores acompanharam, na manhã desta sexta-feira (27), a cerimônia em comemoração aos 50 anos da criação da Fundação Educacional de Fernandópolis (FEF), instituída em novembro de 1976 pela Lei nº 462, durante a gestão do então prefeito Antenor Ferrari,…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/cerimonia-reune-autoridades-e-ex-dirigentes-para-celebrar-os-50-anos-da-unifef/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:02",
-"t": "Entidades assistenciais de Fernandópolis promovem bazar e almoço solidário neste fim de semana",
-"p": "Moradores de Fernandópolis (SP) poderão participar de duas ações beneficentes organizadas por entidades assistenciais do município neste fim de semana. A programação começa neste sábado (28) com o Bazar Solidário da Associação de Pais e Amigos dos Deficientes Auditivos de Fernandópolis (APADAF) e prossegue no…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/entidades-assistenciais-de-fernandopolis-promovem-bazar-e-almoco-solidario-neste-fim-de-semana/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:02",
-"t": "Alunos da Escola Coronel transformam vivências em livro e levam Fernandópolis à fase regional",
-"p": "Estudantes do 5º ano da Escola Municipal de Ensino Fundamental (EMEF) Coronel Francisco Arnaldo da Silva transformaram suas próprias histórias em um livro de autobiografias e levaram Fernandópolis a uma etapa regional realizada em Araçatuba, após conquistarem o primeiro lugar na fase municipal do projeto Alfabetiza…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis",
-"Araçatuba"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/alunos-da-escola-coronel-transformam-vivencias-em-livro-e-levam-fernandopolis-a-fase-regional/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:02",
-"t": "Prefeitura alerta para cuidados nas estradas rurais de Fernandópolis durante as chuvas",
-"p": "A Secretaria Municipal de Agricultura de Fernandópolis (SP) emitiu alerta para motoristas, produtores rurais e moradores da zona rural sobre os cuidados necessários ao circular pelas estradas do município com a intensificação das chuvas. De acordo com a pasta, a alta umidade do solo somada ao tráfego de veículos…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-alerta-para-cuidados-nas-estradas-rurais-de-fernandopolis-durante-as-chuvas/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:02",
-"t": "Mais duas escolas municipais de Fernandópolis passam a ter salas 100% climatizadas",
-"p": "A Prefeitura de Fernandópolis (SP) concluiu a instalação de novos aparelhos de ar-condicionado em mais duas unidades da rede municipal de ensino, que agora contam com 100% das salas de aula climatizadas. A medida dá sequência ao cronograma da administração municipal de levar conforto térmico a todas as escolas da…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/mais-duas-escolas-municipais-de-fernandopolis-passam-a-ter-salas-100-climatizadas/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:01",
-"t": "Prefeitura de São João das Duas Pontes realiza obras de revitalização e manutenção no Cemitério Municipal",
-"p": "A Prefeitura de São João das Duas Pontes (SP), por meio da Secretaria Municipal de Obras, executou uma série de serviços de conservação, limpeza e revitalização no Cemitério Municipal com o objetivo de aprimorar a estrutura e a organização do espaço. As intervenções contemplaram melhorias nas áreas de circulação…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São João das Duas Pontes"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prefeitura-de-sao-joao-das-duas-pontes-realiza-obras-de-revitalizacao-e-manutencao-no-cemiterio-municipal/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:01",
-"t": "Profissionais da Educação de São João das Duas Pontes recebem capacitação em primeiros socorros",
-"p": "Profissionais da rede municipal de ensino de São João das Duas Pontes (SP) participaram, no dia 16 de novembro, de uma capacitação em primeiros socorros voltada ao cumprimento da Lei Lucas (Lei Federal nº 13.722/2018). As atividades ocorreram na Escola Municipal de Ensino Fundamental (EMEF) Manoel Joaquim Santana e…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"São João das Duas Pontes"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/profissionais-da-educacao-de-sao-joao-das-duas-pontes-recebem-capacitacao-em-primeiros-socorros/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:01",
-"t": "Mira Estrela recebe finais de vôlei da Liga de Base 017 neste sábado",
-"p": "A Quadra Poliesportiva de Mira Estrela (SP) será palco neste sábado, 28 de novembro, das partidas finais de voleibol da Liga de Base 017, com programação esportiva a partir das 8h. O evento reúne equipes masculinas da categoria Sub-18 e times femininos da categoria Sub-16 de municípios da região, contando com o…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Mira Estrela"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/mira-estrela-recebe-finais-de-volei-da-liga-de-base-017-neste-sabado/",
-"auto": true
-},
-{
-"d": "2026-11-28",
-"h": "06:00",
-"t": "Tabuleiro político de São Vicente começa a ficar mais nítido",
-"p": "Aos poucos o céu eleitoral em São Vicente vai desanuviando e começam a aparecer os nomes mais prováveis para disputar a sucessão do prefeito Kayo Amado (Podemos). O atual ocupante do cargo não esconde que o seu secretário de Governo, Mário Tito, está no radar. No campo mais à direita, os deputados do PL Matheus […]",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Vicente"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/politica/tabuleiro-politico-de-sao-vicente-comeca-a-ficar-mais-nitido/",
 "auto": true
 }
 ]

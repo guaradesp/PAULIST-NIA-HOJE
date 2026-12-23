@@ -2,6 +2,108 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-23",
+"h": "02:40",
+"t": "PCC: motel suspeito de lavar dinheiro do tráfico movimentou R$ 30 milhões",
+"p": "Polícia Civil aponta empresário como dono oculto de estabelecimentos em nome de terceiros; motel de São Vicente registrou R$ 29,8 milhões",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pcc-motel-suspeito-de-lavar-dinheiro-do-trafico-movimentou-r-30-milhoes",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "02:33",
+"t": "Mozart, treinador do Mirassol, sofre acidente de carro no Paraná",
+"p": "O técnico do Mirassol, Mozart, sofreu um acidente de trânsito nesta terça-feira (22) enquanto viajava acompanhado da esposa e de uma funcionária na BR-277, rodovia que liga Curitiba ao litoral do Paraná. A colisão ocorreu na altura do quilômetro 35, em Morretes, cidade para onde o treinador seguia para passar as…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Mirassol"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mozart-treinador-do-mirassol-sofre-acidente-de-carro-no-parana/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "02:30",
+"t": "Cantareira tem melhor primavera no século e começa verão em alta com chuva",
+"p": "Sistema Cantareira ganhou 330 bilhões de litros em 3 meses, desde o fim de setembro, e começa verão com água entrando em dobro nas represas",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/cantareira-tem-melhor-primavera-no-seculo-e-comeca-verao-em-alta-com-chuva",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "01:05",
+"t": "Rodovias estaduais de SP devem receber mais de 105 milhões de veículos durante as festas de Natal e Ano Novo",
+"p": "As rodovias estaduais paulistas devem receber aproximadamente 105,6 milhões de veículos durante os feriados de Natal e Ano Novo. Para garantir a segurança dos usuários e a fluidez do trânsito, o Governo de São Paulo realiza operações especiais nas rodovias administradas pelo DER-SP e nas concedidas, com reforço das…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "23:05",
+"t": "Mozart, treinador do Mirassol, sofre acidente de carro no Paraná",
+"p": "O técnico do Mirassol, Mozart, sofreu um acidente de trânsito nesta terça-feira (22) enquanto viajava acompanhado da esposa e de uma funcionária na BR-277, rodovia que liga Curitiba ao litoral do Paraná. A colisão ocorreu na altura do quilômetro 35, em Morretes, cidade para onde o treinador seguia para passar as…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Mirassol"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mozart-treinador-do-mirassol-sofre-acidente-de-carro-no-parana/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "22:39",
+"t": "Em meio a calor recorde, chuva causa alagamentos, queda de árvores e apagão",
+"p": "Segundo o Centro de Gerenciamento de Emergências Climáticas da capital, foram registrados 19 pontos de alagamento na cidade nesta terça",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/em-meio-a-calor-recorde-chuva-causa-alagamentos-queda-de-arvores-e-apagao",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "22:15",
+"t": "Com régua, calculadora e uma fórmula simples, matemáticos ensinam a embrulhar presentes de Natal gastando menos papel e fita adesiva",
+"p": "Escolher o presente ideal já dá bastante trabalho, mas a etapa de embrulhar costuma testar a paciência de muita gente nesta época de festas. Mesmo com tesoura, fita adesiva e rolos de papel colorido sobre a mesa, o pacote frequentemente termina cheio de dobras tortas e remendos improvisados. Diante dessa…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/com-regua-calculadora-e-uma-formula-simples-matematicos-ensinam-a-embrulhar-presentes/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "21:12",
+"t": "Estado não tem prazo para desassoreamento do Rio Tamanduateí",
+"p": "SP Águas afirma que edital ainda não foi publicado e condiciona previsão de início das obras à conclusão da licitação",
+"tema": "Investimentos",
+"s": "obra",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375961/estado-nao-tem-prazo-para-desassoreamento-do-rio-tamanduatei-",
+"auto": true
+},
+{
 "d": "2026-12-22",
 "h": "21:05",
 "t": "Saiu o resultado da Quina 7193 e Lotofácil 3861 desta terça-feira (22): confira as dezenas sorteadas pela Caixa",
@@ -139,6 +241,20 @@
 ],
 "src": "Diário de Votuporanga",
 "u": "https://diariodevotuporanga.com.br/prefeitura-recupera-ponte-entre-votuporanga-e-parisi-apos-fortes-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-22",
+"h": "20:29",
+"t": "Árvore de grande porte destrói mecânica de São Bernardo",
+"p": "Dono do estacionamento estima prejuízo de R$ 350 mil após chuvas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4375959/arvore-de-grande-porte-destroi-mecanica-de-sao-bernardo",
 "auto": true
 },
 {
