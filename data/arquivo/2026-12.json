@@ -3,6 +3,915 @@
 "itens": [
 {
 "d": "2026-12-23",
+"h": "11:39",
+"t": "Prefeitura retoma licitação milionária para obras no canal Assad Haddad",
+"p": "Orçada originalmente em R$ 41,9 milhões, concorrência foi remarcada para março de 2027.",
+"tema": "Investimentos",
+"s": "obra",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-retoma-licitacao-milionaria-para-obras-no-canal-assad-haddad/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:35",
+"t": "Fim de ano no litoral paulista exige atenção para taxas de entrada em praias como Ubatuba, Ilhabela e Guarujá",
+"p": "Quem pretende passar as festas de fim de ano no litoral de São Paulo precisa ficar atento aos custos extras da viagem. Além dos pedágios nas rodovias, algumas cidades cobram taxas ambientais ou exigem autorizações pagas para a entrada de determinados veículos, principalmente durante a alta temporada. Ubatuba e…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo",
+"Ilhabela",
+"Guarujá",
+"Ubatuba"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/turismo/fim-de-ano-no-litoral-paulista-exige-atencao-para-taxas-de-entrada-em-praias-como-ubatuba-ilhabela-e-guaruja/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:31",
+"t": "Motorista passa mal ao volante e carro capota quatro vezes na Rodovia Percy Waldir Semeghini",
+"p": "Uma motorista de 59 anos viveu momentos de tensão na manhã desta terça-feira (22) após perder o controle da direção e o carro que conduzia capotar quatro vezes na Rodovia Percy Waldir Semeghini, na altura do quilômetro 575, em Fernandópolis. O acidente foi registrado por volta das 11h50 e deixou o automóvel…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motorista-passa-mal-ao-volante-e-carro-capota-quatro-vezes-na-rodovia-percy-waldir-semeghini/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:27",
+"t": "Polícia Militar prende suspeito de furto em flagrante após perseguição por telhados em Jales",
+"p": "A Polícia Militar prendeu um homem em flagrante pelo crime de furto na tarde desta terça-feira (22), em Jales. A ocorrência teve início quando equipes foram acionadas para averiguar uma denúncia de atitude suspeita e encontraram o indivíduo sobre o telhado de uma casa. Ele já era apontado como o responsável por um…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jales"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-militar-prende-suspeito-de-furto-em-flagrante-apos-perseguicao-por-telhados-em-jales/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:20",
+"t": "Prefeitura de Fernandópolis inicia recesso de fim de ano nesta quinta-feira; confira o que abre e fecha",
+"p": "A Prefeitura de Fernandópolis inicia nesta quinta-feira (24) o recesso de fim de ano nas repartições públicas municipais, com suspensão do expediente administrativo até o dia 3 de janeiro de 2027. A retomada normal do atendimento ao público acontece na segunda-feira, dia 4 de janeiro, das 8h às 17h, seguindo o…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prefeitura-de-fernandopolis-inicia-recesso-de-fim-de-ano-nesta-quinta-feira-confira-o-que-abre-e-fecha/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:18",
+"t": "Prefeitura de Fernandópolis entrega cerca de 110 latas de suplementos alimentares à AVCC",
+"p": "A Prefeitura de Fernandópolis realizou, nesta quarta-feira (23), a entrega de aproximadamente 110 latas de suplementos alimentares à Associação de Voluntários no Combate ao Câncer (AVCC). Os produtos serão utilizados na complementação nutricional e no suporte ao tratamento de 21 pacientes oncológicos atendidos pela…",
+"tema": "Política",
+"s": "entregue",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/prefeitura-de-fernandopolis-entrega-cerca-de-110-latas-de-suplementos-alimentares-a-avcc/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:17",
+"t": "Com repertório de clássicos e irreverência, Os Originais do Samba embalam segunda noite de shows nacionais do Fernatal",
+"p": "Sob uma noite de calor típico de verão, com sensação térmica acima dos 30°C, o público de Fernandópolis acompanhou a apresentação de Os Originais do Samba na penúltima noite de atrações nacionais do Fernatal. O show deu sequência à programação aberta na segunda-feira por Sergio Britto, integrante dos Titãs, e que…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/com-repertorio-de-classicos-e-irreverencia-os-originais-do-samba-embalam-segunda-noite-de-shows-nacionais-do-fernatal/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:15",
+"t": "Fortaleza da Barra Grande recebe o Verão no Museu 2027 com oficinas e caminhadas gratuitas a partir de janeiro",
+"p": "O Museu Histórico Fortaleza da Barra Grande, em Guarujá, vai promover mais uma edição do “Verão no Museu”, com uma programação dedicada à reflexão sobre memória, patrimônio histórico e a relação da comunidade com o território. Com realização da Prefeitura de Guarujá, por meio da Secretaria Municipal de Cultura…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/fortaleza-da-barra-grande-recebe-o-verao-no-museu-2027-com-oficinas-e-caminhadas-gratuitas-a-partir-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:15",
+"t": "Crianças de Guarani d’Oeste terão atendimento especializado na nova Clínica SuperAção da Apae de Fernandópolis",
+"p": "A Prefeitura de Guarani d’Oeste, por meio da Secretaria Municipal de Saúde, acompanhou a inauguração da Clínica SuperAção, nova unidade especializada da Associação de Pais e Amigos dos Excepcionais (Apae) de Fernandópolis. O município esteve representado no evento pela coordenadora municipal de Saúde, Gislene…",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Guarani d'Oeste",
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/criancas-de-guarani-doeste-terao-atendimento-especializado-na-nova-clinica-superacao-da-apae-de-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:14",
+"t": "Alunos da Educação Infantil de São João das Duas Pontes celebram formatura com sessão de cinema no Cine Jales",
+"p": "Estudantes das 2ª etapas da Educação Infantil participaram de um passeio especial de formatura no Cine Jales, no último dia 16 de dezembro, para assistir à animação Shrek em um momento de lazer e confraternização. A atividade foi organizada para marcar o encerramento do ciclo escolar das crianças fora do ambiente…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São João das Duas Pontes",
+"Jales"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/alunos-da-educacao-infantil-de-sao-joao-das-duas-pontes-celebram-formatura-com-sessao-de-cinema-no-cine-jales/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:14",
+"t": "GCM detém motociclista por tráfico de drogas e tentativa de homicídio na Zona Norte",
+"p": "A Guarda Civil Municipal (GCM) de Sorocaba prendeu um motociclista, por tráfico de drogas e tentativa de homicídio, após acompanhamento policial que teve início no município de Iperó e terminou na Avenida Betânia, na Zona Norte de Sorocaba, na noite de terça-feira (22). O acusado, flagrado com 197 porções de…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Sorocaba",
+"Iperó"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/gcm-detem-motociclista-por-trafico-de-drogas-e-tentativa-de-homicidio-na-zona-norte/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:12",
+"t": "Motociclista é rendido por dupla armada durante assalto",
+"p": "Câmera de segurança registrou o momento em que dois homens assaltaram motociclista no Jardim Nova Veneza, em Sumaré",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Sumaré"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/motociclista-e-rendido-por-dupla-armada-durante-assalto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:12",
+"t": "Estudante de São João das Duas Pontes conquista bolsa integral de estudos na Unifef",
+"p": "A estudante Ana Lívia, aluna da Escola Estadual José Brandini, de São João das Duas Pontes, conquistou uma bolsa de estudos integral, com cobertura de 100%, para ingressar no Ensino Superior pelo Centro Universitário de Fernandópolis (Unifef). A conquista foi celebrada pela Prefeitura Municipal e integra as ações…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São João das Duas Pontes",
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/estudante-de-sao-joao-das-duas-pontes-conquista-bolsa-integral-de-estudos-na-unifef/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:09",
+"t": "Saúde cria Centro de Operações para enfrentar avanço de doenças respiratórias",
+"p": "Medida reúne 11 representantes da Saúde em meio ao crescimento dos casos de Covid-19 no município.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/saude-cria-centro-de-operacoes-para-enfrentar-avanco-de-doencas-respiratorias/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:01",
+"t": "Ainda dá tempo: 7 coisas que você pode fazer antes da virada para não começar 2027 no vermelho",
+"p": "Foto: Canva Antes de gastar com as últimas compras do ano, confira como organizar o orçamento para enfrentar as despesas de janeiro.",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/o-quie-fazer-antes-da-virada-para-nao-comecar-2027-no-vermelho/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:00",
+"t": "INSS tem R$ 2,8 bilhões liberados para aposentados e pensionistas; mais de 187 mil segurados podem receber atrasados",
+"p": "Mais de 187 mil aposentados, pensionistas e outros segurados do Instituto Nacional do Seguro Social (INSS) estão entre os beneficiários de um novo lote de pagamentos de atrasados liberado pela Justiça Federal. O Conselho da Justiça Federal (CJF) autorizou a transferência de aproximadamente R$ 2,8 bilhões para…",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/inss-tem-r-28-bilhoes-liberados-para-aposentados-e-pensionistas-mais-de-187-mil-segurados-podem-receber-atrasados/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "11:00",
+"t": "Aquário de Santos abre inscrições para 500 vagas em atividades gratuitas de férias",
+"p": "Divulgação Programação de janeiro terá 14 atividades sobre vida marinha, conservação dos oceanos e experiências científicas.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/aquario-de-santos-abre-inscricoes-para-500-vagas-em-atividades-gratuitas-de-ferias/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:52",
+"t": "Anderson Pomini, presidente da APS e novo ministro de Lula, terá pela frente projetos de R$ 160 bilhões e megaterminal de R$ 6,45 bilhões no litoral de SP",
+"p": "Escolhido para comandar o Ministério de Portos e Aeroportos no próximo governo do presidente Luiz Inácio Lula da Silva (PT), Anderson Pomini, atual presidente da Autoridade Portuária de Santos (APS), terá pela frente uma carteira de projetos que prevê cerca de R$ 160 bilhões em investimentos entre 2027 e 2030.…",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/politica/anderson-pomini-presidente-da-aps-e-novo-ministro-de-lula-tera-pela-frente-projetos-de-r-160-bilhoes-e-megaterminal-de-r-645-bilhoes-no-litoral-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:49",
+"t": "Piscina de prédio em obras no litoral desaba e imagens chamam atenção",
+"p": "Segundo Corpo de Bombeiros, desabamento da piscina não deixou vítimas; prédio estava em obras e ainda não tinha moradores",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/piscina-de-predio-em-obras-no-litoral-desaba-e-imagens-chamam-atencao",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:43",
+"t": "Polícia investiga advogado que gravou vídeo incitando assassinato de Lula",
+"p": "Matheus Diniz Sathler Garcia publicou nas redes sociais vídeo incentivando que seguidores usem armas para matar Lula e petistas",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-investiga-advogado-que-gravou-video-incentivando-morte-de-lula",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:34",
+"t": "Consultório Veterinário Móvel fará atendimentos no Jardim Vera Cruz na próxima semana",
+"p": "Na próxima semana, de 28 a 30 de dezembro, das 8h30 às 14h, o Consultório Veterinário Móvel realizará atendimentos de cães e gatos de tutores de Sorocaba na UBS Márcia Mendes, localizada na Rua José Augusto Rabello Júnior, 91, no Jardim Vera Cruz. As vagas são limitadas e as inscrições devem ser feitas pelo link: […]",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/consultorio-veterinario-movel-fara-atendimentos-no-jardim-vera-cruz-na-proxima-semana/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:32",
+"t": "Pedestre quase é atingido por carros após batida em cruzamento",
+"p": "Acidente foi registrado por câmera de segurança; pedestre quase foi atingido pelos veículos após a colisão no cruzamento",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/pedestre-quase-e-atingido-por-carros-apos-batida-em-cruzamento/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:30",
+"t": "Trânsito de verão na BR-101 pode obrigar concessionárias a liberar cancelas e deixar motoristas passarem sem pagar pedágio em SC",
+"p": "Quem pretende viajar para as praias de Santa Catarina durante as festas de fim de ano pode encontrar um benefício inesperado em meio ao congestionamento: a possibilidade de passar pelo pedágio sem pagar a tarifa. Na BR-101 catarinense, as concessionárias responsáveis pelos trechos precisam liberar as cancelas…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/transito-de-verao-na-br-101-pode-obrigar-concessionarias-a-liberar-cancelas-e-deixar-motoristas-passarem-sem-pagar-pedagio-em-sc/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:30",
+"t": "CPTM inicia obras na estação Santo André após um mês de interdições",
+"p": "Operários atuam na desmontagem da antiga estrutura da plataforma 1 que foi fechada aos passageiros",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376011/cptm-inicia-obras-na-estacao-santo-andre-apos-um-mes-de-interdicoes",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:28",
+"t": "Jovem de 20 anos é morto com tiro na cabeça em frente a bar em Rio Preto",
+"p": "Perícia da Polícia Civil identificou vestígios de três disparos",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/jovem-de-20-anos-e-morto-com-tiro-na-cabeca-em-frente-a-bar-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:27",
+"t": "Tarcísio contesta TSE e defende Dallagnol no X: 'não existe razão para tirar dele esse mandato'",
+"p": "",
+"tema": "Eleições",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376012/tarcisio-contesta-tse-e-defende-dallagnol-no-x-nao-existe-razao-para-tirar-dele-esse-mandato-",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:25",
+"t": "Ambientalistas veem retrocesso em plano de Tarcísio para bombear água do Tietê para o Pinheiros",
+"p": "Douglas Gomes Ambientalistas afirmam haver retrocesso na decisão do governador de São Paulo, Tarcísio de Freitas (Republicanos)",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Tietê"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/geral/ambientalistas-veem-retrocesso-em-plano-de-tarcisio-para-bombear-agua-do-tiete-para-o-pinheiros/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:18",
+"t": "Furto de joias em condomínio de alto padrão intriga moradora de Marília",
+"p": "Caso será investigado pela Polícia Civil de Marília Entre as peças que desapareceram estão anéis com pérola, diamante, esmeralda e pulseira com detalhes em rubis.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/furto-de-joias-em-condominio-de-alto-padrao-intriga-moradora-de-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:10",
+"t": "Natal de calor intenso: onda de calor abre verão que deve ser mais quente e chuvoso em Jundiaí",
+"p": "Foto: Prefeitura de Jundiaí O verão em Jundiaí deve ter calor intenso e chuvas sob influência do El Niño. Defesa Civil alerta para onda de calor durante o Natal.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/natal-de-calor-intenso-onda-de-calor-abre-verao-que-deve-ser-mais-quente-e-chuvoso-em-jundiai/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "10:09",
+"t": "Guia de Natal: o que aproveitar na programação final do Riopreto Shopping",
+"p": "Centro de compras terá horários diferenciados durante as festas de fim de ano",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/guia-de-natal-o-que-aproveitar-na-programacao-final-do-riopreto-shopping/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:59",
+"t": "Homem dorme na calçada por causa da chuva e acaba furtado em Rio Preto",
+"p": "Vítima informou que adormeceu no local enquanto esperava a chuva passar",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/homem-dorme-na-calcada-por-causa-da-chuva-e-acaba-furtado-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:53",
+"t": "Idoso morre após 13 dias internado e polícia investiga possível ligação com assalto",
+"p": "Circunstâncias das agressões ainda são desconhecidas e serão investigadas pela Polícia Civil.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/idoso-morre-apos-13-dias-internado-e-policia-investiga-possivel-ligacao-com-assalto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:42",
+"t": "Jovem de 22 anos com doença respiratória e vítima de fortes chuvas emociona ao ter sonho realizado por Luciano Hang",
+"p": "O empresário Luciano Hang, dono da Havan, realizou o sonho do jovem Gabriel, de 22 anos, que possui uma doença congênita que compromete sua respiração e passa grande parte do tempo em casa. Ele é um dos moradores do Vale do Taquari, no Rio Grande do Sul, que em 2024 perdeu tudo por conta das […]",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/jovem-de-22-anos-fa-da-havan-com-doenca-respiratoria-e-vitima-de-fortes-chuvas-emociona-ao-ter-sonho-realizado-por-luciano-hang/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:40",
+"t": "STF reduz pena de morador de Diadema condenado pelo 8 de Janeiro",
+"p": "Com aplicação da Lei da Dosimetria, punição de Aécio Lúcio Costa Pereira cai de 17 para 11 anos e seis meses de prisão",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Diadema"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376001/stf-reduz-pena-de-morador-de-diadema-condenado-pelo-8-de-janeiro",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:40",
+"t": "Falta de água afeta bairro hoje; veja horário",
+"p": "Reparo emergencial na rede de distribuição interrompe o abastecimento de água no Real Parque",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/falta-de-agua-afeta-bairro-hoje-veja-horario/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:31",
+"t": "Confira as ofertas de emprego no PAT Marília nesta quarta-feira (23/12)",
+"p": "Relação inclui 300 postos para operador de telemarketing e 100 para auxiliar de logística - Oportunidades contemplam candidatos com variados níveis de escolaridade e experiência.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-as-ofertas-de-emprego-no-pat-marilia-nesta-quarta-feira-23-12/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:26",
+"t": "Polícia prende suspeitos de envolvimento em roubo de medicamentos que causou prejuízo de R$ 3 milhões",
+"p": "Operação aconteceu em Jardinópolis nesta quarta-feira (23) e prendeu dois suspeitos de envolvimento em roubos de medicamentos em Ribeirão",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Jardinópolis"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/policia-prende-suspeitos-de-roubo-de-medicamentos-que-causou-prejuizo-de-r-3-milhoes/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:18",
+"t": "Linha do BRT recebe novo ônibus e terá intervalos menores",
+"p": "Reforço na linha BRT26, deve reduzir intervalo entre viagens de 20 para 15 minutos; outras sete linhas terão mudanças",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/linha-do-brt-recebe-novo-onibus-e-tera-intervalos-menores/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:16",
+"t": "Campinas registra mais de 2 mil raios em uma noite",
+"p": "Quantidade de raios foi registrada após dia de calor intenso; Defesa Civil também disparou alerta severo para Campinas e região",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/campinas-registra-mais-de-2-mil-raios-durante-a-noite/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:15",
+"t": "Quem é Anderson Pomini, indicado do Republicanos aceito por Lula para comandar a pasta do Ministério de Portos e Aeroportos",
+"p": "Após uma série de negociações e resistências dentro do governo, o presidente Luiz Inácio Lula da Silva (PT) aceitou na noite de terça-feira (22) a indicação de Anderson Pomini para comandar o Ministério de Portos e Aeroportos. Atual diretor-presidente da Autoridade Portuária de Santos (APS), o advogado foi…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/quem-e-anderson-pomini-indicado-do-republicanos-aceito-por-lula-para-comandar-a-pasta-do-ministerio-de-portos-e-aeroportos/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "09:13",
+"t": "Câmara aprova R$ 13,8 milhões em emendas impositivas e vereadores terão 600 mil para gastar",
+"p": "Verba deverá sair do instituto de previdência privada da cidade",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/mogi/camara-aprova-138-milhoes-em-emendas-impositivas-e-vereadores-terao-600-mil-para-gastar/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:47",
+"t": "Bombas achadas com extremista em SP têm alto poder destrutivo, diz polícia",
+"p": "Extremista preso em Diadema suspeito de integrar grupo que planejava ataques próximos à posse de Lula guardava explosivos em casa",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Diadema"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/bombas-achadas-com-extremista-em-sp-tem-alto-poder-destrutivo-diz-policia",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:46",
+"t": "Motorista de ônibus sai para ir ao banheiro e veículo é furtado",
+"p": "Ônibus foi levado do Terminal Metropolitano e localizado 15 minutos depois na Avenida Prestes Maia",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/motorista-de-onibus-sai-para-ir-ao-banheiro-e-veiculo-e-furtado/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:40",
+"t": "Natal em Jundiaí terá sensação térmica de até 36°C e possibilidade de chuva",
+"p": "Foto: Prefeitura de Jundiaí Temperaturas podem chegar aos 34°C na véspera de Natal, com sensação térmica de até 36°C e alerta amarelo para tempestades.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-natal-2026/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:38",
+"t": "Confira as condições de tráfego na rodovia dos Tamoios nesta manhã de quarta (23)",
+"p": "Via opera com tempo bom e sem ocorrências nos quatro trechos principais; em Paraibuna, erosão mantém interditado o km 3,4 da SPA 037",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Paraibuna"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviasdostamoios/confira-as-condicoes-de-trafego-na-rodovia-dos-tamoios-nesta-manha-de-quarta-23.html",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:36",
+"t": "Adeildo Nogueira pode voltar ao cargo? Entenda os próximos passos jurídicos após a cassação",
+"p": "Foto: Reprodução/Facebook Defesa poderá questionar a legalidade do processo conduzido pela Câmara de Campo Limpo Paulista; eventual retorno à Prefeitura dependerá de uma decisão judicial",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Campo Limpo Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/adeildo-nogueira-pode-voltar-ao-cargo-apos-cassacao/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:36",
+"t": "1ª Feira Gastronômica reúne famílias e impulsiona empreendedores em Mira Estrela",
+"p": "A Praça Central de Mira Estrela recebeu, no último sábado (19), a primeira edição da Feira Gastronômica do município. O evento foi organizado pelo Conselho Municipal de Turismo (Comtur), com o apoio da Prefeitura Municipal, integrando-se ao espaço tradicional da feira local. A programação atraiu moradores de…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/1a-feira-gastronomica-reune-familias-e-impulsiona-empreendedores-em-mira-estrela/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:36",
+"t": "Desembargador fernandopolense assume vice-presidência do Tribunal de Justiça de Mato Grosso",
+"p": "O desembargador Gilberto Giraldelli, natural de Fernandópolis, assumiu a vice-presidência do Tribunal de Justiça de Mato Grosso (TJMT) para o biênio 2027-2028. A cerimônia de posse ocorreu na sexta-feira (18), e o magistrado passa a integrar oficialmente a nova cúpula da corte a partir de 1º de janeiro, ao lado do…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/desembargador-fernandopolense-assume-vice-presidencia-do-tribunal-de-justica-de-mato-grosso/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:36",
+"t": "Polícia Militar alerta moradores de Fernandópolis e região contra o golpe da falsa entrega",
+"p": "O 16º Batalhão de Polícia Militar do Interior (16º BPM/I), com sede em Fernandópolis e atuação em toda a região, divulgou um alerta preventivo para orientar a população sobre o chamado golpe da falsa entrega. A modalidade criminosa consiste no envio de encomendas não solicitadas às residências com o objetivo de…",
+"tema": "Segurança",
+"s": "entregue",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-militar-alerta-moradores-de-fernandopolis-e-regiao-contra-o-golpe-da-falsa-entrega/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:35",
+"t": "Polícia Civil apreende 410 quilos de drogas avaliadas em R$ 11,3 milhões em sítio de Estrela d’Oeste",
+"p": "Uma operação conjunta da Polícia Civil resultou na apreensão de aproximadamente 410 quilos de entorpecentes em uma propriedade rural no município de Estrela d’Oeste, na região noroeste paulista. A ação foi coordenada pela Delegacia de Investigações sobre Entorpecentes (DISE) de Jales, com o apoio operacional da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Estrela d'Oeste",
+"Jales"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-civil-apreende-410-quilos-de-drogas-avaliadas-em-r-113-milhoes-em-sitio-de-estrela-doeste/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:35",
+"t": "Com recursos de R$ 690 mil destinados por Fausto Pinato, Fernandópolis inaugura nova sede do CREAS",
+"p": "Fernandópolis inaugurou nesta terça-feira, dia 22, a nova sede do CREAS (Centro de Referência Especializado de Assistência Social), localizada na Rua Pernambuco, no bairro Vila Regina, construída com recursos de R$ 690 mil destinados pelo deputado federal Fausto Pinato. A entrega do prédio representa um importante…",
+"tema": "Assistência social",
+"s": "entregue",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/com-recursos-de-r-690-mil-destinados-por-fausto-pinato-fernandopolis-inaugura-nova-sede-do-creas/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:28",
+"t": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
+"p": "A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos, depois de uma abordagem da Guarda Civil Metropolitana (GCM), na capital paulista, nesta terça-feira (22). Carlos Antonio da Silva passou mal, depois que os agentes municipais usaram spray de pimenta contra ele. O Distrito Policial de Pinheiros…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:05",
+"t": "Rodovias da região devem receber quase 9 milhões de veículos durante as festas",
+"p": "Concessionárias preveem tráfego intenso nas rodovias a partir desta quarta-feira (23); veja os períodos de pico",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/rodovias-da-regiao-devem-receber-quase-9-milhoes-de-veiculos-durante-as-festas/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:00",
+"t": "Viracopos e rodoviária esperam quase 1 mi de passageiros no Natal e Ano Novo",
+"p": "Viracopos prevê 5.768 pousos e decolagens até 4 de janeiro, enquanto a Rodoviária de Campinas estima circulação de 11 mil ônibus",
+"tema": "Transporte",
+"s": "anunciado",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/viracopos-e-rodoviaria-esperam-quase-1-mi-de-passageiros-no-natal-e-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "08:00",
+"t": "Natal: veja o que abre e fecha em Campinas",
+"p": "Serviços municipais terão horários especiais nos dias 24 e 25 de dezembro; confira horários de atendimento",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/natal-veja-o-que-abre-e-fecha-em-campinas/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:51",
+"t": "Operação policial contra o tráfico de drogas prende seis pessoas em SP e MS",
+"p": "A Polícia Civil prendeu seis pessoas na manhã desta terça-feira (22) durante a Operação Ghost, voltada ao combate ao tráfico de drogas e à associação para o tráfico em cidades do interior de São Paulo e de Mato Grosso do Sul. Os mandados foram cumpridos em Dracena (SP), Junqueirópolis (SP) e Três Lagoas (MS).…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Junqueirópolis",
+"Dracena"
+],
+"src": "Portal Regional (Dracena)",
+"u": "https://portalregional.net.br/2026/12/operacao-policial-contra-o-trafico-de-drogas-prende-seis-pessoas-em-sp-e-ms/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:48",
+"t": "Polícia prende suspeitos e apreende mais de R$ 11 mil durante operação no Oeste Paulista",
+"p": "Três pessoas foram presas em flagrante durante a Operação Ruptura, deflagrada pela Polícia Civil nesta terça-feira (22), em quatro cidades da região de Presidente Prudente (SP). Conforme a Polícia Civil, a ação conjunta ocorreu simultaneamente em Presidente Prudente, Álvares Machado, Pirapozinho e Mirante do…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Presidente Prudente",
+"Álvares Machado",
+"Pirapozinho"
+],
+"src": "Portal Regional (Dracena)",
+"u": "https://portalregional.net.br/2026/12/policia-prende-suspeitos-e-apreende-mais-de-r-11-mil-durante-operacao-no-oeste-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:46",
+"t": "Suspeitos são presos por violência doméstica na região, uma das vítimas sofreu aborto devido a agressões",
+"p": "Dois suspeitos foram presos por violência doméstica na região de Presidente Prudente (SP). Os casos, registrados em Paulicéia e Flórida Paulista, foram divulgados pela Polícia Militar nesta terça-feira (22). Conforme a corporação, a ocorrência em Paulicéia foi registrada no domingo (20), após a equipe ter sido…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Presidente Prudente",
+"Flórida Paulista",
+"Paulicéia"
+],
+"src": "Portal Regional (Dracena)",
+"u": "https://portalregional.net.br/2026/12/suspeitos-sao-presos-por-violencia-domestica-na-regiao-uma-das-vitimas-sofreu-aborto-devido-a-agressoes/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:45",
+"t": "Casa de três andares desaba na Grande São Paulo",
+"p": "Uma casa de três andares desabou na madrugada desta quarta-feira (23) no município de Franco da Rocha, na Grande São Paulo, devido a chuvas que atingiram a região. Uma adolescente de 17 anos foi resgatada com vida, até o momento . Ela foi socorrida pelo Serviço de Atendimento Móvel de Urgência (Samu) e encaminhada…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Franco da Rocha"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:45",
+"t": "Homem é investigado por vazar conteúdo íntimo da ex-companheira em Dracena",
+"p": "Um homem de 58 anos é investigado como suspeito de compartilhar conteúdo íntimo envolvendo a ex-mulher de 39 anos, em Dracena (SP). Um celular foi apreendido nesta segunda-feira (21). Segundo a Polícia Civil, a ocorrência foi registrada após a vítima informar às autoridades que teve fotos e vídeos íntimos…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Dracena"
+],
+"src": "Portal Regional (Dracena)",
+"u": "https://portalregional.net.br/2026/12/homem-e-investigado-por-vazar-conteudo-intimo-da-ex-companheira-em-dracena/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:40",
+"t": "Primeira onda de calor do verão começa com máxima de 36°C",
+"p": "Onda de calor começa nesta quarta-feira (23), com previsão de até 36°C em Ribeirão Preto e pancadas de chuva no Natal",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/primeira-onda-de-calor-do-verao-comeca-com-maxima-de-36c-em-ribeirao/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:18",
+"t": "Posse de Lula: SP concentra alvos de operação contra suspeitos de ataques",
+"p": "Polícia Civil do DF cumpre mandados contra 3 investigados em São Paulo. Ao todo, operação tem 15 alvos em oito estados",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/posse-de-lula-sp-concentra-alvos-de-operacao-contra-suspeitos-de-ataques",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:05",
+"t": "PCDF mira extremistas que planejavam ataques às vésperas da posse de Lula",
+"p": "Investigação da Polícia Civil do DF identificou uma rede de articulação de ações violentas pela internet",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pcdf-mira-suspeitos-de-planejar-ataques-as-vesperas-da-posse-de-lula",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "07:00",
+"t": "Obituário | Falecimentos registrados nesta quarta-feira (23/12) em Marília",
+"p": "Falecimentos registrados em Marília e região Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta quarta-feira, dia 23 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-quarta-feira-23-12-em-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Interior de SP enfrenta onda de calor às vésperas de Natal",
+"p": "Previsão indica predomínio de sol, calor acima dos 37°C e possibilidade de chuva isolada na região de Campinas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/interior-de-sp-enfrenta-onda-de-calor-as-vesperas-de-natal/",
+"auto": true
+},
+{
+"d": "2026-12-23",
 "h": "02:40",
 "t": "PCC: motel suspeito de lavar dinheiro do tráfico movimentou R$ 30 milhões",
 "p": "Polícia Civil aponta empresário como dono oculto de estabelecimentos em nome de terceiros; motel de São Vicente registrou R$ 29,8 milhões",
@@ -51,6 +960,48 @@
 "c": [],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "00:00",
+"t": "Semob divulga interdições de vias no dia 27 para realização da 2ª Corrida Fest Run",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/77915",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "00:00",
+"t": "1ª fase da Campanha Gepac-Gepai 2026/2027 segue até 30 de dezembro",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/77914",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "00:00",
+"t": "Rodoviária de Prudente deve receber quase 10 mil passageiros neste período de Natal",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/77913",
 "auto": true
 },
 {
