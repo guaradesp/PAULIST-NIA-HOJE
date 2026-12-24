@@ -1,0 +1,70 @@
+/* Tema de Natal. Tudo depende de data-festa="natal" no <html>, que temas/datas.js liga na época.
+   As notícias ficam sem enfeite de propósito: há tragédia no meio delas. */
+:root[data-festa="natal"]{
+  --paper:#eef4f1; --ink:#10231c; --muted:#4f665c; --rule:#cfddd6;
+  --flag:#0f3b2c; --flag-2:#1c5f45; --flag-ink:#f6fbf8; --flag-muted:#b4d3c4;
+  --red:#cf2230; --dot:#5d9a80; --dot-hot:#ff5a68; --dot-reg:#fff0b8;
+  --neve:#fff; --neve-sombra:#a9c9dd;
+}
+@media (prefers-color-scheme: dark){:root[data-festa="natal"]:not([data-theme="light"]){
+  --paper:#0a1612; --sheet:#11231c; --ink:#e9f3ee; --muted:#9dbaad; --rule:#24402f; --flag:#0a2c20; --flag-2:#154a35}}
+:root[data-festa="natal"][data-theme="dark"]{
+  --paper:#0a1612; --sheet:#11231c; --ink:#e9f3ee; --muted:#9dbaad; --rule:#24402f; --flag:#0a2c20; --flag-2:#154a35}
+
+/* capa: luzinhas em cima, neve caindo, neve no chão */
+[data-festa="natal"] .topbar{padding-top:88px}
+[data-festa="natal"] .cover .wrap{position:relative;z-index:1}
+[data-festa="natal"] .cover-grid{padding-bottom:74px}
+[data-festa="natal"] .cover::after{height:46px;bottom:-1px;background:url(natal/neve-chao.svg) 50% 0/1200px 100% repeat-x;pointer-events:none}
+.festa-luzes{position:absolute;left:0;right:0;top:0;height:104px;pointer-events:none}
+.festa-luzes,.festa-luzes i{background:url(natal/luzes-fio.svg) 0 0/840px 104px repeat-x}
+.festa-luzes i{position:absolute;inset:0;background-image:url(natal/luzes-a.svg)}
+.festa-luzes i+i{background-image:url(natal/luzes-b.svg)}
+.festa-neve{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.festa-parar{font:600 12px var(--mono);color:var(--flag-ink);background:none;border:1px solid var(--flag-muted);border-radius:999px;padding:5px 12px;cursor:pointer}
+.festa-parar:hover{border-color:var(--flag-ink)}
+
+[data-festa="natal"] .logo .hoje{position:relative}
+[data-festa="natal"] .logo .hoje::before{content:"";position:absolute;left:-3%;right:-3%;top:-.17em;height:.26em;background:url(natal/neve-hoje.svg) 0 0/100% 100% no-repeat}
+
+/* mapa: as cidades viram pisca-pisca e a Guará acena no canto vazio */
+.festa-mapa{position:relative}
+.festa-guara{position:absolute;left:0;bottom:0;width:27%;max-width:178px;pointer-events:none}
+.festa-guara img{display:block;width:100%;height:auto}
+.festa-guara b{position:absolute;left:4%;bottom:-.5em;white-space:nowrap;font:900 clamp(17px,2.5vw,29px)/1 var(--display);text-transform:uppercase;background:var(--red);color:#fff;padding:.2em .4em .12em;transform:rotate(-3deg)}
+[data-festa="natal"] .mapcard .regchips{margin-top:22px}
+[data-festa="natal"] .maplegend span:first-child i{background:conic-gradient(#ff5a68 25%,#ffc93f 0 50%,#46d98a 0 75%,#74bcff 0)!important}
+
+/* menu, títulos e painéis */
+[data-festa="natal"] nav.tabs a[aria-current="page"]{border-bottom-color:transparent;background:repeating-linear-gradient(115deg,var(--red) 0 9px,#fff 9px 16px) 0 100%/100% 5px no-repeat;background-origin:border-box;background-clip:border-box}
+[data-festa="natal"] main .sec-h::after{content:"";display:inline-block;width:1.75em;height:.8em;margin-left:.22em;vertical-align:-.04em;background:url(natal/ramo.svg) 0 50%/contain no-repeat}
+[data-festa="natal"] aside .panel,[data-festa="natal"] .official,[data-festa="natal"] .who,[data-festa="natal"] .contact{position:relative;padding-top:32px}
+[data-festa="natal"] aside .panel::before,[data-festa="natal"] .official::before,[data-festa="natal"] .who::before,[data-festa="natal"] .contact::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:22px;border-radius:12px 12px 0 0;background:url(natal/neve-borda.svg) 0 0/360px 24px repeat-x}
+.festa-pipoca{position:absolute;right:14px;bottom:calc(100% - 4px);width:104px;height:auto;pointer-events:none}
+@media (max-width:900px){[data-festa="natal"] .paper-grid aside{margin-top:112px}}
+
+/* rodapé: araucárias enfeitadas e o lobo-guará andando na neve */
+[data-festa="natal"] main .wrap{padding-bottom:36px}
+.festa-cena{position:relative;height:210px;overflow:hidden}
+.festa-cena::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:url(natal/neve-chao.svg) 0 0/1200px 54px repeat-x}
+.festa-cena .arv{position:absolute;bottom:22px;height:176px;width:auto}
+.festa-cena .lobo{position:absolute;z-index:1;left:0;bottom:10px;width:113px;height:110px;background:url(natal/lobo-andando.webp) 0 0/1200% 100% no-repeat;transform:translateX(38vw)}
+[data-festa="natal"] footer{background:linear-gradient(#fff,#fff) 0 0/100% 10px no-repeat,var(--flag)}
+
+@media (prefers-reduced-motion:no-preference){
+  :root:not([data-festa-parada]) .festa-luzes i{animation:festa-pisca 1.8s steps(1) infinite}
+  :root:not([data-festa-parada]) .festa-luzes i+i{animation-delay:-.9s}
+  :root:not([data-festa-parada]) .festa-cena.anda .lobo{animation:festa-passo .82s steps(12) infinite,festa-anda var(--dura,30s) linear infinite}
+  @keyframes festa-pisca{0%{opacity:1}50%{opacity:0}}
+  @keyframes festa-passo{to{background-position:109.0909% 0}}
+  @keyframes festa-anda{from{transform:translateX(-120px)}to{transform:translateX(100vw)}}
+}
+@media (prefers-reduced-motion:reduce){.festa-parar{display:none}}
+@media (max-width:560px){
+  [data-festa="natal"] .topbar{padding-top:66px}
+  .festa-luzes,.festa-luzes i{background-size:630px 78px;height:78px}
+  .festa-guara{width:31%}
+  .festa-cena{height:176px}.festa-cena .arv{height:144px}
+  .festa-cena .arv.meio{display:none}
+}
+@media print{.festa-luzes,.festa-neve,.festa-cena,.festa-parar{display:none}}

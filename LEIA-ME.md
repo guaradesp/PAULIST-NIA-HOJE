@@ -129,3 +129,17 @@ O botão "Mandar por e-mail" (aba Sobre) e o link "Corrigir" em cada notícia ab
 - **Cobertura regional:** Baixada Santista, Sorocaba, Presidente Prudente, Vale do Ribeira e Alta Paulista ganharam jornais e sites oficiais de prefeitura na lista. Vale continuar procurando jornais com feed nessas regiões.
 - **Se o robô parar:** o GitHub pode pausar tarefas automáticas de repositórios sem atividade por 60 dias. Como o robô salva notícias toda hora, isso não deve acontecer. Se acontecer, vá em **Actions → Coletar notícias** e clique em **Enable workflow**.
 - **Se um jornal pedir para sair da lista:** apague a linha dele em `scripts/fontes.json`.
+
+## Temas de datas comemorativas
+
+O site troca de roupa sozinho nas datas comemorativas e volta ao normal depois. Quem manda é o arquivo `temas/datas.js`, com uma linha por tema:
+
+```
+{id:"natal",nome:"Natal",de:"12-20",ate:"12-26"}
+```
+
+- `de` e `ate`: mês e dia em que o tema entra e sai, no horário de São Paulo. Vale todo ano.
+- Para ver um tema fora da data, abra o site com `?tema=natal` no fim do endereço. Para ver o site sem tema, `?tema=nenhum`.
+- Para tirar um tema do ar, apague a linha dele.
+- Tema novo: uma linha em `temas/datas.js`, o visual em `temas/<id>.css`, os enfeites em `temas/<id>.js` e os desenhos na pasta `temas/<id>/`.
+- As notícias ficam sem enfeite, porque há tragédia no meio delas.

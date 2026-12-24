@@ -279,7 +279,7 @@ footer .fb .flagbox{width:48px}
 footer strong{font-family:var(--display);font-size:22px;color:var(--flag-ink);text-transform:uppercase}
 @media (prefers-reduced-motion:no-preference){.story,.lead-story,.dec{animation:rise .3s ease-out both}@keyframes rise{from{transform:translateY(6px)}to{transform:none}}}
 </style>
-
+<script src="temas/datas.js"></script>
 </head>
 <body>
 <header class="cover">
@@ -734,11 +734,14 @@ var MUN = [{"i":"3500105","n":"Adamantina","a":-21.682,"o":-51.0737,"d":"18"},{"
     var r=Math.max(1.6,w/300),regOf=o.reg||(o.focusRegion&&o.city?o.city.d:null);
     var pts=MUN.map(function(m){return {m:m,x:pad+(m.o-LON0)/(LON1-LON0)*W,y:pad+(LAT1-m.a)/(LAT1-LAT0)*H};});
     if(cvs===cv)pts.forEach(function(p){p.m._x=p.x;p.m._y=p.y;});
-    [false,true].forEach(function(pass){pts.forEach(function(p){
+    var festa=window.FESTA&&window.FESTA.ponto;
+    [false,true].forEach(function(pass){pts.forEach(function(p,i){
       var has=p.m.rec&&p.m.rec.length;if(!!has!==pass)return;
       var inR=regOf&&p.m.d===regOf;
       ctx.globalAlpha=regOf?(inR?1:.28):(has?1:.9);
       ctx.fillStyle=inR&&!has?regc:(has?hot:cold);
+      if(has&&festa){var lz=festa(i),al=ctx.globalAlpha;ctx.fillStyle=lz.cor;
+        if(lz.acesa){ctx.globalAlpha=al*.28;ctx.beginPath();ctx.arc(p.x,p.y,r*2.6,0,7);ctx.fill();}ctx.globalAlpha=lz.acesa?al:al*.5;}
       ctx.beginPath();ctx.arc(p.x,p.y,has?r*1.45:r,0,7);ctx.fill();});});
     ctx.globalAlpha=1;
     var f=o.city||(cvs===cv?hover:null);
@@ -752,6 +755,7 @@ var MUN = [{"i":"3500105","n":"Adamantina","a":-21.682,"o":-51.0737,"d":"18"},{"
   var cv=document.getElementById("map"),tip=document.getElementById("tip");
   function nearest(x,y){var b=null,bd=144;MUN.forEach(function(m){var dx=m._x-x,dy=m._y-y,dd=dx*dx+dy*dy;if(dd<bd){bd=dd;b=m;}});return b;}
   function redrawAll(){drawMap(cv,mapOpts());var mm=document.getElementById("mini");if(mm&&cur)drawMap(mm,{city:cur,focusRegion:true,label:false});}
+  window.PH_MAPA=redrawAll; /* o tema de data comemorativa redesenha o mapa por aqui */
   cv.addEventListener("mousemove",function(e){var rc=cv.getBoundingClientRect(),m=nearest(e.clientX-rc.left,e.clientY-rc.top);if(m!==hover){hover=m;drawMap(cv,mapOpts());}
     if(m){tip.hidden=false;tip.style.left=m._x+"px";tip.style.top=m._y+"px";tip.innerHTML=esc(m.n)+'<small>'+(m.rec.length?m.rec.length+' registro(s)':'sem registros ainda')+' · '+esc(REGN[m.d])+'</small>';}else tip.hidden=true;});
   cv.addEventListener("mouseleave",function(){hover=null;tip.hidden=true;drawMap(cv,mapOpts());});
