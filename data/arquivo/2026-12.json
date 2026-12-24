@@ -3,6 +3,417 @@
 "itens": [
 {
 "d": "2026-12-23",
+"h": "22:04",
+"t": "Motociclista morre após colisão com carro na região central de Birigui",
+"p": "Um motociclista morreu na tarde desta quarta-feira (23) após se envolver em um acidente com um carro na região central de Birigui, no interior de São Paulo. De acordo com informações da Guarda Civil Municipal (GCM), a colisão aconteceu por volta das 12h10, na Rua Gonçalo Ibanhes. Quando os agentes municipais…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Birigui"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/motociclista-morre-apos-colisao-com-carro-na-regiao-central-de-birigui/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "22:02",
+"t": "Governo de São Paulo demite presidente do Sindicato dos Policiais Penais",
+"p": "O Governo do Estado de São Paulo demitiu o presidente do Sindicato dos Policiais Penais (Sinppenal), Fabio Cesar Ferreira, conhecido como Fábio Jabá. A exoneração foi oficializada na segunda-feira (21) por meio de uma portaria publicada no Diário Oficial e assinada pelo diretor-geral da Polícia Penal, com base na…",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/governo-de-sao-paulo-demite-presidente-do-sindicato-dos-policiais-penais/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:56",
+"t": "Saev Ambiental extingue problema histórico com a criação de novo depósito de galhos",
+"p": "Estrutura prevê área específica, trituração e destinação ambientalmente adequada de resíduos de poda. A Saev Ambiental implantará um novo depósito de galhos em Votuporanga para solucionar problemas relacionados ao antigo local de armazenamento de resíduos de poda, nas proximidades da Etec Rural. A previsão é que a…",
+"tema": "Educação",
+"s": "anunciado",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/saev-ambiental-extingue-problema-historico-com-a-criacao-de-novo-deposito-de-galhos/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:49",
+"t": "Santa Casa de Votuporanga recebe doação do salário integral de dezembro do prefeito de Magda",
+"p": "Rodolfo Kamá realizou o gesto em agradecimento à assistência prestada pelo Hospital à população do município e de toda a região. Às vésperas do Natal, a Santa Casa de Votuporanga recebeu um gesto especial de solidariedade. Na manhã desta quarta-feira (23/12), o prefeito de Magda, Rodolfo Kamá, esteve na Instituição…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Votuporanga",
+"Magda"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/santa-casa-de-votuporanga-recebe-doacao-do-salario-integral-de-dezembro-do-prefeito-de-magda/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:46",
+"t": "Dupla é presa por furto de canos de cobre em Votuporanga",
+"p": "PMs surpreenderam dois homens no telhado do prédio da antiga Secretaria Municipal da Saúde, na Rua Santa Catarina. Os suspeitos tentaram fugir, mas foram detidos, e nove quilos de cobre foram recuperados. Dois homens foram presos em flagrante pela Polícia Militar na madrugada desta terça-feira (22.dez), após serem…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/dupla-e-presa-por-furto-de-canos-de-cobre-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:41",
+"t": "Campanha Leão Amigo entra na reta final em Votuporanga; contribuintes têm até dia 30 para participar",
+"p": "Destinação de parte do Imposto de Renda pode beneficiar projetos sociais voltados a crianças, adolescentes e idosos, sem custo adicional; campanha permite contribuições por PIX. Faltam poucos dias para contribuir com projetos sociais de Votuporanga sem gastar nada a mais por isso. A Campanha Leão Amigo entra na…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/campanha-leao-amigo-entra-na-reta-final-em-votuporanga-contribuintes-tem-ate-dia-30-para-participar/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:40",
+"t": "Polícia pede prisão de vizinho de casa soterrada em Franco da Rocha",
+"p": "Obra ao lado de casa que desabou era irregular e havia sido interditada, mas seguia ativa; pelo menos duas pessoas morreram no desabamento",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Franco da Rocha"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-pede-prisao-de-vizinho-de-casa-soterrada-em-franco-da-rocha",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:39",
+"t": "Polícia Civil descobre depósito com R$ 11,3 milhões em drogas e prende dois em Estrela d’Oeste",
+"p": "Operação da DISE de Jales apreendeu 410 quilos de entorpecentes em propriedade rural; principal investigado fugiu e segue procurado. Uma operação da Polícia Civil resultou na apreensão de aproximadamente 410 quilos de drogas, avaliadas em R$ 11,36 milhões, em uma propriedade rural de Estrela d’Oeste/SP, nesta…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Estrela d'Oeste",
+"Jales"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/policia-civil-descobre-deposito-com-r-113-milhoes-em-drogas-e-prende-dois-em-estrela-doeste/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:37",
+"t": "Usinas solares instaladas pela Neoenergia Elektro em unidades de saúde no Oeste paulista são inauguradas",
+"p": "Ambulatórios Médicos de Especialidades de Jales, Santa Fé do Sul e Votuporanga foram contemplados via Programa de Eficiência Energética. O Ambulatório Médico de Especialidades (AME) das cidades de Jales, Santa Fé do Sul e Votuporanga, localizadas no Oeste paulista, inauguraram, na quarta-feira (16), as usinas…",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"Santa Fé do Sul",
+"Votuporanga",
+"Jales"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/usinas-solares-instaladas-pela-neoenergia-elektro-em-unidades-de-saude-no-oeste-paulista-sao-inauguradas/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:35",
+"t": "Jovem é morto a tiros em frente a bar em São José do Rio Preto",
+"p": "Dois suspeitos vestidos de preto fugiram em uma motocicleta após os disparos; crime aconteceu no Jardim Paraíso e é investigado pela Polícia Civil. Um jovem de 20 anos foi morto a tiros no fim da noite desta terça-feira (22.dez), por volta das 23h, em frente a um bar e boate localizado na Rua Francisco Ovídio, […]",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/jovem-e-morto-a-tiros-em-frente-a-bar-em-sao-jose-do-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:09",
+"t": "Concurso de Aparecida abre 13 vagas e tem inscrições até 18 de janeiro",
+"p": "Retificação retirou dois cargos do edital. Salários chegam a R$ 7.607, além da remuneração por hora-aula para professor de Arte.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Aparecida"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/concurso-aparecida-13-vagas-inscricoes-18-janeiro-2027.html",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "20:49",
+"t": "Carro cai de viaduto de 40 metros e deixa quatro pessoas da mesma família feridas",
+"p": "Um automóvel caiu de uma altura aproximada de 40 metros após o motorista perder o controle da direção em um viaduto da rodovia BR-040, na altura do km 747, em Santos Dumont, na Zona da Mata de Minas Gerais. A principal suspeita das autoridades é que o estouro de um dos pneus tenha provocado a […]",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/carro-cai-de-viaduto-de-40-metros-e-deixa-quatro-pessoas-da-mesma-familia-feridas/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "20:48",
+"t": "Prefeitura de Fernandópolis autoriza adicional de periculosidade de até 30% para atuação no Conselho Tutelar",
+"p": "A Prefeitura de Fernandópolis sancionou e publicou na Imprensa Oficial desta quarta-feira (23) a Lei Complementar nº 292, que regulamenta o pagamento de adicional de periculosidade aos servidores municipais estatutários lotados no Conselho Tutelar e aos próprios conselheiros tutelares, titulares ou suplentes, em…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/prefeitura-de-fernandopolis-autoriza-adicional-de-periculosidade-de-ate-30-para-atuacao-no-conselho-tutelar/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "20:48",
+"t": "Cantarella sanciona Lei Rafaela Drumond para combater assédio moral e sexual no serviço público em Fernandópolis",
+"p": "A Prefeitura de Fernandópolis sancionou e publicou na Imprensa Oficial desta quarta-feira (23) a Lei nº 5.810, batizada de “Lei Rafaela Drumond”, que institui a Política Municipal de Prevenção e Enfrentamento ao Assédio Moral e Sexual no âmbito da Administração Pública Municipal. Assinada pelo prefeito João Paulo…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/cantarella-sanciona-lei-rafaela-drumond-para-combater-assedio-moral-e-sexual-no-servico-publico-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "20:26",
+"t": "Salário dos servidores de Guarujá sobe 4,58% a partir de janeiro e auxílio-alimentação vai a R$1.160",
+"p": "Índice alcança servidores ativos e inativos; acordo, que já virou lei, também corrige o auxílio-uniforme e a gratificação paga às pajens",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/guaruja/salario-dos-servidores-de-guaruja-sobe-458-a-partir-de-janeiro-e-auxilio-alimentacao-vai-a-r1160.html",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "20:12",
+"t": "Imagem aérea mostra estragos após desabamento de casa em Franco da Rocha",
+"p": "Segundo moradores da região, a casa teria 3 andares, dos quais os primeiros seriam usados como moradia e o terceiro como uma área de lazer",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Franco da Rocha"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/imagem-aerea-mostra-estragos-apos-desabamento-de-casa-em-franco-da-rocha",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "20:00",
+"t": "Prefeitura de Sorocaba distribui gratuitamente 100 frangos assados no dia 30 de dezembro",
+"p": "No dia 30 de dezembro, das 18h às 20h, a Prefeitura de Sorocaba distribuirá gratuitamente 100 frangos assados a famílias sorocabanas em situação de vulnerabilidade social, na Esquina dos Assados, na Vila Hortência. Os adultos interessados devem se inscrever, com direito a uma unidade por CPF, pelo link:…",
+"tema": "Assistência social",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-distribui-gratuitamente-100-frangos-assados-no-dia-30-de-dezembro/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:53",
+"t": "Vereadores de Campo Limpo Paulista cassam mandato de prefeito e vice assume",
+"p": "Câmara Municipal considerou prefeito responsável por quatro irregularidades. Com a medida, vice Marcelo de Araújo assume cargo",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Campo Limpo Paulista"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/vereadores-de-campo-limpo-paulista-cassam-mandato-de-prefeito-e-vice-assume",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:43",
+"t": "Incêndio é controlado com apoio de caminhões-pipa em Rio Preto",
+"p": "O incêndio que atingiu uma área na rua Yuri Torres do Nascimento, no bairro Bela Morada/Tabarana, em Rio Preto, foi controlado na tarde de terça-feira (22/12). O Corpo de Bombeiros foi acionado para atender à ocorrência, e equipes da Defesa Civil e do Serviço Municipal Autônomo de Água e Esgoto (Semae) também…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/incendio-e-controlado-com-apoio-de-caminhoes-pipa-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:43",
+"t": "Parques Ecológicos de Rio Preto fecham durante o Natal e reabrem no domingo",
+"p": "Os dois Parques Ecológicos Educativos de Rio Preto terão o funcionamento alterado durante o feriado de Natal. De acordo com a Secretaria Municipal de Educação, os espaços ficarão fechados nos dias 24, 25 e 26 de dezembro. No domingo (27), os parques reabrem normalmente, das 9h às 17h. Já na segunda-feira (28),…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/parques-ecologicos-de-rio-preto-fecham-durante-o-natal-e-reabrem-no-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:43",
+"t": "Casal é preso suspeito de praticar ato sexual na presença de criança em motel",
+"p": "Uma mulher e um homem foram presos em flagrante na tarde da última segunda-feira (21/12), suspeitos de envolvimento em um crime sexual na presença de uma criança de 1 ano e 10 meses, em um motel localizado às margens da rodovia Washington Luís, entre Cedral e Rio Preto. O menino é sobrinho da mulher. Segundo […]",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Cedral",
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/casal-e-preso-suspeito-de-praticar-ato-sexual-na-presenca-de-crianca-em-motel/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:43",
+"t": "Em Rio Preto, valor mensal das multas cai 19% e fica em R$ 1,24 milhão",
+"p": "A Prefeitura de São José do Rio Preto abriu licitação para modernizar o sistema de fiscalização eletrônica de trânsito, sem aumentar os radares de velocidade. O objetivo do projeto é dar mais transparência aos dados e trazer mais segurança para os cruzamentos. O contrato atual está defasado e já foi prorrogado até…",
+"tema": "Transporte",
+"s": "obra",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/em-rio-preto-valor-mensal-das-multas-cai-19-e-fica-em-r-124-milhao/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:43",
+"t": "Prefeito regulamenta desconto de 50% no IPTU em quarteirões com feiras livres",
+"p": "O prefeito de São José do Rio Preto, Coronel Fábio Candido, assinou nesta quarta-feira (23) o Decreto nº 20.753/2026, que regulamenta a ampliação do desconto de 50% no IPTU para imóveis localizados em quarteirões onde são realizadas feiras livres no município, conforme legislação de autoria do vereador Paulo…",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/prefeito-regulamenta-desconto-de-50-no-iptu-em-quarteiroes-com-feiras-livres/",
+"auto": true,
+"org": "Prefeitura"
+},
+{
+"d": "2026-12-23",
+"h": "19:38",
+"t": "Ricardo Nunes escolhe reitor José Vicente como novo secretário de Cultura de São Paulo",
+"p": "",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376123/ricardo-nunes-escolhe-reitor-jose-vicente-como-novo-secretario-de-cultura-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:27",
+"t": "Árvore de grande porte cai e interdita rodovia na região",
+"p": "Trecho segue bloqueado e sem opções de desvio, causa da queda da árvore não foi informada",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/arvore-de-grande-porte-cai-e-interdita-rodovia-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:24",
+"t": "Chuva causa enxurrada e destrói asfalto em rua de Mauá",
+"p": "Apesar da curta duração, o temporal continua causando estragos no Grande ABC",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376122/chuva-causa-enxurrada-e-destroi-asfalto-em-rua-de-maua",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "18:59",
+"t": "São Bernardo aprova lei que agiliza tomada de imóveis abandonados",
+"p": "Vereadores avalizaram medida que fecha pacote aprovado no recesso parlamentar para combater imóveis ociosos no município",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376119/sao-bernardo-aprova-lei-que-agiliza-tomada-de-imoveis-abandonados",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "18:31",
+"t": "Lula assina indulto de Natal; veja quem foi beneficiado",
+"p": "Decreto do indulto prevê perdão ou redução de penas, excluindo condenados por crimes como feminicídio, estupro e tortura",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/politica/lula-assina-indulto-de-natal-veja-quem-foi-beneficiado/",
+"auto": true,
+"org": "Prefeitura"
+},
+{
+"d": "2026-12-23",
+"h": "18:03",
+"t": "TCE-SP suspende licitação de R$ 31 milhões para manutenção de escolas da cidade",
+"p": "TCE aponta falhas em edital de R$ 31 milhões para manutenção de escolas em Ribeirão Preto; Suspensão atende a uma representação do vereador André Rodini (NOVO)",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/tce-sp-suspende-licitacao-de-r-31-milhoes-para-manutencao-de-escolas-da-cidade/",
+"auto": true
+},
+{
+"d": "2026-12-23",
 "h": "17:33",
 "t": "Ônibus com 25 pessoas tomba na Rodovia do Açúcar em Piracicaba",
 "p": "Ônibus transportava 24 passageiros e um motorista; duas pessoas tiveram ferimentos leves",
