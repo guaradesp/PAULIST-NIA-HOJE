@@ -1,26 +1,21 @@
 {
-"atualizado": "2026-12-24T13:28:20-03:00",
-"novos_nesta_coleta": 55,
+"atualizado": "2026-12-24T18:58:22-03:00",
+"novos_nesta_coleta": 30,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
-"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
-"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -28,15 +23,28 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
+"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
+{
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "O Diário de Mogi",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
 "fonte": "A Tribuna",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
+"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -44,15 +52,432 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Gazeta de Rio Preto",
+"erro": "<urlopen error timed out>"
+},
+{
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
 },
 {
-"fonte": "Diário Oficial (via Alesp)",
-"erro": "HTTP Error 503: Service Unavailable"
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2026-12-24",
+"h": "18:25",
+"t": "Litoral paulista deve receber 7,8 milhões de turistas no verão; veja estimativa",
+"p": "Projeção do governo estadual aponta 5,77 milhões de visitantes na Baixada Santista e outros 2,04 milhões no litoral norte; expectativa é movimentar R$45,25 bilhões na economia",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/litoral-paulista-deve-receber-78-milhoes-de-turistas-no-verao-veja-estimativa.html",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "18:10",
+"t": "Alerta vermelho de onda de calor inclui Campos do Jordão e cidades do Vale e do Litoral Norte",
+"p": "Aviso do Inmet começou em 23 de dezembro e vale até as 23h59 do dia 28; Defesa Civil atende pelo 199.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campos do Jordão"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/alerta-vermelho-onda-calor-campos-do-jordao-vale-litoral-norte.html",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "18:00",
+"t": "Obras na Padre Manoel da Nóbrega geram interdições em cidades da Baixada",
+"p": "Divulgação Concessionária mantém intervenções em marginais, passarelas e dispositivos viários entre Praia Grande e Peruíbe.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Peruíbe"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/obras-na-padre-manoel-da-nobrega-geram-interdicoes-em-cidades-da-baixada/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:57",
+"t": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
+"p": "A cidade de São Paulo registrou nesta quinta-feira (24) a temperatura mais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual. O registro foi feito pela estação meteorológica de Interlagos. Em Mirante do Santana, que também registrou recorde para este ano, o termômetro registrou 36ᵒC.…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:35",
+"t": "Mato Grosso do Sul contabiliza 976 pessoas fora de casa após chuvas",
+"p": "Divulgação/Governo de SP As fortes chuvas em Mato Grosso do Sul tiraram de casa pelo menos 976 pessoas, indica balanço do governo estadual.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/geral/mato-grosso-do-sul-contabiliza-976-pessoas-fora-de-casa-apos-chuvas/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:32",
+"t": "Temperatura pode chegar aos 39ºC em onda de calor que atinge SP até domingo",
+"p": "Defesa Civil alerta para onda de calor no estado até o final de semana; nesta quinta, capital chegou à temperatura mais alta do ano",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/temperatura-pode-chegar-aos-39oc-em-onda-de-calor-que-atinge-sp-ate-domingo",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:31",
+"t": "Apostador de São Bernardo vê R$ 6 se transformarem em R$ 21.536",
+"p": "Ao todo, nove apostas do Grande ABC foram premiadas em três concursos, somando R$ 33.368,85. Na Lotofácil, sete apostas acertaram 14 números",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376233/apostador-de-sao-bernardo-ve-rs-6-se-transformarem-em-rs-21-536",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:17",
+"t": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+"p": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:05",
+"t": "Sergipe é o único estado do país com todas as praias boas para banho",
+"p": "Renato Cobel/Prefeitura de Praia Grande Todas as praias estiveram próprias para banho durante o ano em Sergipe, único estado a alcançar a marca, segundo levantamento da Folha.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/geral/sergipe-e-o-unico-estado-do-pais-com-todas-as-praias-boas-para-banho/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:03",
+"t": "Panetone de fígado e lombo com maçã: confeitaria de Sorocaba cria ceia de Natal para pets",
+"p": "Decoração de Natal exige adaptações para segurança de pets em Bauru 🎄🍪O Natal é um período de reunir a família, compartilhar refeições, trocar presentes e para muitos tutores, os animais de estimação também fazem parte dessas celebrações e não ficam de fora dos preparativos para a data. Em Sorocaba (SP), uma…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Sorocaba",
+"Bauru"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/panetone-de-figado-e-lombo-com-maca-confeitaria-de-sorocaba-cria-ceia-de-natal-para-pets/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:03",
+"t": "Veja o que abre e o que fecha durante feriado de Natal em Rio Preto e Araçatuba",
+"p": "Natal em Rio Preto terá horário especiais; confira Daniel Martins/Prefeitura de Rio Preto 🎅🏻🎄Devido ao feriado do Natal, celebrado nesta sexta-feira (25), algumas repartições públicas e serviços funcionam em horários diferenciados em São José do Rio Preto e em Araçatuba (SP). Os atendimentos médicos de urgência e…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto",
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/veja-o-que-abre-e-o-que-fecha-durante-feriado-de-natal-em-rio-preto-e-aracatuba/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "17:03",
+"t": "Homem morre afogado em represa de Guapiaçu; área tem alerta de risco",
+"p": "Homem morre afogado após tentar nadar em represa de Guapiaçu (SP) Prefeitura de Guapiaçu/Divulgação Um homem morreu afogado após tentar nadar em uma represa na manhã desta quinta-feira (24), em Guapiaçu (SP). O óbito foi confirmado pela prefeitura do município à TV TEM. O Corpo de Bombeiros de São José do Rio Preto…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto",
+"Guapiaçu"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-morre-afogado-em-represa-de-guapiacu-area-tem-alerta-de-risco/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "16:57",
+"t": "Seriemas recuperadas em Aparecida voltam à natureza em São Bento do Sapucaí",
+"p": "Duas aves resgatadas em rodovias paulistas passaram cerca de dois anos e meio em reabilitação antes da soltura na Serra da Mantiqueira.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Bento do Sapucaí",
+"Aparecida"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2026/12/seriemas-reabilitadas-aparecida-soltura-sao-bento-do-sapucai.html",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "16:53",
+"t": "O que fazer em Campinas no fim de semana de Natal?",
+"p": "Programação tem festas temáticas, samba, jazz, shows e eventos gratuitos em Campinas e região",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/o-que-fazer-em-campinas-no-fim-de-semana-de-natal/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "16:49",
+"t": "Calor atinge 35,8°C em São Paulo e bate recorde do ano pelo terceiro dia consecutivo",
+"p": "Reprodução/Ilustração Prefeitura de Santos A onda de calor que atinge 16 estados e o Distrito Federal continua batendo os recordes de temperatura na cidade de São Paulo.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Paulo",
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/geral/calor-atinge-358c-em-sao-paulo-e-bate-recorde-do-ano-pelo-terceiro-dia-consecutivo/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "16:23",
+"t": "IPVA 2027: Ferrari tem imposto de R$ 1,39 milhão em SP",
+"p": "Levantamento da Fazenda mostra os maiores e menores valores de IPVA por categoria",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/economia/ipva-2027-ferrari-tem-imposto-de-r-139-milhao-em-sp/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "16:12",
+"t": "Justiça cita indícios de que obra vizinha tenha causado desabamento em SP",
+"p": "Dono de terreno vizinho à casa que desabou em Franco da Rocha teve pedido de prisão preventiva autorizado pelo TJSP nesta quinta (24/12)",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [
+"Franco da Rocha"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/justica-cita-indicios-de-que-obra-vizinha-tenha-causado-desabamento-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "15:53",
+"t": "Especial de Roberto Carlos lidera horário e supera atração sertaneja em audiência",
+"p": "Show exibido na noite de quarta-feira (23) registrou 15 pontos de média em São Paulo e no país, batendo os 13,9 pontos do programa 'Amigas' levado ao ar na véspera",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376213/especial-de-roberto-carlos-lidera-horario-e-supera-atracao-sertaneja-em-audiencia-",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "15:45",
+"t": "Justiça decreta prisão por desabamento em Franco da Rocha",
+"p": "Investigação aponta que intervenção em terreno vizinho pode ter provocado a queda de prédio de três andares que deixou três pessoas mortas",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Franco da Rocha"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "15:44",
+"t": "VÍDEO: Incêndio atinge residência na região central da cidade",
+"p": "Incêndio atingiu imóvel na rua Florêncio de Abreu; trecho teve interdição no trânsito.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/video-incendio-atinge-residencia-na-regiao-central-da-cidade/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "15:35",
+"t": "Motorista de ônibus bêbado é preso por causar acidente com 2 feridos em SP",
+"p": "Homem foi submetido ao teste com etilômetro que comprovou embriaguez. Motorista perdeu controle do veículo e bateu em vários veículos",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/motorista-de-onibus-bebado-e-preso-por-causar-acidente-com-2-feridos-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "15:26",
+"t": "Homem é atropelado por viatura da Polícia Civil em pedágio de Valinhos",
+"p": "Vítima caminhava pelas faixas automáticas à procura de retrovisor",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Valinhos"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/homem-e-atropelado-por-viatura-da-policia-civil-em-pedagio-de-valinhos/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "15:04",
+"t": "Estante Caiçara aproxima literatura local de turistas com vitrine na praça das Bandeiras, em Guarujá",
+"p": "Espaço reúne obras de poetas, cronistas, historiadores e autores independentes da cidade; projeto funciona desde o dia 23",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/guaruja/estante-caicara-aproxima-literatura-local-de-turistas-com-vitrine-na-praca-das-bandeiras-em-guaruja.html",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "14:48",
+"t": "Ribeirão reforça equipes para evitar falta de água durante Natal e Ano Novo",
+"p": "Saerp reforça equipes e monitoramento diante da previsão de aumento no consumo de água durante as festas",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-reforca-equipes-para-evitar-falta-de-agua-durante-natal-e-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "14:40",
+"t": "Cajamar registra 12,9 mil contratações em três meses e lidera ranking de admissões",
+"p": "Foto: Prefeitura de Cajamar Cajamar registra 12.920 contratações em três meses, lidera admissões entre cidades paulistas de até 170 mil habitantes e soma 61 mil empregos.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Cajamar"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/cajamar/empregos-em-cajamar-contratacoes-2026/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "14:23",
+"t": "Cédulas de R$50, R$100 e R$200 podem acabar; entenda",
+"p": "Projeto de lei apresentado ao Congresso para acabar com as cédulas tem por objetivo o combate à sonegação fiscal",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/economia/cedulas-de-r50-r100-e-r200-podem-acabar-entenda/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "14:08",
+"t": "Dono de obra vizinha a desabamento que matou 3 em SP tem prisão decretada",
+"p": "Segundo decisão do TJSP vizinho da casa que desabou fazia obras irregulares que podem ter colaborado para desabamento; 3 pessoas morreram",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/dono-de-obra-vizinha-a-desabamento-que-matou-3-em-sp-tem-prisao-decretada",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "13:59",
+"t": "Ciclone e frente fria colocam cidades de SP em alerta; vejas quais",
+"p": "Ciclone e frente fria devem favorecer a ocorrência de pancadas de chuva forte e temporais em São Paulo",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/ciclone-e-frente-fria-colocam-cidades-de-sp-em-alerta-vejas-quais/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "13:46",
+"t": "Prefeitura estende intervenção em empresa de ônibus suspeita de elo com PCC",
+"p": "Gestão Nunes prorrogou por 60 dias período de intervenção na Transunião, alvo de operação por suspeita de lavagem de dinheiro do PCC",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-estende-intervencao-em-empresa-de-onibus-suspeita-de-elo-com-pcc",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "13:32",
+"t": "Sem quiosques nem trilhas longas: praia do Oscar atrai casais e famílias em Ilhabela",
+"p": "No sul de Ilhabela, faixa de areia clara tem acesso fácil por estrada, sombra natural e mar calmo; visitantes devem levar água e lanches",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/turismo/sem-quiosques-nem-trilhas-longas-praia-do-oscar-atrai-casais-e-familias-em-ilhabela.html",
+"auto": true
+},
 {
 "d": "2026-12-24",
 "h": "13:00",
@@ -55284,422 +55709,6 @@
 ],
 "src": "Santa Portal",
 "u": "https://santaportal.com.br/baixada/mulher-morre-atropelada-por-motocicleta-na-padre-manoel-da-nobrega/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "02:46",
-"t": "Polícia Militar resgata dez aves silvestres mantidas em cativeiro ilegal",
-"p": "Equipes da Polícia Militar de São Paulo resgataram, neste sábado (28), dez aves silvestres que eram mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul da capital paulista. A operação contou com a atuação conjunta de agentes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/policia-militar-resgata-dez-aves-silvestres-mantidas-em-cativeiro-ilegal/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "02:46",
-"t": "PM prende nove pessoas e apreende 21 kg de drogas em operação de fiscalização de adegas",
-"p": "Nove pessoas foram presas, incluindo dois foragidos da Justiça, durante uma megaoperação da Polícia Militar de São Paulo voltada à fiscalização de 154 adegas na capital paulista entre o fim da tarde de sexta-feira (27) e a madrugada deste sábado (28). Batizada de Operação Impacto Paz e Proteção, a mobilização…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/pm-prende-nove-pessoas-e-apreende-21-kg-de-drogas-em-operacao-de-fiscalizacao-de-adegas/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "02:46",
-"t": "Polícia Civil estoura ponto de distribuição de drogas e apreende quase 200 kg de maconha",
-"p": "A Polícia Civil do Estado de São Paulo identificou um imóvel utilizado para o armazenamento e a distribuição de entorpecentes e apreendeu 199 quilos de maconha nesta quinta-feira (26), em Araraquara, no interior paulista. Durante a ação policial, um homem e uma mulher foram presos em flagrante, e os agentes…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Araraquara"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/policia-civil-estoura-ponto-de-distribuicao-de-drogas-e-apreende-quase-200-kg-de-maconha/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "02:00",
-"t": "Lista de lugares que Tarcísio quer leiloar inclui cadeia e área de pesquisa",
-"p": "Projeto apresentado pelo governador à Assembleia Legislativa de São Paulo (Alesp) pede autorização para vender 58 imóveis e terrenos",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/lista-de-lugares-que-tarcisio-quer-leiloar-inclui-cadeia-e-area-de-pesquisa",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "01:28",
-"t": "Muralha Paulista leva à prisão de indiciado por sequestro, tortura e morte de PM",
-"p": "A Polícia Militar prendeu, na madrugada deste domingo (29), na zona sul de São Paulo, um homem, conhecido como “Boy”, indiciado pela participação no sequestro, tortura e morte da soldado PM Juliane dos Santos Duarte, em agosto de 2018. A identificação foi possível por meio do reconhecimento facial do programa…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/muralha-paulista-leva-a-prisao-de-indiciado-por-sequestro-tortura-e-morte-de-pm/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:05",
-"t": "Segurança financeira: como proteger seu dinheiro em cada compra",
-"p": "Veja como identificar ambientes seguros, proteger senhas e dados pessoais e agir rapidamente diante de fraudes ou movimentações suspeitas em compras físicas e online.",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/seguranca-financeira-como-proteger-seu-dinheiro-em-cada-compra/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "Prefeitura de Prudente inicia recapeamento da Rua Dona Lazinha",
-"p": "",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67833",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "Prudente recebe Jornada do Empreendedorismo com foco no crédito para mulheres",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67832",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "Prefeitura de Prudente lança Campanha Gepac-Gepai 2026/2027",
-"p": "",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67831",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "IV Fórum de Desenvolvimento Rural terá foco no fortalecimento da pecuária leiteira",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67830",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "Juventude e Rotary Rosa dos Ventos promovem ação em Escola Sesi da Vila Real",
-"p": "",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67829",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "Mutirão Cata-Treco recolhe 11 caminhões em ação de combate à dengue em Prudente",
-"p": "",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67828",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "00:00",
-"t": "Seduc estabelece novo horário de funcionamento das Unidades Escolares para 2027",
-"p": "",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67827",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "20:43",
-"t": "Motorista bate em carro estacionado e capota; mulher é socorrida ao pronto-socorro",
-"p": "Uma mulher ficou ferida na manhã desta sexta-feira (27) após perder o controle da direção, atingir a traseira de um veículo estacionado e capotar o automóvel na Rua Porangaba, em Araçatuba (SP). O acidente ocorreu por volta das 10h48 e teve a dinâmica registrada por uma câmera de segurança nas proximidades. A…",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Araçatuba",
-"Porangaba"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/motorista-bate-em-carro-estacionado-e-capota-mulher-e-socorrida-ao-pronto-socorro/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "20:43",
-"t": "Homem sai de carro após colisão e morre atropelado na Rodovia Washington Luís",
-"p": "Um homem de 27 anos morreu na madrugada deste sábado (28) após se envolver em uma colisão entre dois carros, deixar o veículo a pé e ser atropelado na Rodovia Washington Luís (SP-310), em São José do Rio Preto (SP). Até a última atualização do registro, a identidade da vítima ainda não havia sido divulgada. […]",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/homem-sai-de-carro-apos-colisao-e-morre-atropelado-na-rodovia-washington-luis/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "19:50",
-"t": "Justiça mantém prisão de cunhado de estudante morta por prima de 11 anos",
-"p": "Estudante de direito Layza de Souza Simião, de 22 anos, foi esfaqueada após briga familiar. Em resposta, cunhado atirou contra menor e irmã",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/justica-mantem-prisao-de-cunhado-de-estudante-morta-por-prima-de-11-anos",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "19:45",
-"t": "Com água 5°C acima da média, El Niño gera ondas gigantes, fecha 58 portos no mundo e leva marés ao maior nível em mais de 100 anos",
-"p": "O El Niño tem contribuído para a ocorrência de eventos climáticos extremos em diferentes regiões do planeta. No Sudeste Asiático, por exemplo, a seca e o atraso da estação chuvosa agravaram os incêndios florestais na Indonésia neste ano. Já em partes do continente africano, o fenômeno está associado a inundações em…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/com-agua-5c-acima-da-media-el-nino-gera-ondas-gigantes-fecha-58-portos-no-mundo-e-leva-mares-ao-maior-nivel-em-mais-de-100-anos/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "19:28",
-"t": "Polícia Militar de SP resgata aves silvestres mantidas em cativeiro ilegal em Paraisópolis",
-"p": "A Polícia Militar de São Paulo resgatou, neste sábado (28), dez aves silvestres mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul de São Paulo. A ação foi realizada por equipes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do Policiamento Ambiental, com foco no combate ao…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/policia-militar-de-sp-resgata-aves-silvestres-mantidas-em-cativeiro-ilegal-em-paraisopolis/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "19:05",
-"t": "Bolão de 35 cotas ganhou 21 vezes na Quina Friday e soma R$ 39,8 milhões",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Aposta de nove números feita na Bahia acertou as cinco dezenas do concurso 7173 e ainda levou 20 quadras; cada cota fica com cerca de R$ 1,13 milhão.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/quina-7173-aposta-serrinha-ba/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "19:03",
-"t": "Aposta de R$ 2,50 em cidade de 23 mil habitantes leva R$ 39,6 milhões na Quina Friday",
-"p": "Foto: Depositphotos Jogo simples de cinco números, feito em lotérica de Planalto (BA), acertou as dezenas do concurso 7173 e rendeu mais de 15,8 milhões de vezes o valor pago.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Planalto"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/quina-7173-aposta-planalto-ba/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "19:01",
-"t": "Aposta de R$ 6 em cidade de 13 mil habitantes fica a um número da Mega de R$ 82 milhões e leva R$ 40 mil",
-"p": "Foto: Tribuna de Jundiaí / Imagem gerada por IA Jogo simples de seis números feito em lotérica de Rio Bonito do Iguaçu (PR) acertou cinco dezenas do concurso 3092 da Mega-Sena; o prêmio principal acumulou.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/mega-sena-3092-aposta-rio-bonito-do-iguacu-pr/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:58",
-"t": "Bilhete de R$ 168 recebe 18 prêmios e fica a um número da Mega-Sena de R$ 82 milhões",
-"p": "Foto: Depositphotos Aposta de oito números em lotérica de Manaus acertou cinco dezenas no concurso 3092 da Mega-Sena e levou 18 prêmios, entre três quinas e 15 quadras.",
-"tema": "Investimentos",
-"s": "entregue",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/loterias/mega-sena-3092-aposta-manaus-am/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:26",
-"t": "Homem sai de carro após colisão e morre atropelado na Rodovia Washington Luís",
-"p": "Um homem de 27 anos morreu na madrugada deste sábado (28) após se envolver em uma colisão entre dois carros, deixar o veículo a pé e ser atropelado na Rodovia Washington Luís (SP-310), em São José do Rio Preto (SP). Até a última atualização do registro, a identidade da vítima ainda não havia sido divulgada. […]",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/homem-sai-de-carro-apos-colisao-e-morre-atropelado-na-rodovia-washington-luis/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:23",
-"t": "Eleições no São Paulo: Oposição faz maioria no Conselho e Marcelinho vira favorito",
-"p": "Divulgação Confira todos os eleitos no São Paulo para o próximo triênio",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/mais/esportes/eleicoes-no-sao-paulo-oposicao-faz-maioria-no-conselho-e-marcelinho-vira-favorito/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:22",
-"t": "Motorista bate em carro estacionado e capota; mulher é socorrida ao pronto-socorro",
-"p": "Uma mulher ficou ferida na manhã desta sexta-feira (27) após perder o controle da direção, atingir a traseira de um veículo estacionado e capotar o automóvel na Rua Porangaba, em Araçatuba (SP). O acidente ocorreu por volta das 10h48 e teve a dinâmica registrada por uma câmera de segurança nas proximidades. A…",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Araçatuba",
-"Porangaba"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/motorista-bate-em-carro-estacionado-e-capota-mulher-e-socorrida-ao-pronto-socorro/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:15",
-"t": "Rio Grande do Sul volta a ter previsão de tempestades com granizo e ventos acima de 90 km/h poucos dias após passagem de supercélula",
-"p": "O Rio Grande do Sul deve enfrentar uma nova sequência de temporais entre este domingo (29/11) e a próxima terça-feira (1º/12). A previsão inclui granizo, rajadas de vento superiores a 90 km/h e chuva intensa em diferentes regiões do Estado. O alerta foi atualizado pelo Centro de Monitoramento da Defesa Civil…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/rio-grande-do-sul-volta-a-ter-previsao-de-tempestades-com-granizo-e-ventos-acima-de-90-km-h-poucos-dias-apos-passagem-de-supercelula/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:13",
-"t": "Polícia Civil estoura ponto de distribuição de drogas e apreende quase 200 kg de maconha",
-"p": "A Polícia Civil do Estado de São Paulo identificou um imóvel utilizado para o armazenamento e a distribuição de entorpecentes e apreendeu 199 quilos de maconha nesta quinta-feira (26), em Araraquara, no interior paulista. Durante a ação policial, um homem e uma mulher foram presos em flagrante, e os agentes…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Araraquara"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/policia-civil-estoura-ponto-de-distribuicao-de-drogas-e-apreende-quase-200-kg-de-maconha/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:08",
-"t": "PM prende nove pessoas e apreende 21 kg de drogas em operação de fiscalização de adegas",
-"p": "Nove pessoas foram presas, incluindo dois foragidos da Justiça, durante uma megaoperação da Polícia Militar de São Paulo voltada à fiscalização de 154 adegas na capital paulista entre o fim da tarde de sexta-feira (27) e a madrugada deste sábado (28). Batizada de Operação Impacto Paz e Proteção, a mobilização…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/pm-prende-nove-pessoas-e-apreende-21-kg-de-drogas-em-operacao-de-fiscalizacao-de-adegas/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "18:00",
-"t": "Suspeito tenta assaltar motociclista e é morto por policial na Rodovia Anchieta",
-"p": "Reprodução/Artesp Um homem de 23 anos foi morto a tiros após tentar assaltar um motociclista, neste sábado (28), na Rodovia Anchieta, na altura de Santos.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/santos-baixada/suspeito-tenta-assaltar-motociclista-e-e-morto-por-policial-na-rodovia-anchieta/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "17:55",
-"t": "Polícia Militar resgata dez aves silvestres mantidas em cativeiro ilegal",
-"p": "Equipes da Polícia Militar de São Paulo resgataram, neste sábado (28), dez aves silvestres que eram mantidas ilegalmente em cativeiro na comunidade de Paraisópolis, na zona sul da capital paulista. A operação contou com a atuação conjunta de agentes do 16º Batalhão de Polícia Militar Metropolitano (BPM/M) e do…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/policia-militar-resgata-dez-aves-silvestres-mantidas-em-cativeiro-ilegal/",
 "auto": true
 }
 ]
