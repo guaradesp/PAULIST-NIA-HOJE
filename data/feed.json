@@ -1,23 +1,29 @@
 {
-"atualizado": "2026-12-23T22:27:02-03:00",
-"novos_nesta_coleta": 29,
+"atualizado": "2026-12-24T05:49:24-03:00",
+"novos_nesta_coleta": 15,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
+"O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
+"Prefeitura de Presidente Prudente",
 "Prefeitura de Sorocaba",
 "Prefeitura de Santos",
 "Prefeitura de Registro",
@@ -27,23 +33,11 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "O Diário de Mogi",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
 "fonte": "A Tribuna",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
-"fonte": "Diário do Litoral",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
@@ -51,23 +45,139 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Gazeta de Rio Preto",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
-},
-{
-"fonte": "Prefeitura de Presidente Prudente",
-"erro": "<urlopen error timed out>"
 }
 ],
 "itens": [
+{
+"d": "2026-12-24",
+"h": "05:00",
+"t": "Sob a presidência de Danilo, Câmara aprova 459 projetos e garante avanços em várias áreas",
+"p": "Balanço do biênio 2025-2026 destaca iniciativas nas áreas de saúde, direitos das mulheres e modernização do Legislativo.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/sob-a-presidencia-de-danilo-camara-aprova-459-projetos-e-garante-avancos-em-varias-areas/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "05:00",
+"t": "Justiça descarta tese da defesa e condena réu por tráfico na ‘Fazendinha’",
+"p": "Justiça de Marília condenou homem por tráfico de drogas Versão apresentada pelo acusado divergiu das provas reunidas durante a investigação.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/justica-descarta-tese-da-defesa-e-condena-reu-por-trafico-na-fazendinha/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "04:16",
+"t": "‘Lá na Minha Terra’: Almerindo surpreende Rosenda com proposta no capítulo desta sexta-feira (25)",
+"p": "Nesta sexta-feira (25), em ‘Lá na Minha Terra’, Almerindo agradece a Prudência pelo que acredita ter sido um sinal de aprovação ao seu amor por Rosenda. Motivado pelo sentimento, o cobrador surpreende a sertaneja com uma proposta especial. Enquanto isso, Lina observa a movimentação na cidade e desconfia de que…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/la-na-minha-terra-almerindo-surpreende-rosenda-com-proposta-no-capitulo-desta-sexta-feira-25/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "02:30",
+"t": "Homem preso com bombas em SP é um dos líderes de extremistas, diz polícia",
+"p": "Yago Amancio dos Reis, de 30 anos, foi preso em flagrante; artefatos tinham pregos e poderiam causar danos em raio de cinco metros",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/homem-preso-com-bombas-em-sp-e-um-dos-lideres-de-extremistas-diz-policia",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "02:04",
+"t": "Caso Tainara: 1 ano após morte, decisão mantém júri por feminicídio de réu",
+"p": "Tainara morreu em 24 de dezembro de 2025, após ser arrastada na Marginal Tietê. Justiça negou recurso e réu será julgado por feminicídio",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/caso-tainara-1-ano-apos-morte-decisao-mantem-juri-por-feminicidio-de-reu",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "01:35",
+"t": "‘Roque Santeiro’: Forte temporal interrompe procissão em frente à boate Sexus nesta quinta (24)",
+"p": "No capítulo desta quinta-feira (24), em ‘Roque Santeiro’, uma cobrança ousada ao coronel, o caos durante o ato religioso e novos atritos entre casais movimentam a véspera de feriado em Asa Branca. Mesmo diante das tensões acumuladas com o fazendeiro, o forasteiro faz uma exigência direta para assegurar sua moradia,…",
+"tema": "Habitação",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/roque-santeiro-forte-temporal-interrompe-procissao-em-frente-a-boate-sexus-nesta-quinta-24/",
+"auto": true
+},
+{
+"d": "2026-12-24",
+"h": "00:22",
+"t": "IPTU, mudanças e investimentos: o que marcou o 1º semestre em Rio Preto",
+"p": "Gazeta de Rio Preto inicia nesta edição uma retrospectiva dos principais acontecimentos que marcaram Rio Preto ao longo de 2026",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/iptu-mudancas-e-investimentos-o-que-marcou-o-1o-semestre-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "22:30",
+"t": "Zé Felipe se revolta e desafia promotor de Justiça após pedido para retirada de fotos dos filhos das redes sociais: ‘Não vou’",
+"p": "O cantor Zé Felipe, de 28 anos, relatou nesta quarta-feira (23/12) que recebeu um aviso de um promotor de justiça de Goiás solicitando que ele retire das redes sociais, especialmente do Instagram, as publicações em que aparecem os três filhos que tem com Virginia Fonseca, de 27 anos: Maria Alice, de 5, Maria Flor,…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/ze-felipe-se-revolta-e-desafia-promotor-de-justica-apos-pedido-para-retirada-de-fotos-dos-filhos-das-redes-sociais-nao-vou/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "22:16",
+"t": "São Bernardo inicia obra no acesso do km 18 da Anchieta",
+"p": "Prefeitura investe R$ 2,8 milhões e prevê conclusão para março de 2027",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376139/sao-bernardo-inicia-obra-no-acesso-do-km-18-da-anchieta",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "22:15",
+"t": "Governo fecha acordo para oferecer pelo SUS medicamento de R$ 15 mil que ajuda o próprio organismo a combater o câncer",
+"p": "Um medicamento que revolucionou parte do tratamento oncológico, mas cujo alto custo ainda representa uma barreira para milhares de brasileiros, poderá ter sua oferta ampliada no Sistema Único de Saúde (SUS) a partir de 2027. Com preço de pelo menos R$ 15 mil por frasco na rede privada, o Keytruda (pembrolizumabe)…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/governo-fecha-acordo-para-oferecer-pelo-sus-medicamento-de-r-15-mil-que-ajuda-o-proprio-organismo-a-combater-o-cancer/",
+"auto": true
+},
 {
 "d": "2026-12-23",
 "h": "22:04",
@@ -222,6 +332,20 @@
 ],
 "src": "NetCampos",
 "u": "https://www.netcampos.com/noticias/2026/12/concurso-aparecida-13-vagas-inscricoes-18-janeiro-2027.html",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "21:06",
+"t": "Saiu o resultado da Quina 7194 e Lotofácil 3862 desta quarta-feira (23): confira as dezenas sorteadas pela Caixa",
+"p": "A Caixa Econômica Federal sorteou na noite desta quarta-feira (23/12) as dezenas dos concursos 7194 da Quina, com prêmio acumulado em R$ 569 mil, e 3862 da Lotofácil, que pode pagar R$ 5 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7194 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/saiu-o-resultado-da-quina-7194-e-lotofacil-3862-desta-quarta-feira-23-confira-as-dezenas-sorteadas-pela-caixa/",
 "auto": true
 },
 {
@@ -396,6 +520,20 @@
 },
 {
 "d": "2026-12-23",
+"h": "19:39",
+"t": "Defesa Civil de Mogi interdita deck do Pico do Urubu após chuvas comprometerem estrutura",
+"p": "Decisão foi tomada nesta quarta-feira (23); uma empresa será contratada para fazer o diagnóstico completo",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/mogi/defesa-civil-de-mogi-interdita-deck-do-pico-do-urubu-apos-chuvas-comprometerem-estrutura/",
+"auto": true
+},
+{
+"d": "2026-12-23",
 "h": "19:38",
 "t": "Ricardo Nunes escolhe reitor José Vicente como novo secretário de Cultura de São Paulo",
 "p": "",
@@ -406,6 +544,20 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4376123/ricardo-nunes-escolhe-reitor-jose-vicente-como-novo-secretario-de-cultura-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:36",
+"t": "Palco do Réveillon na Paulista custa R$ 3,35 milhões, 31,5% a mais que em 2025, e será montado por empresa desclassificada em licitação",
+"p": "A Prefeitura de São Paulo, por meio da São Paulo Turismo (SPTuris), contratou emergencialmente a SP Eventos Ltda. por R$ 3,35 milhões para montar o palco do Réveillon 2026/2027 na avenida Paulista, na região central da Capital. A empresa havia sido desclassificada do pregão eletrônico aberto para selecionar a…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/palco-do-reveillon-na-paulista-custa-r-335-milhoes-315-a-mais-que-em-2025-e-sera-montado-por-empresa-desclassificada-em-licitacao/",
 "auto": true
 },
 {
@@ -434,6 +586,20 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4376122/chuva-causa-enxurrada-e-destroi-asfalto-em-rua-de-maua",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "19:02",
+"t": "Da Educação Infantil ao 1º ano: veja como ajudar as crianças na transição durante as férias",
+"p": "Com a chegada do recesso escolar, muitas famílias começam a voltar as atenções para o próximo ano letivo — especialmente aquelas que têm filhos encerrando o ciclo da Educação Infantil rumo ao 1º ano do Ensino Fundamental. A passagem marca uma nova etapa no desenvolvimento infantil, trazendo horários mais…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/da-educacao-infantil-ao-1o-ano-veja-como-ajudar-as-criancas-na-transicao-durante-as-ferias/",
 "auto": true
 },
 {
@@ -627,6 +793,20 @@
 ],
 "src": "O Diário de Mogi",
 "u": "https://www.odiariodemogi.net.br/canal/viver-bem/alem-da-tradicao-natalina-6-beneficios-da-uva-para-a-saude/",
+"auto": true
+},
+{
+"d": "2026-12-23",
+"h": "17:02",
+"t": "Em Rio Preto, valor mensal das multas cai 19% e fica em R$ 1,24 milhão",
+"p": "Nova licitação mantém os 45 pontos de fiscalização de velocidade e prevê 20 novos equipamentos para monitorar infrações em cruzamentos",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/em-rio-preto-valor-mensal-das-multas-cai-19-e-fica-em-r-124-milhao/",
 "auto": true
 },
 {
@@ -55505,213 +55685,6 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/marilia-registra-maior-numero-de-mortes-associadas-a-meningite-em-cinco-anos/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:20",
-"t": "Maternidades de Marília terão reforço de quase R$ 1 milhão",
-"p": "Três unidades hospitalares foram contempladas pelo Ministério da Saúde; confira quanto cada uma receberá.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/maternidades-de-marilia-terao-reforco-de-quase-r-1-milhao/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:18",
-"t": "Semana começa com SP em alerta laranja, e a chuva pode somar 130 mm até quarta (2); frente fria está chegando",
-"p": "Oito regiões de São Paulo estão em alerta laranja do INMET neste domingo, com 50 a 100 mm por dia. A Defesa Civil ativou o gabinete de crise do El Niño e projeta chuva persistente até terça. Campinas pode somar 113 mm até quarta.",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"São Paulo",
-"Campinas"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/semana-comeca-com-sp-em-alerta-laranja-e-a-chuva-pode-somar-130-mm-ate-quarta-2-frente-fria-esta-chegando/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:08",
-"t": "Prefeitura de Itu abre concurso público com 94 vagas e salários de até R$ 18,8 mil",
-"p": "Foto: Depositphotos Oportunidades contemplam 95 cargos e exigem escolaridade que vai do ensino fundamental incompleto ao superior; inscrições seguem até fevereiro de 2027",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Itu"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/economia/empregos/concurso-publico-itu-94-vagas-salarios-ate-18-mil/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:03",
-"t": "Prestador de serviços pega notebook de comércio e exige R$ 500 para devolver equipamento em Rio Preto",
-"p": "Um comerciante de 31 anos registrou um boletim de ocorrência por ameaça após um prestador de serviços retirar um notebook de sua empresa de delivery de comida japonesa e exigir R$ 500 para devolvê-lo, na manhã deste sábado (28), no bairro Parque Industrial, em São José do Rio Preto. O equipamento é avaliado em…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/prestador-de-servicos-pega-notebook-de-comercio-e-exige-r-500-para-devolver-equipamento-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:01",
-"t": "Motorista embriagado bate na traseira de moto da GCM e fere agente na Avenida Philadelpho, em Rio Preto",
-"p": "Um guarda civil municipal de 41 anos ficou ferido após a motocicleta oficial da corporação ser atingida na traseira por um carro na noite deste sábado (28), na Avenida Philadelpho Manoel Gouveia Neto, em São José do Rio Preto. O condutor do automóvel, um montador de 46 anos, realizou o teste do bafômetro, que…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/motorista-embriagado-bate-na-traseira-de-moto-da-gcm-e-fere-agente-na-avenida-philadelpho-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:00",
-"t": "Pedágio na Anchieta-Imigrantes passa a ser cobrado por pórticos em 1º de dezembro e terá tarifa de até R$ 40,60",
-"p": "O Sistema Anchieta-Imigrantes (SAI) começa a operar com pórticos eletrônicos de cobrança em 1º de dezembro, substituindo as praças físicas nas rodovias Anchieta e Imigrantes. Com a mudança, veículos de passeio pagarão R$ 20,30 por sentido. O valor total de ida e volta continuará em R$ 40,60. A nova tecnologia…",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/pedagio-na-anchieta-imigrantes-passa-a-ser-cobrado-por-porticos-em-1o-de-dezembro-e-tera-tarifa-de-ate-r-4060/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "11:00",
-"t": "Construção civil supera 200 mil novos empregos em 2026 e litoral de SP vive expectativa com obras residenciais e projetos bilionários",
-"p": "A construção civil brasileira encerrou os primeiros nove meses de 2026 com saldo positivo de 207.434 empregos com carteira assinada, segundo dados do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged), do Ministério do Trabalho e Emprego (MTE). O desempenho coloca o setor entre os principais…",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/construcao-civil-supera-200-mil-novos-empregos-em-2026-e-litoral-de-sp-vive-expectativa-com-obras-residenciais-e-projetos-bilionarios/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:59",
-"t": "Mega-Sena sorteia R$ 82 milhões neste domingo (29); acompanhe ao vivo",
-"p": "Concurso 3.092 da Mega-Sena ocorre às 11h, em São Paulo, após prêmio acumular na última quinta-feira; aposta simples custa R$ 6,00 e pode ser feita com seis números",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/mega-sena-sorteia-82-milhoes-neste-domingo-29-acompanhe-ao-vivo/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:54",
-"t": "Justiça de SP manda barragem abrir comportas em temporais sob pena de multa",
-"p": "Operada pela empresa Raízen, a Barragem Leopoldina fica na região do Rio Capivari, entre Rafard e Capivari, no interior de São Paulo",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Rafard"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/justica-de-sp-manda-barragem-abrir-comportas-em-temporais-sob-pena-de-multa",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:50",
-"t": "Motorista de caminhão-pipa é agredido durante serviço de limpeza em Rio Preto",
-"p": "Trabalhador relata ter sido atacado com socos e chutes após discussão com comerciante; esposa do suspeito também teria participado das agressões",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/motorista-de-caminhao-pipa-e-agredido-durante-servico-de-limpeza-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:47",
-"t": "Jundiaí conclui etapa de definição das propostas que irão compor o Plano Municipal de Educação 2026-2036",
-"p": "Foto: Prefeitura de Jundiaí Plenária realizada no Complexo Argos reuniu representantes da Educação e da sociedade civil para votar propostas que vão orientar as políticas educacionais do município até 2036",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/cidades/jundiai/plano-municipal-educacao-jundiai-2026-2036-2/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:31",
-"t": "Mãe de Lorenzo emociona com vídeo em homenagem ao filho que faria oito anos",
-"p": "Menino assassinado em fevereiro de 2024, no distrito de Lácio, teve a memória eternizada no nome da escola onde estudava.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/mae-de-lorenzo-emociona-com-video-em-homenagem-ao-filho-que-faria-oito-anos/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:31",
-"t": "Comerciante paga R$ 500 para recuperar notebook em Rio Preto",
-"p": "Ex-prestador de serviço teria levado equipamento avaliado em R$ 2,5 mil e exigido pagamento para devolvê-lo após divergência sobre valor de trabalho",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/comerciante-paga-r-500-para-recuperar-notebook-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:29",
-"t": "1º pagamento do 13º salário: confira regras, calendário e como calcular a parcela sem descontos",
-"p": "Depósito da cota inicial deve ser feito até 30 de novembro sem retenções de impostos; segunda parcela com descontos ocorre até 18 de dezembro",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/economia/1o-pagamento-do-13o-salario-regras-calendario-calculos/",
-"auto": true
-},
-{
-"d": "2026-11-29",
-"h": "10:20",
-"t": "Idoso denuncia dívida de R$ 38 mil após baixar aplicativo em Marília",
-"p": "Ocorrência foi registrada na CPJ e será apurada pela Polícia Civil de Marília Vítima diz que precisou trocar de celular e constatou movimentações financeiras não reconhecidas na conta bancária.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/idoso-denuncia-divida-de-r-38-mil-apos-baixar-aplicativo-em-marilia/",
 "auto": true
 }
 ]
