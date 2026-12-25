@@ -3,6 +3,636 @@
 "itens": [
 {
 "d": "2026-12-25",
+"h": "14:39",
+"t": "Polícia investiga restos mortais encontrados em tambor no Vale do Ribeira",
+"p": "Partes de membros inferiores foram localizadas em recipiente no aterro municipal; material foi encaminhado ao IML para exames periciais",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Ribeira"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/policia-investiga-restos-mortais-encontrados-em-tambor-no-vale-do-ribeira.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "14:33",
+"t": "Homem de 60 anos morre após suspeita de engasgo com pedaço de carne no Natal em Rio Preto",
+"p": "Um homem de 60 anos morreu na madrugada desta sexta-feira (25), dia de Natal, após apresentar um possível quadro de engasgo com um pedaço de carne, em São José do Rio Preto. De acordo com o boletim de ocorrência, a vítima foi socorrida e encaminhada à Unidade de Pronto Atendimento (UPA) Santo Antônio, onde recebeu […]",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-de-60-anos-morre-apos-suspeita-de-engasgo-com-pedaco-de-carne-no-natal-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "14:30",
+"t": "Polícia Militar realiza 103 fiscalizações de detentos da “saidinha” na noite de Natal e registra cinco descumprimentos na região de Catanduva",
+"p": "Durante a noite de quinta-feira (24) e a madrugada desta sexta-feira (25), dia de Natal, a Polícia Militar intensificou a fiscalização de beneficiários da saída temporária nos 16 municípios da área de atuação do 30º Batalhão de Polícia Militar do Interior (30º BPM/I), sediado em Catanduva. Ao todo, as equipes…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Catanduva"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-militar-realiza-103-fiscalizacoes-de-detentos-da-saidinha-na-noite-de-natal-e-registra-cinco-descumprimentos-na-regiao-de-catanduva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "14:09",
+"t": "Anchieta-Imigrantes tem tráfego tranquilo neste início de tarde de Natal mas condições podem mudar; acompanhe situação das rodovias ao vivo",
+"p": "Quem pretende viajar entre São Paulo e a Baixada Santista neste Natal encontra boas condições de tráfego no Sistema Anchieta-Imigrantes. Segundo a Ecovias, as principais rodovias monitoradas apresentam fluxo normal, conforme atualização consultada às 13h41 desta sexta-feira (25). Apesar da situação tranquila, o…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/anchieta-imigrantes-tem-trafego-tranquilo-neste-inicio-de-tarde-de-natal-mas-condicoes-podem-mudar-acompanhe-situacao-das-rodovias-ao-vivo/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "14:01",
+"t": "SP: em missa de Natal, arcebispo de Aparecida apela à solidariedade",
+"p": "Dom Mário Antônio defendeu ações de solidariedade e o combate às injustiças durante missa de Natal no Santuário Nacional de Aparecida",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Aparecida"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sp-em-missa-de-natal-arcebispo-de-aparecida-apela-a-solidariedade",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:43",
+"t": "Bom Prato: confira o funcionamento dos restaurantes neste fim de semana",
+"p": "O Bom Prato, programa do Governo de São Paulo coordenado pela Secretaria de Desenvolvimento Social (SEDS), terá alterações no funcionamento neste sábado (26) e domingo (27). Os restaurantes do Brás, Lapa, Campinas, Santo Amaro, Capão Redondo, Tucuruvi e Itaquera, na capital, estarão abertos no sábado (26).…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/bom-prato-confira-o-funcionamento-dos-restaurantes-neste-fim-de-semana-2/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:43",
+"t": "SP orienta sobre prevenção de acidentes com crianças durante as férias e as festas de fim de ano",
+"p": "Com a chegada das férias escolares e das festas de fim de ano, a Secretaria de Estado da Saúde de São Paulo (SES-SP) orienta pais e responsáveis a redobrarem os cuidados com a segurança das crianças. O período, marcado por atividades ao ar livre, viagens, encontros familiares e troca de presentes, exige atenção…",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sp-orienta-sobre-prevencao-de-acidentes-com-criancas-durante-as-ferias-e-as-festas-de-fim-de-ano/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:43",
+"t": "Operação Verão Integrada: Governo de SP intensifica vistorias no litoral e vai monitorar praias com satélite e IA",
+"p": "A Companhia Ambiental do Estado de São Paulo (Cetesb), vinculada à Secretaria de Meio Ambiente, Infraestrutura e Logística (Semil), vai realizar 76 vistorias em estruturas de saneamento do litoral paulista durante a temporada de verão. O plano de atuação preventiva prevê ainda um protocolo de resposta rápida a…",
+"tema": "Saneamento",
+"s": "anunciado",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:40",
+"t": "Não gostou do presente de Natal? Lei permite devolver compra pela internet e receber dinheiro de volta",
+"p": "Com a chegada do Natal, a troca de presentes faz parte da tradição de muitas famílias. Mas nem sempre a escolha agrada: roupas podem não servir, produtos podem ser diferentes do esperado e alguns itens simplesmente não correspondem ao gosto de quem recebe. Para quem pretende devolver um presente comprado pela…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/nao-gostou-do-presente-de-natal-lei-permite-devolver-compra-pela-internet-e-receber-dinheiro-de-volta/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:23",
+"t": "Perícia vai analisar se restos mortais achados em aterro são de 1 só pessoa",
+"p": "Cerca de 15 fragmentos de pernas e pés humanos estavam em tambor por um prestador de serviços; caso foi registrado como morte suspeita",
+"tema": "Geral",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/pericia-vai-analisar-se-restos-mortais-achados-em-aterro-sao-de-1-so-pessoa",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:23",
+"t": "Vai atravessar de balsa entre Bertioga e Guarujá? Confira a espera nesta tarde de Natal",
+"p": "Travessia funciona 24 horas, com cobrança nos dois sentidos; carros, motos e veículos de dois eixos podem embarcar, conforme as regras do feriado",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Bertioga",
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/balsas/bertioga-guaruja/vai-atravessar-de-balsa-entre-bertioga-e-guaruja-confira-a-espera-nesta-tarde-de-natal.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:16",
+"t": "Prefeitura de cidade no litoral de SP mobiliza força-tarefa com quatro setores para barrar alimentos irregulares na cidade",
+"p": "A Prefeitura de Bertioga realizou, nesta quarta-feira (23), uma operação de fiscalização para combater a venda de alimentos sem procedência no município. A ação mobilizou equipes de diferentes secretarias e teve como objetivo identificar possíveis irregularidades, ordenar os espaços públicos e ampliar a segurança…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Bertioga"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/prefeitura-de-cidade-no-litoral-de-sp-mobiliza-forca-tarefa-com-quatro-setores-para-barrar-alimentos-irregulares-na-cidade/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:10",
+"t": "Confira as condições da rodovia Presidente Dutra neste feriado de Natal",
+"p": "Motoristas encontram trânsito livre no trecho consultado entre Seropédica, no Rio de Janeiro, e São Paulo, conforme atualização das 13h",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/br-116-dutra/confira-as-condicoes-da-rodovia-presidente-dutra-neste-feriado-de-natal.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:07",
+"t": "Vai utilizar a balsa nesta tarde de Natal? Confira a espera entre Santos e Guarujá",
+"p": "Travessia opera 24 horas; a tarifa é cobrada no Guarujá, e pedestres e ciclistas têm gratuidade; a espera varia conforme a demanda nesta sexta-feira (25)",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/balsas/santos-guaruja/vai-utilizar-a-balsa-nesta-tarde-de-natal-confira-a-espera-entre-santos-e-guaruja.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:05",
+"t": "Seguranças ficam feridos após ataque a tiros em terminal ferroviário de SP",
+"p": "Caso aconteceu na noite de quinta-feira (24/12) em Cubatão, na Baixada; dois seguranças foram atingidos por estilhaços de vidro",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/segurancas-ficam-feridos-apos-ataque-a-tiros-em-terminal-ferroviario-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "13:02",
+"t": "Confira as condições da rodovia Padre Manoel da Nóbrega neste feriado de Natal",
+"p": "Motoristas encontram trânsito livre nos dois sentidos da rodovia SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/confira-as-condicoes-da-rodovia-padre-manoel-da-nobrega-neste-feriado-de-natal.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "12:43",
+"t": "Cetesb autoriza Sabesp a construir estação de tratamento de esgoto em São Sebastião",
+"p": "SP Águas afirma que declaração de viabilidade não libera despejo de efluentes no Rio Camburi; Sabesp prevê concluir sistema de esgotamento sanitário no segundo semestre de 2027",
+"tema": "Saneamento",
+"s": "anunciado",
+"c": [
+"São Sebastião"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/saosebastiao/cetesb-autoriza-sabesp-a-construir-estacao-de-tratamento-de-esgoto-em-sao-sebastiao.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "12:33",
+"t": "Desabamento em Franco da Rocha: polícia considera ex-vereador foragido",
+"p": "Ex-vereador Toninho Lopes não foi localizado pela polícia; ele é responsável por obra irregular ao lado de casa que desabou e matou 3",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Franco da Rocha"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/desabamento-em-franco-da-rocha-policia-considera-ex-vereador-foragido",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "12:06",
+"t": "Um em cada cinco passageiros do banco traseiro viaja sem cinto de segurança nas rodovias paulistas",
+"p": "Foto: Depositphotos Pesquisa da Motiva, que observou 150 mil veículos, aponta comportamentos de risco nas estradas, incluindo o Sistema Anhanguera-Bandeirantes.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/brasil/passageiros-sem-cinto-de-seguranca-rodovias-paulistas/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "12:00",
+"t": "Motorista abandona HB20 após atropelar ciclista que morreu em rodovia de Itanhaém",
+"p": "Reprodução/Instagram @ seiquepossovenceritanhaem2 O ciclista morreu após ser atingido na altura do km 318,9 da Padre Manoel da Nóbrega, em Itanhaém.",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Itanhaém"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/policia/motorista-abandona-hb20-apos-atropelar-ciclista-que-morreu-em-rodovia/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "12:00",
+"t": "Praia Grande distribuirá 500 mil sacolinhas para banhistas até o Carnaval",
+"p": "Jairo Marques/Prefeitura de Praia Grande Programa Praia Limpa da Pé percorre as praias da Cidade com ações de conscientização e reforço na coleta de resíduos.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/praia-grande-distribuira-500-mil-sacolinhas-para-banhistas-ate-o-carnaval/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:57",
+"t": "Nova variante da Covid-19 é detectada em 17 estados e avança pelo Brasil, diz Fiocruz",
+"p": "Linhagem PJ.2.1 foi identificada em 17 unidades da federação e representa 66% das amostras do coronavírus sequenciadas no país entre novembro e dezembro",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/saude/nova-variante-da-covid-19-e-detectada-em-17-estados-e-avanca-pelo-brasil-diz-fiocruz/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:43",
+"t": "Mulher morre e quatro ficam feridos após acidente entre ônibus e carro em Itaquaquecetuba",
+"p": "Motorista do carro não tinha habilitação, de acordo com a Secretaria de Segurança Pública (SSP)",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Itaquaquecetuba"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/mulher-morre-e-quatro-ficam-feridos-apos-acidente-entre-onibus-e-carro-em-itaquaquecetuba/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:43",
+"t": "Ainda dá tempo! Veja onde ir à missa de Natal nesta sexta",
+"p": "Programação inclui missas na Catedral, na Basílica e em diversas paróquias de Ribeirão Preto, a partir das 17h",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ainda-da-tempo-veja-onde-ir-a-missa-de-natal-nesta-sexta/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:39",
+"t": "Em Rio Grande da Serra, aposta de R$ 3 rende R$ 14.469 na Quina",
+"p": "Ao todo, três apostas da região foram premiadas em dois concursos, somando R$ 18.425,90",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Rio Grande da Serra"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376263/em-rio-grande-da-serra-aposta-de-rs-3-rende-rs-14-469-na-quina",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:38",
+"t": "Natal sem água: moradores da região denunciam falta de abastecimento há uma semana",
+"p": "Em 2025 foram 18 dias sem água na cidade; moradores relatam problema crônico no abastecimento de água",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/natal-sem-agua-moradores-da-regiao-denunciam-falta-de-abastecimento-ha-uma-semana/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:36",
+"t": "Criança de 2 anos é resgatada após ficar trancada no carro em rodovia de SP",
+"p": "Caso aconteceu na Rodovia Presidente Dutra, em Guarulhos, na Grande São Paulo, na manhã desta sexta-feira (25/12)",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Guarulhos"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/crianca-de-2-anos-e-resgatada-apos-ficar-trancada-no-carro-em-rodovia-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:33",
+"t": "Câmara de Jundiaí homenageia profissionais do SAMU e do SAEC",
+"p": "Foto: Divulgação/Câmara Municipal de Jundiaí Reconhecimento também prestou homenagem póstuma a três condutores de ambulância que atuaram nos serviços de saúde do município.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/politica/camara-de-jundiai-homenageia-profissionais-do-samu-e-do-saec/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:30",
+"t": "Cidade pede 570 ursinhos para crianças no Natal, recebe mais de 4 mil e surpreende com solidariedade",
+"p": "Uma campanha de Natal em Plymouth, na Inglaterra, superou todas as expectativas e transformou uma sala em um verdadeiro mar de ursinhos de pelúcia. A prefeitura pediu 570 brinquedos para presentear crianças e adolescentes que vivem sob cuidados do serviço de acolhimento da cidade, mas recebeu mais de 4 mil…",
+"tema": "Política",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/cidade-pede-570-ursinhos-para-criancas-no-natal-recebe-mais-de-4-mil-e-surpreende-com-solidariedade/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:23",
+"t": "Adolescente de 16 anos morre afogado na prainha em Salto Grande",
+"p": "Profundidade e baixa visibilidade da água exigiram técnicas especializadas dos bombeiros para a retirada do corpo.",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Salto Grande"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/adolescente-de-16-anos-morre-afogado-na-prainha-em-salto-grande/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:11",
+"t": "Veja quais bairros podem ter falta d’água neste Natal",
+"p": "Quedas de energia afetam três poços em Ribeirão Preto e podem deixar bairros sem água; dois equipamentos já foram religados",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-quais-bairros-podem-ter-falta-dagua-neste-natal/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:05",
+"t": "Sob intervenção, empresas de ônibus de SP são alvo de investigação da CGM",
+"p": "Controladoria Geral do Município instaurou nesta semana Processo Administrativo de Responsabilização contra Transwolff e Transunião",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sob-intervencao-empresas-de-onibus-de-sp-sao-alvo-de-investigacao-da-cgm",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "11:00",
+"t": "Criança de 2 anos fica presa em veículo após parada rápida e mobiliza equipes na Via Dutra",
+"p": "Uma criança de 2 anos foi resgatada com segurança após ficar presa dentro de uma caminhonete na Via Dutra, em Guarulhos, na Grande São Paulo. O atendimento levou 22 minutos após o acionamento das equipes da concessionária RioSP. O caso aconteceu no km 207 da BR-116, no sentido Sul, durante uma parada no…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarulhos"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/crianca-de-2-anos-fica-presa-em-veiculo-apos-parada-rapida-e-mobiliza-equipes-na-via-dutra/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "10:29",
+"t": "São Paulo vive otimismo para contratar Kanu; entenda os detalhes da negociação",
+"p": "Fotos: Rafael Rodrigues/EC Bahia A contratação de um zagueiro destro é uma das prioridades do clube para 2027",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-vive-otimismo-para-contratar-kanu-entenda-os-detalhes-da-negociacao/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "10:27",
+"t": "Onda de calor mantém temperaturas elevadas em SP durante o Natal",
+"p": "Segundo a Defesa Civil, os termômetros podem chegar a 39°C em algumas regiões do interior até domingo (27)",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/onda-de-calor-mantem-temperaturas-elevadas-em-sp-durante-o-natal/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "10:20",
+"t": "Secretário é preso e exonerado por descumprir protetiva",
+"p": "Justiça decretou prisão preventiva por suspeita de descumprimento de medidas protetivas concedidas à ex-companheira.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/secretario-de-tupa-e-preso-e-exonerado-em-investigacao-por-violencia-domestica/",
+"auto": true,
+"org": "Prefeitura"
+},
+{
+"d": "2026-12-25",
+"h": "10:03",
+"t": "‘Estamos preparando Marília para os próximos 50 anos’, afirma Vinicius",
+"p": "Em entrevista exclusiva ao Marília Notícia, prefeito faz balanço dos dois primeiros anos de mandato e detalha os projetos previstos até 2028.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/estamos-preparando-marilia-para-os-proximos-50-anos-afirma-vinicius/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "09:06",
+"t": "Cinco turistas são resgatados em situação de perigo no mar em praia de Guarujá; assista vídeo",
+"p": "Grupo estava próximo à ilha Pompeba e foi retirado da água por guarda-vidas; vítimas vieram de Franca e Serrana, no interior paulista",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Guarujá",
+"Franca"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/seguranca/cinco-turistas-sao-resgatados-em-situacao-de-perigo-no-mar-de-praia-em-guaruja-assista-video.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "09:04",
+"t": "Obituário | Falecimentos registrados nesta sexta-feira (25/12) em Marília e região",
+"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta sexta-feira, 25 de dezembro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-sexta-feira-25-12-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "09:03",
+"t": "Com escala 5x2, ônibus de SP vão circular sem cobradores nos fins de semana",
+"p": "Medida, que passa a valer neste sábado (26), atinge 340 linhas aos sábados e toda a frota aos domingos; não haverá demissões, diz prefeitura",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/com-escala-5x2-onibus-de-sp-vao-circular-sem-cobradores-nos-fins-de-semana",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "08:54",
+"t": "Operação policial mira suspeito de organizar o “Bololô de Natal” em Votuporanga",
+"p": "Polícias Civil e Militar cumpriram mandado de busca e apreensão na véspera de Natal e reforçaram a fiscalização para coibir irregularidades no trânsito e perturbação do sossego. Da Redação Uma operação conjunta das polícias Civil e Militar foi realizada na tarde desta quinta-feira (24), véspera de Natal, em…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/operacao-policial-mira-suspeito-de-organizar-o-bololo-de-natal-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "08:30",
+"t": "Operação conjunta das Polícias Militar e Civil mira suspeito de organizar o “Bololô de Natal” em Votuporanga",
+"p": "Uma operação integrada entre as Polícias Militar e Civil movimentou Votuporanga na tarde desta quinta-feira (24), véspera de Natal, com o cumprimento de um mandado judicial de busca e apreensão na residência de um suspeito apontado como organizador do chamado “Bololô de Natal”. O evento clandestino tem gerado…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/operacao-conjunta-das-policias-militar-e-civil-mira-suspeito-de-organizar-o-bololo-de-natal-em-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "08:29",
+"t": "Empresário denuncia vizinho por injúria e ameaças de morte após discussão em grupo de WhatsApp em Rio Preto",
+"p": "Um empresário de 49 anos registrou um boletim de ocorrência contra um vizinho, de 46 anos, após sofrer ofensas e ameaças de morte durante a madrugada de quarta-feira (23), no Residencial Gaivota II, em São José do Rio Preto. Segundo o relato formalizado à Polícia Civil, o conflito teve início após provocações em um…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/empresario-denuncia-vizinho-por-injuria-e-ameacas-de-morte-apos-discussao-em-grupo-de-whatsapp-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "08:23",
+"t": "Madrugada de Natal tem dois mortos em grave acidente na Castello Branco",
+"p": "Colisão traseira ocorreu na Rodovia Castello Branco, no trecho de Itu, no interior de SP; outras três pessoas ficaram gravemente feridas",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Itu"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/madrugada-de-natal-tem-dois-mortos-em-grave-acidente-na-castello-branco",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "08:19",
+"t": "Passageiro de 25 anos é preso com munições durante abordagem na Rodovia Washington Luís, em Rio Preto",
+"p": "Um jovem de 25 anos foi preso em flagrante por porte ilegal de munições na madrugada desta quinta-feira (24), durante uma fiscalização da Polícia Militar Rodoviária na Rodovia Washington Luís (SP-310), em São José do Rio Preto. A abordagem ocorreu no quilômetro 444, no Jardim São Marcos, a cerca de 100 metros da…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/passageiro-de-25-anos-e-preso-com-municoes-durante-abordagem-na-rodovia-washington-luis-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "08:07",
+"t": "Rodovia Floriano Rodrigues Pinheiro tem tráfego normal na manhã desta sexta (25)",
+"p": "Tráfego segue regular nos dois sentidos entre Taubaté e Campos do Jordão, com atenção para possibilidade de neblina no trecho de serra da rodovia",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campos do Jordão",
+"Taubaté"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/sp-123-floriano-rodrigues-pinheiro/rodovia-floriano-rodrigues-pinheiro-tem-trafego-normal-na-manha-desta-sexta-25.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
 "h": "07:12",
 "t": "Santos aposta em contrato de 2 anos por lateral",
 "p": "Divulgação / Santos A intenção do Peixe é assinar um pré-contrato em janeiro de 2027",
@@ -4054,6 +4684,456 @@
 },
 {
 "d": "2026-12-23",
+"h": "06:00",
+"t": "Andradina: Estabelece o valor da Unidade Fiscal do Município (UFM), para o exercício de 2027",
+"p": "Decreto nº 8.100, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Andradina"
+],
+"src": "Diário Oficial de Andradina",
+"u": "https://data.queridodiario.ok.org.br/3502101/2026-12-23/ee8f42bc7514f465a53fc7a798e28a0ba1c834f6.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.100",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Andradina: Estabelece o valor da Contribuição",
+"p": "Decreto nº 8.101, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Andradina"
+],
+"src": "Diário Oficial de Andradina",
+"u": "https://data.queridodiario.ok.org.br/3502101/2026-12-23/ee8f42bc7514f465a53fc7a798e28a0ba1c834f6.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.101",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Bragança Paulista: Regulamenta a Lei Complementar nº 1037, de 11 de dezembro de 2026, que dispõe sobre o enquadramento d o s p r o f e s s o r e s d e a p o i o educacional como profissionais da carreira do magistério",
+"p": "Decreto nº 5.113, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Bragança Paulista"
+],
+"src": "Diário Oficial de Bragança Paulista",
+"u": "https://data.queridodiario.ok.org.br/3507605/2026-12-23/ad61b683d1796148017f45d0047723cfada81a71.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.113",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Bragança Paulista: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Bragança Paulista"
+],
+"src": "Diário Oficial de Bragança Paulista",
+"u": "https://data.queridodiario.ok.org.br/3507605/2026-12-23/3fb3f92d917902fb9a24ea2b5d3ef2e7d7fbd95f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Botucatu: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Botucatu"
+],
+"src": "Diário Oficial de Botucatu",
+"u": "https://data.queridodiario.ok.org.br/3507506/2026-12-23/0ecec93cba52a0079451c5d741a385de1f6284b6.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Charqueada: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Charqueada"
+],
+"src": "Diário Oficial de Charqueada",
+"u": "https://data.queridodiario.ok.org.br/3511706/2026-12-23/8f154e33c7ce12a3926d14b73d1335404400878d.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Guaraçaí: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Guaraçaí"
+],
+"src": "Diário Oficial de Guaraçaí",
+"u": "https://data.queridodiario.ok.org.br/3517802/2026-12-23/94b5a88973ba2ff18cdf099bab8408d819643fcd.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "João Ramalho: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"João Ramalho"
+],
+"src": "Diário Oficial de João Ramalho",
+"u": "https://data.queridodiario.ok.org.br/3525607/2026-12-23/14d4056534b2b9321e3f37fff1752c32aa07fd73.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Monte Mor: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Monte Mor"
+],
+"src": "Diário Oficial de Monte Mor",
+"u": "https://data.queridodiario.ok.org.br/3531803/2026-12-23/4525ae3ca8b03c331044ea9814125e150b7c7764.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Parisi: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Parisi"
+],
+"src": "Diário Oficial de Parisi",
+"u": "https://data.queridodiario.ok.org.br/3536257/2026-12-23/1a9cd4fe78a726d6315329380e39112ddf2a0ca3.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Nhandeara: Dispõe sobre a compatibilização da programação financeira e o Cronograma de Execução Mensal de Desembolso para o exercício de 2027) ANTONIO MARQUES",
+"p": "Decreto nº 4.486, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Nhandeara"
+],
+"src": "Diário Oficial de Nhandeara",
+"u": "https://data.queridodiario.ok.org.br/3532603/2026-12-23/e019a8dff209c0fdbf0112af343fff69bfec2ce2.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.486",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Pratânia: Abre o crédito adicional no valor de R$ 455.654,21 (quatrocentos e cinquenta e cinco mil, seiscentos e cinquenta e quatro reais e vinte e um centavos)",
+"p": "Decreto nº 58, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Pratânia"
+],
+"src": "Diário Oficial de Pratânia",
+"u": "https://data.queridodiario.ok.org.br/3541059/2026-12-23/8bd73c5dcf3a19a4763d5be730edcab11e927226.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 58",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Pratânia: Abre o crédito adicional no valor de R$ 14",
+"p": "Decreto nº 61, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Pratânia"
+],
+"src": "Diário Oficial de Pratânia",
+"u": "https://data.queridodiario.ok.org.br/3541059/2026-12-23/8bd73c5dcf3a19a4763d5be730edcab11e927226.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 61",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Porangaba: Dispõe sobre alteração orçamentária conforme Lei nº 252 de 03/12/2025",
+"p": "Decreto nº 67, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Porangaba"
+],
+"src": "Diário Oficial de Porangaba",
+"u": "https://data.queridodiario.ok.org.br/3540507/2026-12-23/2470ed4d867f64e2e0544270cf7c1b6fe86d547f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 67",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Poloni: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Poloni"
+],
+"src": "Diário Oficial de Poloni",
+"u": "https://data.queridodiario.ok.org.br/3539905/2026-12-23/64329783d40c47d029247eec108e07dcef9c2fcc.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Salto: Altera a composição do Conselho Municipal de Acompanhamento e Controle Social do FUNDEB",
+"p": "Decreto nº 463, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-23/2a892095386674b5adafca4c28f01c0f64fea18c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 463",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 552.262,00 e dá outras providências",
+"p": "Decreto nº 464, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-23/cbd8e52056f935b8639ac69fec195a43cca823fd.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 464",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 24.281,00 e dá outras providências",
+"p": "Decreto nº 465, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-23/cbd8e52056f935b8639ac69fec195a43cca823fd.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 465",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 684.608,00 e dá outras providências",
+"p": "Decreto nº 466, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Salto"
+],
+"src": "Diário Oficial de Salto",
+"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-23/cbd8e52056f935b8639ac69fec195a43cca823fd.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 466",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "São Bernardo do Campo: Dispõe sobre suplementação de dotações orçamentárias",
+"p": "Decreto nº 23.457, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário Oficial de São Bernardo do Campo",
+"u": "https://data.queridodiario.ok.org.br/3548708/2026-12-23/1a13602c92c06c9316377852bfacd6f3080e7214.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 23.457",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "São Bernardo do Campo: Revoga o Decreto Municipal nº 12.126, de 15 de agosto de 1995, que dispõe sobre permissão de uso de próprio Municipal à Delegacia Seccional de Polícia de São Bernardo do Campo",
+"p": "Decreto nº 23.451, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário Oficial de São Bernardo do Campo",
+"u": "https://data.queridodiario.ok.org.br/3548708/2026-12-23/a29e794509d5a6ef1d99cc639d028a66b0237494.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 23.451",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "São Bernardo do Campo: Dispõe sobre alteração do Decreto Municipal nº 19.685, de 20 de junho de 2016, que regulamenta",
+"p": "Decreto nº 23.452, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário Oficial de São Bernardo do Campo",
+"u": "https://data.queridodiario.ok.org.br/3548708/2026-12-23/a29e794509d5a6ef1d99cc639d028a66b0237494.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 23.452",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Taubaté: Dispõe sobre a dispensa excepcional da abertura de pauta e da elaboração e publicação do calendário de atividades e eventos do Teatro Metrópole para o primeiro semestre de 2027",
+"p": "Decreto nº 16.549, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Taubaté"
+],
+"src": "Diário Oficial de Taubaté",
+"u": "https://data.queridodiario.ok.org.br/3554102/2026-12-23/b13cc7c5e74a08cec2886fc2853a2c608aa5912a.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 16.549",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Taubaté: Dispõe sobre a fixação da Unidade Fiscal do Município de Taubaté",
+"p": "Decreto nº 16.550, publicado no Diário Oficial do município em 23/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Taubaté"
+],
+"src": "Diário Oficial de Taubaté",
+"u": "https://data.queridodiario.ok.org.br/3554102/2026-12-23/b13cc7c5e74a08cec2886fc2853a2c608aa5912a.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 16.550",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
+"h": "06:00",
+"t": "Valinhos: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 23/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Valinhos"
+],
+"src": "Diário Oficial de Valinhos",
+"u": "https://data.queridodiario.ok.org.br/3556206/2026-12-23/7b18ab35d947bbb1243f50d0cef0df700c14a234.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 23/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-23",
 "h": "02:40",
 "t": "PCC: motel suspeito de lavar dinheiro do tráfico movimentou R$ 30 milhões",
 "p": "Polícia Civil aponta empresário como dono oculto de estabelecimentos em nome de terceiros; motel de São Vicente registrou R$ 29,8 milhões",
@@ -6938,6 +8018,402 @@
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/mais-de-106-mil-veiculos-devem-passar-pela-washington-luis-na-regiao-durante-o-natal/",
 "auto": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Araçariguama: Altera o Decreto nº 5.062, de 24 de novembro de 2025, que dispõe sobre a nomeação dos membros do Conselho Municipal de Alimentação Escolar - CAE",
+"p": "Decreto nº 5245, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Araçariguama"
+],
+"src": "Diário Oficial de Araçariguama",
+"u": "https://data.queridodiario.ok.org.br/3502754/2026-12-22/14d121235a9f4968956c737653c3371e2b9efdbf.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5245",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Alto Alegre: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 22/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Alto Alegre"
+],
+"src": "Diário Oficial de Alto Alegre",
+"u": "https://data.queridodiario.ok.org.br/3501103/2026-12-22/13ebaf3e26783ba70ee0e3b99fd5a0e766e4f4b7.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 22/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Bragança Paulista: Altera o Decreto nº 4.784, 26 de agosto de 2025, que “Dispõe sobre a nomeação de membros para compor o Conselho Municipal de Esporte e Lazer – COMEL, em conformidade com de Lei nº 4.033",
+"p": "Decreto nº 5.111, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Bragança Paulista"
+],
+"src": "Diário Oficial de Bragança Paulista",
+"u": "https://data.queridodiario.ok.org.br/3507605/2026-12-22/c359051fb15b52288bd2ca416f16ac47b2163d5c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.111",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Bragança Paulista: Dispõe sobre a nomeação de membros para compor o Conselho Municipal de Esporte e Lazer – COMEL, em conformidade com de Lei nº 4.033",
+"p": "Decreto nº 4.784, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Bragança Paulista"
+],
+"src": "Diário Oficial de Bragança Paulista",
+"u": "https://data.queridodiario.ok.org.br/3507605/2026-12-22/c359051fb15b52288bd2ca416f16ac47b2163d5c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.784",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Dirce Reis: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 22/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Dirce Reis"
+],
+"src": "Diário Oficial de Dirce Reis",
+"u": "https://data.queridodiario.ok.org.br/3513850/2026-12-22/b577c354a6c7055a28a71f041f01ef95ea18e3c6.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 22/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Dracena: Aprova a 1ª Revisão e prorroga a vigência do Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) da Prefeitura Municipal de Dracena",
+"p": "Decreto nº 8.263, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Dracena"
+],
+"src": "Diário Oficial de Dracena",
+"u": "https://data.queridodiario.ok.org.br/3514403/2026-12-22/87774495133e9fd90c3ce152b080b05b907f66be.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.263",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Joanópolis: Dispõe Sobre Desconto do IPTU, nos termos do Art",
+"p": "Decreto nº 3.388, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Joanópolis"
+],
+"src": "Diário Oficial de Joanópolis",
+"u": "https://data.queridodiario.ok.org.br/3525508/2026-12-22/f7be686f9da8f1edd2b0da60429514237f00d09f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 3.388",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Irapuru: Dispõe sobre normas para lançamento e recolhimento dos preços públicos cobrados pela utilização do serviço de água e esgoto.” ADEMAR CALEGÃO, Prefeito Municipal de Irapuru, no uso de suas…",
+"p": "Decreto nº 5.981, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Irapuru"
+],
+"src": "Diário Oficial de Irapuru",
+"u": "https://data.queridodiario.ok.org.br/3521606/2026-12-22/c746c290c3d094ad502125e032ccbf84d6b7d05e.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.981",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Jaú: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 22/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Jaú"
+],
+"src": "Diário Oficial de Jaú",
+"u": "https://data.queridodiario.ok.org.br/3525300/2026-12-22/5a2a6ea10649dbdf0c71a0e0413737f712241694.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 22/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Luiziânia: Dispõe sobre a nomeação dos membros do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção е Desenvolvimento da Educação",
+"p": "Decreto nº 2786, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Luiziânia"
+],
+"src": "Diário Oficial de Luiziânia",
+"u": "https://data.queridodiario.ok.org.br/3527702/2026-12-22/1126d834cfc348641f922061d05e70ed9f441363.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2786",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Monte Alto: Declara luto oficial no município de Monte Alto, por 3 (três) dias, pelo falecimento do ex-Vereador João Garbin",
+"p": "Decreto nº 5.308, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Monte Alto"
+],
+"src": "Diário Oficial de Monte Alto",
+"u": "https://data.queridodiario.ok.org.br/3531308/2026-12-22/9a60b1b27be93baf676fc0b2e7ca450594b57020.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.308",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Mirante do Paranapanema: Dispõe Sobre: “Prorroga Validade do Decreto nº 4.813, de 29/12/2025",
+"p": "Decreto nº 4.902, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Mirante do Paranapanema"
+],
+"src": "Diário Oficial de Mirante do Paranapanema",
+"u": "https://data.queridodiario.ok.org.br/3530201/2026-12-22/48082a40630e279b4abe39c581cf20a2a5d7557a.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.902",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Mira Estrela: Regulamenta a cobrança fixando prazos para o pagamento de tributos municipais no exercício de 2027 e dá outras providências)",
+"p": "Decreto nº 2.319, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Mira Estrela"
+],
+"src": "Diário Oficial de Mira Estrela",
+"u": "https://data.queridodiario.ok.org.br/3530003/2026-12-22/64b0ffe7851ffeeeef2c63a03420d3430eaa5df6.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2.319",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Ourinhos: Altera o Anexo I do Decreto nº",
+"p": "Decreto nº 8.267, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Ourinhos"
+],
+"src": "Diário Oficial de Ourinhos",
+"u": "https://data.queridodiario.ok.org.br/3534708/2026-12-22/d21932ef68ba3f8b7a4c47e182b2489d9a9a1565.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.267",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Ourinhos: Cria o Comitê Municipal de Educação para as Relações Étnico-Raciais (COERER) no âmbito da Secretaria Municipal de Educação",
+"p": "Decreto nº 8.268, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Ourinhos"
+],
+"src": "Diário Oficial de Ourinhos",
+"u": "https://data.queridodiario.ok.org.br/3534708/2026-12-22/d21932ef68ba3f8b7a4c47e182b2489d9a9a1565.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.268",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Nova Luzitânia: Altera dispositivos do Decreto nº 4.614, de 20 de",
+"p": "Decreto nº 4.723, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Nova Luzitânia"
+],
+"src": "Diário Oficial de Nova Luzitânia",
+"u": "https://data.queridodiario.ok.org.br/3533304/2026-12-22/f605e58e9f968edf78e9f721dd97857d6c619e07.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.723",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Santa Ernestina: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 22/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Santa Ernestina"
+],
+"src": "Diário Oficial de Santa Ernestina",
+"u": "https://data.queridodiario.ok.org.br/3546504/2026-12-22/9a82403aa4e3aa87cb3250251cee177bbb032e91.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 22/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Rio Claro: Regulamenta a Lei Municipal nº 6.101, de 10 de novembro de 2026 e dá outras providências)",
+"p": "Decreto nº 14.041, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Rio Claro"
+],
+"src": "Diário Oficial de Rio Claro",
+"u": "https://data.queridodiario.ok.org.br/3543907/2026-12-22/f6f23383a1c1af3586a202f05d677e741576ee71.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 14.041",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Sebastianópolis do Sul: Institui a Política Municipal de Educação Integral em Tempo Integral da rede pública municipal de ensino de Sebastianópolis do Sul/SP, e dá outras",
+"p": "Decreto nº 39, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Sebastianópolis do Sul"
+],
+"src": "Diário Oficial de Sebastianópolis do Sul",
+"u": "https://data.queridodiario.ok.org.br/3551306/2026-12-22/3f424c4e91d96f3968605d4e960f8e87911ac95f.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 39",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Taubaté: Suspende temporariamente a exigência de transmissão eletrônica de informações ao Município de Taubaté para acompanhamento do Valor Adicionado e altera o caput do",
+"p": "Decreto nº 16.546, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Taubaté"
+],
+"src": "Diário Oficial de Taubaté",
+"u": "https://data.queridodiario.ok.org.br/3554102/2026-12-22/e9faada6985a27671bf0dd40dcb8ecbc4993d5f9.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 16.546",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Valinhos: Altera o Decreto nº 12.790/25, que compõe o Conselho",
+"p": "Decreto nº 13.217, publicado no Diário Oficial do município em 22/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Valinhos"
+],
+"src": "Diário Oficial de Valinhos",
+"u": "https://data.queridodiario.ok.org.br/3556206/2026-12-22/89af4ea4ef08d294f3b5cdf3c3941585df96fb84.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 13.217",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-22",
+"h": "06:00",
+"t": "Valinhos: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 22/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Valinhos"
+],
+"src": "Diário Oficial de Valinhos",
+"u": "https://data.queridodiario.ok.org.br/3556206/2026-12-22/89af4ea4ef08d294f3b5cdf3c3941585df96fb84.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 22/12",
+"qd": true,
+"mun": true
 },
 {
 "d": "2026-12-22",
@@ -9908,6 +11384,60 @@
 ],
 "src": "Diário Oficial de Tremembé",
 "u": "https://data.queridodiario.ok.org.br/3554805/2026-12-21/02585f62f0cb190385cce092d12b935c549be64e.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 21/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-21",
+"h": "06:00",
+"t": "Dirce Reis: Dispõe sobre o calendário de feriados e pontos facultativos para o exercício de 2027, no âmbito das repartições públicas municipais de Dirce Reis, e dá outras providências)",
+"p": "Decreto nº 2.401, publicado no Diário Oficial do município em 21/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Dirce Reis"
+],
+"src": "Diário Oficial de Dirce Reis",
+"u": "https://data.queridodiario.ok.org.br/3513850/2026-12-21/1b6f5af8e29f2ef47efe3adb2e881c316cb78b10.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2.401",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-21",
+"h": "06:00",
+"t": "Dirce Reis: Dispõe sobre a concessão de ponto facultativo nas repartições públicas municipais nos dias 23 e 30 de dezembro de 2026 e dá outras providências)",
+"p": "Decreto nº 2.402, publicado no Diário Oficial do município em 21/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Dirce Reis"
+],
+"src": "Diário Oficial de Dirce Reis",
+"u": "https://data.queridodiario.ok.org.br/3513850/2026-12-21/1b6f5af8e29f2ef47efe3adb2e881c316cb78b10.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2.402",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-21",
+"h": "06:00",
+"t": "Monte Mor: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 21/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Monte Mor"
+],
+"src": "Diário Oficial de Monte Mor",
+"u": "https://data.queridodiario.ok.org.br/3531803/2026-12-21/c1ec8c54da2335491941dcf2c41569d6e32170ca.pdf",
 "auto": true,
 "org": "Prefeitura",
 "num": "Créditos 21/12",
