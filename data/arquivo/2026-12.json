@@ -3,6 +3,391 @@
 "itens": [
 {
 "d": "2026-12-25",
+"h": "19:49",
+"t": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+"p": "A Defesa Civil do Estado de São Paulo alerta para a continuidade do calor intenso deste Natal até sábado (26). Para janeiro, a previsão é de temperaturas acima da média e eventos de chuva intensa. Entre sábado e segunda-feira (28), a passagem de um sistema frontal pode aumentar as instabilidades e amenizar o calor…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "19:49",
+"t": "Arsesp fiscaliza falta de água em municípios e determina medidas para normalizar o abastecimento",
+"p": "A Agência Reguladora de Serviços Públicos do Estado de São Paulo (Arsesp) fiscaliza, desde a véspera de Natal, as ocorrências de desabastecimento de água registradas em municípios atendidos pela Sabesp e mantém contato permanente com a concessionária. A Agência já determinou a adoção de medidas operacionais e de…",
+"tema": "Saneamento",
+"s": "alerta",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/arsesp-fiscaliza-falta-de-agua-em-municipios-e-determina-medidas-para-normalizar-o-abastecimento/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "19:49",
+"t": "Defesa Civil registra Natal mais quente em 83 anos na estação do Mirante de Santana, na capital paulista",
+"p": "A estação meteorológica do Mirante de Santana, na zona norte de São Paulo, registrou nesta sexta-feira (25) a maior temperatura em um dia de Natal desde o início das medições, em 1943. Até as 15h, os termômetros da estação chegaram a 36,6 °C, superando o recorde anterior para a data, de 35,9 °C, registrado no […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-registra-natal-mais-quente-em-83-anos-na-estacao-do-mirante-de-santana-na-capital-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "19:45",
+"t": "Chuva deixa poços sem energia e afeta abastecimento de água em diversos bairros",
+"p": "Forte chuva desta sexta-feira (25) deixou três poços de captação sem energia e afetou o abastecimento em bairros e condomínios de Ribeirão Preto",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-deixa-pocos-sem-energia-e-afeta-abastecimento-de-agua-em-diversos-bairros/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "19:05",
+"t": "Chuva derruba árvores, deixa fios baixos e interdita rua em Ribeirão",
+"p": "De acordo com a RP Mobi, forma registradas ocorrências em diferentes pontos de Ribeirão Preto, após chuva na tarde desta sexta-feira (25)",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-derruba-arvores-deixa-fios-baixos-e-interdita-rua-em-ribeirao/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "18:55",
+"t": "GCM de Mauá dispersa aglomeração de 200 pessoas em rua durante madrugada de Natal",
+"p": "Agentes receberam denúncia de perturbação de sossego às 4h30 na Rua Rio de Janeiro",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mauá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376304/gcm-de-maua-dispersa-aglomeracao-de-200-pessoas-em-rua-durante-madrugada-de-natal",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "18:23",
+"t": "Cliente se recusa a pagar combustível, esfaqueia e arrasta frentista em Jundiaí",
+"p": "Foto: Google Street View Mulher é suspeita de agredir o trabalhador em um posto no bairro Agapeama; vítima foi socorrida pelos colegas e encaminhada ao hospital.",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/policia/frentista-esfaqueado-arrastado-jundiai/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "18:17",
+"t": "Polícia procura homem suspeito de matar mulher de 37 anos",
+"p": "Homem de 42 anos teria deixado os filhos com familiares em Restinga antes de desaparecer; caso é investigado pela Polícia Civil de Minas Gerais",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Restinga"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/policia-procura-homem-suspeito-de-matar-mulher-de-37-anos-em-mg/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "18:06",
+"t": "Guarujá é a única cidade da Baixada Santista com serviço gratuito de telagem de caixas-d'água",
+"p": "Medida busca impedir a reprodução do mosquito da dengue em reservatórios; moradores podem solicitar o atendimento pelo telefone (13)3308 6562",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Guarujá"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/guaruja/guaruja-e-a-unica-cidade-da-baixada-santista-com-servico-gratuito-de-telagem-de-caixas-dagua.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "18:02",
+"t": "Vai deixar o pet em um hotel nas férias? Veja perguntas para fazer antes da reserva",
+"p": "Com a chegada das férias e das viagens de fim de ano, nem sempre é possível levar cães e gatos com a família. Nesse cenário, hotéis e creches para animais podem se tornar uma alternativa. Contudo, a escolha do estabelecimento exige mais do que comparar preços, localização e fotos divulgadas nas redes sociais.…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/vai-deixar-o-pet-em-um-hotel-nas-ferias-veja-perguntas-para-fazer-antes-da-reserva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "17:49",
+"t": "Bebê nasce dentro de ambulância do Samu na manhã de Natal em Mongaguá e ganha nome indígena de ‘grande guerreiro’",
+"p": "Um bebê nasceu dentro de uma ambulância do Serviço de Atendimento Móvel de Urgência (Samu) de Mongaguá, na manhã desta sexta-feira (25), dia de Natal. O parto ocorreu às 5h50, após o atendimento integrado de duas equipes municipais. Segundo os pais, o menino deverá receber o nome de Raoni. O chamado foi registrado…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/bebe-nasce-dentro-de-ambulancia-do-samu-na-manha-de-natal-em-mongagua-e-ganha-nome-indigena-de-grande-guerreiro/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "17:45",
+"t": "Aquário de Santos abre 500 vagas gratuitas para atividades de férias",
+"p": "A Unidade de Educação Ambiental do parque está com inscrições abertas até dia 30 de dezembro para o preenchimento de cerca de 500 vagas em 14 atividades presenciais, destinadas a crianças, adolescentes e adultos.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/aquario-de-santos/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "17:30",
+"t": "Moradores de Embu das Artes estão há mais de 20 dias sem água, passam o Natal com torneiras secas e reclamam de falhas nos caminhões-pipa da Sabesp",
+"p": "Moradores do Jardim São Francisco, em Embu das Artes, na Grande São Paulo, relatam estar sem abastecimento regular de água há mais de 20 dias. O problema persistiu durante o Natal, nesta quinta-feira (25/12), mesmo após a Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) enviar caminhões-pipa para…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"Embu das Artes",
+"São Francisco"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/moradores-de-embu-das-artes-estao-ha-mais-de-20-dias-sem-agua-passam-o-natal-com-torneiras-secas-e-reclamam-de-falhas-nos-caminhoes-pipa-da-sabesp/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "17:06",
+"t": "Homem é preso suspeito de esfaquear companheira e matar tio durante ceia de Natal em Araçatuba",
+"p": "Caso será investigado pela Delegacia de Defesa da Mulher de Araçatuba TV TEM/Gustavo Torrente Um homem morreu e uma mulher ficou ferida após serem esfaqueados durante um churrasco na madrugada desta sexta-feira (25), no bairro Verde Parque, em Araçatuba (SP). O suspeito, preso em flagrante pela Polícia Militar, é…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-preso-suspeito-de-esfaquear-companheira-e-matar-tio-durante-ceia-de-natal-em-aracatuba/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "17:06",
+"t": "Após passar Natal como acompanhante da neta, avó volta a hospital vestida de Mamãe Noel",
+"p": "Pessoas que já passaram Natal dentro de hospital voltam para ajudar pacientes internados 🎅🏻🎁Após passar o Natal ao lado da neta que estava internada, Marina da Silva Ottoboni voltou ao Hospital da Criança e Maternidade (HCM), em São José do Rio Preto (SP), com uma missão especial. Vestida de Mamãe Noel, ela…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/apos-passar-natal-como-acompanhante-da-neta-avo-volta-a-hospital-vestida-de-mamae-noel/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "17:02",
+"t": "7 frutas para consumir no verão e os benefícios de cada uma para a saúde",
+"p": "Nos dias quentes de verão, as frutas trazem frescor e sabor às refeições e ajudam a complementar a ingestão de água. Elas também fornecem vitaminas, minerais, fibras e compostos antioxidantes que contribuem para o bom funcionamento do organismo. Melancia, melão, abacaxi, manga, goiaba, maracujá e acerola estão…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/7-frutas-para-consumir-no-verao-e-os-beneficios-de-cada-uma-para-a-saude/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:57",
+"t": "Enfermeira relata reação após vacinação contra chikungunya em Rio Preto",
+"p": "Jovem de 24 anos afirma sofrer há dois meses com manchas, coceira e dores pelo corpo; Secretaria Municipal de Saúde investiga o caso Uma enfermeira de 24 anos, moradora de São José do Rio Preto (SP), relata enfrentar problemas de saúde após receber a vacina contra a chikungunya. O caso está sendo investigado pela…",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/enfermeira-relata-reacao-apos-vacinacao-contra-chikungunya-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:55",
+"t": "Com 38,6°C, Jundiaí registra o Natal mais quente em 33 anos",
+"p": "Foto: Prefeitura de Jundiaí Levantamento da Tribuna de Jundiaí com dados do CIIAGRO revela que a cidade superou o recorde de 2025 e registrou também a véspera de Natal mais quente desde o início da série histórica, em 1993.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-natal-mais-quente-33-anos/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:43",
+"t": "Ciclone forma frente fria e traz risco de temporais para SP; Veja quando",
+"p": "Frente fria pode provocar temporais e ventos de até 100 km/h em SP; Ribeirão deve registrar até 39°C e pancadas de chuva",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ciclone-forma-frente-fria-e-traz-risco-de-temporais-para-sp/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:30",
+"t": "Aos 18 anos, filha de Camila Pitanga surpreende com talento para a música, mostra vídeos cantando e recebe elogios nas redes sociais",
+"p": "Antonia Pitanga, filha da atriz Camila Pitanga com o diretor de arte Claudio Amaral Peixoto, tem compartilhado vídeos cantando e tocando instrumentos nas redes sociais. Aos 18 anos, a jovem demonstra interesse pelas artes e começa a construir seu próprio caminho profissional. Recém-formada no ensino médio, Antonia…",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/aos-18-anos-filha-de-camila-pitanga-surpreende-com-talento-para-a-musica-mostra-videos-cantando-e-recebe-elogios-nas-redes-sociais/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:30",
+"t": "Vigilantes são atacados a tiros na véspera de Natal em Cubatão; vídeo registra disparos",
+"p": "Reprodução Dois profissionais ficaram feridos por estilhaços de vidro durante ataque contra equipes de segurança ferroviária.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/policia/vigilantes-sao-atacados-a-tiros-na-vespera-de-natal-em-cubatao-video-registra-disparos/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:18",
+"t": "Santos deve receber quase 3,9 milhões de turistas no verão, um volume de pessoas nove vezes maior que o usual; veja como evitar trânsito",
+"p": "Santos, no litoral de São Paulo, deve receber quase 3,9 milhões de turistas entre dezembro de 2026 e fevereiro de 2027. A projeção representa um crescimento de 5% em relação à temporada anterior e coloca novamente o trânsito entre os principais desafios da cidade durante o verão. O volume esperado de visitantes…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/turismo/santos-deve-receber-quase-39-milhoes-de-turistas-no-verao-com-um-volume-de-pessoas-nove-vezes-maior-que-o-usual-veja-como-evitar-transito/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:08",
+"t": "Homem morre após ser atacado com facão em posto de combustível",
+"p": "Câmeras de segurança registraram o momento da agressão, ocorrida na manhã desta sexta (25); homem foi atingido no pescoço",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/homem-morre-apos-ser-atacado-com-facao-em-posto-de-combustivel/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:05",
+"t": "Ciclone favorece chegada de frente fria amanhã; veja cidades atingidas",
+"p": "Ciclone extratropical ajuda a organizar frente fria que aumenta o risco de chuva forte em diversas regiões",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/ciclone-favorece-chegada-de-frente-fria-amanha-veja-cidades-atingidas/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "16:02",
+"t": "Vai viajar neste Natal? Veja como está o trânsito nas principais rodovias de São Paulo",
+"p": "",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376290/vai-viajar-neste-natal-veja-como-esta-o-transito-nas-principais-rodovias-de-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "15:30",
+"t": "Escrito há cerca de 2,5 mil anos, Livro de Jó apresenta uma reflexão que contraria a teologia da prosperidade difundida hoje",
+"p": "A história de Jó, conhecido por sua paciência e fé diante da dor, circula na tradição oral do Oriente Médio há cerca de 4 mil anos. O relato só ganhou a versão escrita em hebraico entre os séculos 6 e 5 antes de Cristo. Para os especialistas, trata-se de uma obra mítica e simbólica. A […]",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Oriente"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/escrito-ha-cerca-de-25-mil-anos-livro-de-jo-apresenta-uma-reflexao-que-contraria-a-teologia-da-prosperidade-difundida-hoje/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "15:27",
+"t": "Crianças poderão virar minibaristas em oficina gratuita de férias no Museu do Café, em Santos",
+"p": "Programação de janeiro também terá teatro de sombras, pixel art e geladinho de café; vagas são limitadas e exigem retirada de senha",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/turismo/criancas-poderao-virar-minibaristas-em-oficina-gratuita-de-ferias-no-museu-do-cafe-em-santos.html",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "15:08",
+"t": "Alta no consumo de água faz Sabesp colocar caminhões-pipa de prontidão",
+"p": "Sabesp diz que alta no consumo é provocada por onda de calor e que tem feito ajustes no fornecimento, disponibilizando também caminhões-pipa",
+"tema": "Saneamento",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/alta-no-consumo-de-agua-faz-sabesp-colocar-caminhoes-pipa-de-prontidao",
+"auto": true
+},
+{
+"d": "2026-12-25",
 "h": "14:39",
 "t": "Polícia investiga restos mortais encontrados em tambor no Vale do Ribeira",
 "p": "Partes de membros inferiores foram localizadas em recipiente no aterro municipal; material foi encaminhado ao IML para exames periciais",
@@ -41,6 +426,18 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/policia-militar-realiza-103-fiscalizacoes-de-detentos-da-saidinha-na-noite-de-natal-e-registra-cinco-descumprimentos-na-regiao-de-catanduva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "14:30",
+"t": "Brasil pode dar adeus às notas de R$ 50, R$ 100 e R$ 200, que somam R$ 364 bilhões, e transformar cédula de R$ 20 na maior do país em processo de transição de três anos",
+"p": "Presentes nas carteiras dos brasileiros, nos caixas eletrônicos e no comércio, as notas de R$ 50, R$ 100 e R$ 200 poderão deixar de circular no país. Um projeto de lei apresentado na Câmara dos Deputados propõe a retirada gradual das três cédulas de maior valor do real como estratégia de combate à corrupção, à […]",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/brasil-pode-dar-adeus-as-notas-de-r-50-r-100-e-r-200-que-somam-r-364-bilhoes-e-transformar-cedula-de-r-20-na-maior-do-pais-em-processo-de-transicao-de-tres-anos/",
 "auto": true
 },
 {
@@ -450,6 +847,20 @@
 },
 {
 "d": "2026-12-25",
+"h": "10:58",
+"t": "Venezuelano é rendido em frente a shopping, sequestrado e roubado em Rio Preto",
+"p": "Vítima aguardava transporte por aplicativo após fazer compras de Natal quando foi abordada por três homens em um carro branco",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/venezuelano-e-rendido-em-frente-a-shopping-sequestrado-e-roubado-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-25",
 "h": "10:29",
 "t": "São Paulo vive otimismo para contratar Kanu; entenda os detalhes da negociação",
 "p": "Fotos: Rafael Rodrigues/EC Bahia A contratação de um zagueiro destro é uma das prioridades do clube para 2027",
@@ -503,6 +914,20 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/estamos-preparando-marilia-para-os-proximos-50-anos-afirma-vinicius/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "09:49",
+"t": "Homem de 60 anos morre após engasgo na madrugada de Natal em Rio Preto",
+"p": "Vítima foi atendida na Upa Santo Antônio, mas não resistiu",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/homem-de-60-anos-morre-apos-engasgo-na-madrugada-de-natal-em-rio-preto/",
 "auto": true
 },
 {
