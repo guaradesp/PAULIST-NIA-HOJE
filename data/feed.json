@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-24T23:33:12-03:00",
-"novos_nesta_coleta": 18,
+"atualizado": "2026-12-25T07:27:04-03:00",
+"novos_nesta_coleta": 8,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -23,11 +23,11 @@
 "Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
+"Prefeitura de Presidente Prudente",
 "Prefeitura de Sorocaba",
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
@@ -48,11 +48,117 @@
 "erro": "HTTP Error 404: Not Found"
 },
 {
-"fonte": "Prefeitura de Presidente Prudente",
-"erro": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2026-12-25",
+"h": "07:12",
+"t": "Santos aposta em contrato de 2 anos por lateral",
+"p": "Divulgação / Santos A intenção do Peixe é assinar um pré-contrato em janeiro de 2027",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/santos-aposta-em-contrato-de-2-anos-por-lateral/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "05:04",
+"t": "Previsão do tempo hoje para Valparaíso (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Valparaíso g1 A previsão do tempo para esta sexta-feira (25) para Valparaíso (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 39°C e as mínimas de 27°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Valparaíso"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-valparaiso-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "05:04",
+"t": "Previsão do tempo hoje para Urupês (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Urupês g1 A previsão do tempo para esta sexta-feira (25) para Urupês (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 38°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Urupês"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-urupes-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "05:04",
+"t": "Previsão do tempo hoje para Votuporanga (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Votuporanga g1 A previsão do tempo para esta sexta-feira (25) para Votuporanga (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 39°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-votuporanga-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "04:57",
+"t": "Por Você: Gabriel desiste de processo contra Junqueira e Francisco busca salvar Manoel no capítulo de sábado (26)",
+"p": "Neste sábado (26), em Por Você, a saúde de Manoel mobiliza a família e muda os rumos na Maternidade Luz. Ricardo acode o paciente às pressas, deixando Francisco apavorado com o estado do pai. Pouco depois, o rapaz descobre que um doador vivo pode antecipar o transplante de rim necessário para o tratamento. Quando…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/por-voce-gabriel-desiste-de-processo-contra-junqueira-e-francisco-busca-salvar-manoel-no-capitulo-de-sabado-26/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "04:30",
+"t": "Desabamento em Franco da Rocha: sobe para 3 o número de mortos",
+"p": "Uma adolescente de 17 anos sobreviveu à tragédia; Defesa Civil interditou quatro imóveis vizinhos por risco de novos deslizamentos.",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"Franco da Rocha"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "04:18",
+"t": "‘Lá na Minha Terra’: Rosenda anuncia aos filhos que vai se casar com Almerindo no capítulo deste sábado (26)",
+"p": "Neste sábado (26), em ‘Lá na Minha Terra’, Rosenda evita responder de imediato ao pedido de Almerindo e diz que o cobrador precisa ter mais calma em suas ações. Contudo, Brícia incentiva a irmã a aceitar a proposta do pretendente, enquanto o fazendeiro afirma que tentará anular o casamento dela com Severino.…",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/la-na-minha-terra-rosenda-anuncia-aos-filhos-que-vai-se-casar-com-almerindo-no-capitulo-deste-sabado-26/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "02:00",
+"t": "Farra do semiaberto: como drones faziam delivery de drogas em presídio",
+"p": "Drogas chegavam ao sistema prisional por meio de detentos em regime semiaberto e até por drones, aponta investigação da Polícia Civil",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/farra-do-semiaberto-como-drones-faziam-delivery-de-drogas-em-presidio",
+"auto": true
+},
 {
 "d": "2026-12-24",
 "h": "21:56",
@@ -55510,128 +55616,6 @@
 "src": "Diário do Litoral",
 "u": "https://www.diariodolitoral.com.br/mundo/imagem-do-dia-barcos-abandonados-a-beira-da-agua-revelam-como-o-tempo-transforma-antigas-embarcacoes-em-parte-da-paisagem/",
 "auto": true
-},
-{
-"d": "2026-11-30",
-"h": "06:01",
-"t": "Pesquisa da Unesp de Rio Preto revela como temperatura e acidez facilitam a entrada do vírus da dengue nas células",
-"p": "Um estudo conduzido por pesquisadores do campus de São José do Rio Preto da Universidade Estadual Paulista (Unesp), em parceria com o Instituto Italiano de Tecnologia, utilizou simulações computacionais para desvendar como variações de temperatura e acidez enfraquecem as ligações entre as proteínas da superfície do…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/pesquisa-da-unesp-de-rio-preto-revela-como-temperatura-e-acidez-facilitam-a-entrada-do-virus-da-dengue-nas-celulas/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Menopausa favorece acúmulo de gordura abdominal e exige atenção integrada à saúde metabólica e bucal",
-"p": "A chegada da menopausa provoca transformações profundas no organismo feminino que vão além das oscilações hormonais, impactando diretamente o metabolismo, a distribuição da gordura corporal e os processos inflamatórios. Segundo Silvia Vanessa Lourenço, professora da Universidade de São Paulo (USP), o próprio…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/menopausa-favorece-acumulo-de-gordura-abdominal-e-exige-atencao-integrada-a-saude-metabolica-e-bucal/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Sabesp atinge em dois anos volume de investimentos que levou quase seis anos sob gestão estatal",
-"p": "Desde a conclusão do processo de desestatização promovido pelo Governo do Estado de São Paulo em julho de 2024 até setembro de 2026, a Sabesp realizou R$ 31,3 bilhões em investimentos nos serviços de abastecimento de água e esgotamento sanitário. Em pouco mais de dois anos, o aporte superou o montante aplicado nos…",
-"tema": "Saneamento",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/sabesp-atinge-em-dois-anos-volume-de-investimentos-que-levou-quase-seis-anos-sob-gestao-estatal/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Fundo criado pelo Governo de SP usa recursos da desestatização da Sabesp para conter tarifas e financiar programas sociais",
-"p": "Criado após a desestatização da Sabesp em 2024, o Fundo de Apoio à Universalização do Saneamento no Estado de São Paulo (FAUSP) tornou-se o principal instrumento financeiro do governo paulista para amortizar reajustes nas contas de água e esgoto e custear programas de inclusão voltados à população de baixa renda. A…",
-"tema": "Saneamento",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/fundo-criado-pelo-governo-de-sp-usa-recursos-da-desestatizacao-da-sabesp-para-conter-tarifas-e-financiar-programas-sociais/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Tecnologia da USP para tratar câncer de pele é regulamentada para uso no SUS",
-"p": "Uma terapia fotodinâmica desenvolvida pelo Instituto de Física de São Carlos (IFSC) da Universidade de São Paulo (USP) acaba de ser regulamentada pelo Ministério da Saúde para oferta gratuita no Sistema Único de Saúde (SUS). Criada em parceria com o Hospital Amaral Carvalho, de Jaú (SP), e o Instituto Nacional de…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Carlos",
-"São Paulo",
-"Jaú"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/tecnologia-da-usp-para-tratar-cancer-de-pele-e-regulamentada-para-uso-no-sus/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Alto Alegre: Dispõe sobre a prorrogação do prazo para adesão ao regime da Lei Complementar nº 013/2026, que instituiu e estabeleceu normas para o pagamento integral ou",
-"p": "Decreto nº 5.301, publicado no Diário Oficial do município em 30/11/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Alto Alegre"
-],
-"src": "Diário Oficial de Alto Alegre",
-"u": "https://data.queridodiario.ok.org.br/3501103/2026-11-30/f3ca03651cec28f9eb820a5932a75db96ebf1174.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 5.301",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Barbosa: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 30/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Barbosa"
-],
-"src": "Diário Oficial de Barbosa",
-"u": "https://data.queridodiario.ok.org.br/3505104/2026-11-30/0733caef0d0c4447fcb27b5bea8abbb442e39a8e.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 30/11",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-11-30",
-"h": "06:00",
-"t": "Avaré: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 30/11/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Avaré"
-],
-"src": "Diário Oficial de Avaré",
-"u": "https://data.queridodiario.ok.org.br/3504503/2026-11-30/ed5d17fe6f45c2ca255f332a4dd5667dd5b6fa15.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 30/11",
-"qd": true,
-"mun": true
 }
 ]
 }

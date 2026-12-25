@@ -2,6 +2,112 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-25",
+"h": "07:12",
+"t": "Santos aposta em contrato de 2 anos por lateral",
+"p": "Divulgação / Santos A intenção do Peixe é assinar um pré-contrato em janeiro de 2027",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/santos-aposta-em-contrato-de-2-anos-por-lateral/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "05:04",
+"t": "Previsão do tempo hoje para Valparaíso (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Valparaíso g1 A previsão do tempo para esta sexta-feira (25) para Valparaíso (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 39°C e as mínimas de 27°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Valparaíso"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-valparaiso-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "05:04",
+"t": "Previsão do tempo hoje para Urupês (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Urupês g1 A previsão do tempo para esta sexta-feira (25) para Urupês (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 38°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Urupês"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-urupes-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "05:04",
+"t": "Previsão do tempo hoje para Votuporanga (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+"p": "Previsão do tempo hoje em Votuporanga g1 A previsão do tempo para esta sexta-feira (25) para Votuporanga (SP) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 39°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-votuporanga-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "04:57",
+"t": "Por Você: Gabriel desiste de processo contra Junqueira e Francisco busca salvar Manoel no capítulo de sábado (26)",
+"p": "Neste sábado (26), em Por Você, a saúde de Manoel mobiliza a família e muda os rumos na Maternidade Luz. Ricardo acode o paciente às pressas, deixando Francisco apavorado com o estado do pai. Pouco depois, o rapaz descobre que um doador vivo pode antecipar o transplante de rim necessário para o tratamento. Quando…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/por-voce-gabriel-desiste-de-processo-contra-junqueira-e-francisco-busca-salvar-manoel-no-capitulo-de-sabado-26/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "04:30",
+"t": "Desabamento em Franco da Rocha: sobe para 3 o número de mortos",
+"p": "Uma adolescente de 17 anos sobreviveu à tragédia; Defesa Civil interditou quatro imóveis vizinhos por risco de novos deslizamentos.",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"Franco da Rocha"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "04:18",
+"t": "‘Lá na Minha Terra’: Rosenda anuncia aos filhos que vai se casar com Almerindo no capítulo deste sábado (26)",
+"p": "Neste sábado (26), em ‘Lá na Minha Terra’, Rosenda evita responder de imediato ao pedido de Almerindo e diz que o cobrador precisa ter mais calma em suas ações. Contudo, Brícia incentiva a irmã a aceitar a proposta do pretendente, enquanto o fazendeiro afirma que tentará anular o casamento dela com Severino.…",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/la-na-minha-terra-rosenda-anuncia-aos-filhos-que-vai-se-casar-com-almerindo-no-capitulo-deste-sabado-26/",
+"auto": true
+},
+{
+"d": "2026-12-25",
+"h": "02:00",
+"t": "Farra do semiaberto: como drones faziam delivery de drogas em presídio",
+"p": "Drogas chegavam ao sistema prisional por meio de detentos em regime semiaberto e até por drones, aponta investigação da Polícia Civil",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/farra-do-semiaberto-como-drones-faziam-delivery-de-drogas-em-presidio",
+"auto": true
+},
+{
 "d": "2026-12-24",
 "h": "21:56",
 "t": "Em pronunciamento de Natal, Lula promete tarifa zero em 2027 e reconhece alto custo de vida",
