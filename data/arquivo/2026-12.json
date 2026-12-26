@@ -2,6 +2,48 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-26",
+"h": "06:00",
+"t": "Casos de diabetes na rede pública crescem na Baixada Santista",
+"p": "Divulgação Levantamentos das prefeituras de Praia Grande, Santos, Peruíbe e Mongaguá apontam alta nos registros de pacientes.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Praia Grande",
+"Mongaguá",
+"Peruíbe"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/numero-de-pessoas-com-diabetes-cresce-em-cidades-da-baixada-santista/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "02:15",
+"t": "Espera ao sol: 4 em cada 10 pontos de ônibus de SP não têm abrigo ou árvore",
+"p": "Levantamento do Metrópoles mostra que zonas leste e norte concentram quase dois terços dos pontos sem proteção contra o sol",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/espera-ao-sol-4-em-cada-10-pontos-de-onibus-de-sp-nao-tem-abrigo-ou-arvore",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "02:10",
+"t": "Mortes no trânsito: capital tem alta e contraria tendência do estado de SP",
+"p": "Capital paulista tem alta no número de mortes no trânsito entre janeiro e novembro, na contramão do que acontece no estado de como um todo",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/mortes-no-transito-capital-tem-alta-e-contraria-tendencia-do-estado-de-sp",
+"auto": true
+},
+{
 "d": "2026-12-25",
 "h": "22:52",
 "t": "BTS lança episódio gravado no Brasil com ex-craque da Seleção Brasileira e mostra encontro inusitado no CT do São Paulo",
