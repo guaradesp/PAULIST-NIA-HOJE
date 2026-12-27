@@ -2,6 +2,158 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-27",
+"h": "03:43",
+"t": "É hoje: Thaeme & Thiago fazem show na Praça da Matriz de Macedônia",
+"p": "A dupla sertaneja Thaeme & Thiago se apresenta hoje, sábado, 26 de dezembro, na Praça da Matriz de Macedônia. O show começa às 22h e é uma realização da Prefeitura Municipal de Macedônia, por meio da Secretaria de Turismo, Cultura e Lazer, com apoio do Ministério do Turismo. Formada em 2011, a dupla está há […]",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/e-hoje-thaeme-thiago-fazem-show-na-praca-da-matriz-de-macedonia/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "03:43",
+"t": "Mulher morre em grave acidente envolvendo três veículos no trevo de Brasitânia, em Fernandópolis",
+"p": "Uma mulher morreu e outras duas pessoas ficaram feridas em um grave acidente de trânsito envolvendo três veículos na noite deste sábado (26), por volta das 20h, na Rodovia Percy Waldir Semeghini, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. Com a violência do impacto, o automóvel em que a vítima…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mulher-morre-em-grave-acidente-envolvendo-tres-veiculos-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "03:43",
+"t": "Professora de Iturama (MG) morre e marido, conselheiro tutelar, fica ferido em grave acidente no trevo de Brasitânia, em Fernandópolis",
+"p": "A professora Lizete Maria da Silva, de aproximadamente 60 anos e bastante conhecida no município de Iturama (MG), morreu em um grave acidente de trânsito registrado na noite deste sábado (26), por volta das 20h, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. O marido dela, um homem de 60 anos…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/professora-de-iturama-mg-morre-e-marido-conselheiro-tutelar-fica-ferido-em-grave-acidente-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "02:10",
+"t": "Frente fria e mais recordes de calor: como será a semana do Ano Novo em SP",
+"p": "Chuva forte pode atingir a capital neste domingo (27/12), mas alívio será breve; Inmet prevê até 38°C na quarta-feira (30/12)",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/frente-fria-e-mais-recordes-de-calor-como-sera-a-semana-do-ano-novo-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "23:40",
+"t": "Professora de Iturama (MG) morre e marido, conselheiro tutelar, fica ferido em grave acidente no trevo de Brasitânia, em Fernandópolis",
+"p": "A professora Lizete Maria da Silva, de aproximadamente 60 anos e bastante conhecida no município de Iturama (MG), morreu em um grave acidente de trânsito registrado na noite deste sábado (26), por volta das 20h, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. O marido dela, um homem de 60 anos…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/professora-de-iturama-mg-morre-e-marido-conselheiro-tutelar-fica-ferido-em-grave-acidente-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "23:30",
+"t": "Ministério da Saúde põe três cidades de SP em alerta para calor extremo",
+"p": "São Sebastião, Ilhabela e Caraguatatuba estão no nível mais grave neste sábado (26); capital está em alerta severo",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Caraguatatuba",
+"Ilhabela"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/ministerio-da-saude-poe-tres-cidades-de-sp-em-alerta-para-calor-extremo",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:39",
+"t": "Sabesp interrompe captação de água em Cubatão após acidente no rio; Santos, São Vicente e Guarujá sentirão impactos",
+"p": "Sabesp interrompe captação de água em Cubatão após acidente no rio e abastecimento de Santos, São Vicente, Cubatão e Guarujá é afetado.",
+"tema": "Saneamento",
+"s": "alerta",
+"c": [
+"Cubatão",
+"Guarujá",
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/sabesp-interrompe-captacao-de-agua-em-cubatao-apos-acidente-no-rio-santos-sao-vicente-e-guaruja-sentirao-impactos/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:28",
+"t": "Às vésperas do Réveillon, cidade turística no litoral de SP mobiliza força-tarefa para combater comércio irregular de alimentos durante a temporada de verão",
+"p": "Com praias movimentadas, temperaturas elevadas e a expectativa de receber milhares de turistas durante as festas de fim de ano, Bertioga, no litoral de São Paulo, intensificou a fiscalização do comércio de alimentos. Na quarta-feira (23), a Prefeitura realizou uma megaoperação para combater a venda de produtos sem…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Bertioga"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/as-vesperas-do-reveillon-cidade-turistica-no-litoral-de-sp-mobiliza-forca-tarefa-para-combater-comercio-irregular-de-alimentos-durante-a-temporada-de-verao/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:09",
+"t": "Mulher morre em grave acidente envolvendo três veículos no trevo de Brasitânia, em Fernandópolis",
+"p": "Uma mulher morreu e outras duas pessoas ficaram feridas em um grave acidente de trânsito envolvendo três veículos na noite deste sábado (26), por volta das 20h, na Rodovia Percy Waldir Semeghini, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. Com a violência do impacto, o automóvel em que a vítima…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mulher-morre-em-grave-acidente-envolvendo-tres-veiculos-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:00",
+"t": "Adolescente comprou pintura por apenas R$ 20 em 1967 e quase seis décadas depois a pintora virou um fenômeno e a obra foi a leilão por mais de R$ 100 mil",
+"p": "Uma pintura comprada por apenas 5 dólares canadenses, aproximadamente R$ 20 reais, em 1967 se transformou em uma verdadeira raridade no mercado de arte. Mais de cinco décadas depois, a obra da artista canadense Maud Lewis foi leiloada por CA$ 25.960 (Cerca de R$ 102 mil reais), valor que supera em milhares de vezes…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/adolescente-comprou-pintura-por-apenas-r-20-em-1967-e-quase-seis-decadas-depois-a-pintora-virou-um-fenomeno-e-a-obra-foi-a-leilao-por-mais-de-r-100-mil/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:50",
+"t": "Notas de R$ 50, R$ 100 e R$ 200 podem desaparecer do Brasil e projeto prevê mudança que afetaria o dinheiro usado por milhões de brasileiros",
+"p": "Um projeto de lei apresentado pelo deputado federal Paulo Teixeira (PT-SP) propõe retirar gradualmente de circulação as cédulas de R$ 50, R$ 100 e R$ 200 em todo o Brasil. Se a proposta for aprovada pelo Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva (PT), a nota de R$ 20 passará a […]",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/notas-de-r-50-r-100-e-r-200-podem-desaparecer-do-brasil-e-projeto-preve-mudanca-que-afetaria-o-dinheiro-usado-por-milhoes-de-brasileiros/",
+"auto": true
+},
+{
 "d": "2026-12-26",
 "h": "21:37",
 "t": "Colisão entre Tracker e Corolla deixa dois motoristas feridos e carro tombado em cruzamento de Votuporanga",
@@ -363,6 +515,20 @@
 ],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/zoobotanico-de-rio-preto-tem-programacao-de-ferias-para-criancas-com-tema-macacos-veja-atividades/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "16:55",
+"t": "Morre professora Laís, ex-diretora do Centro do Professorado Paulista em São Bernardo",
+"p": "Laismeris Cardoso de Andrade faleceu nesta sexta-feira (25), vítima de câncer; educadora também atuou na defesa dos direitos dos professores e da educação pública",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376405/morre-professora-lais-ex-diretora-do-centro-do-professorado-paulista-em-sao-bernardo",
 "auto": true
 },
 {

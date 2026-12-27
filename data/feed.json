@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-26T21:43:43-03:00",
-"novos_nesta_coleta": 23,
+"atualizado": "2026-12-27T04:11:23-03:00",
+"novos_nesta_coleta": 12,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -50,6 +50,158 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-27",
+"h": "03:43",
+"t": "É hoje: Thaeme & Thiago fazem show na Praça da Matriz de Macedônia",
+"p": "A dupla sertaneja Thaeme & Thiago se apresenta hoje, sábado, 26 de dezembro, na Praça da Matriz de Macedônia. O show começa às 22h e é uma realização da Prefeitura Municipal de Macedônia, por meio da Secretaria de Turismo, Cultura e Lazer, com apoio do Ministério do Turismo. Formada em 2011, a dupla está há […]",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/e-hoje-thaeme-thiago-fazem-show-na-praca-da-matriz-de-macedonia/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "03:43",
+"t": "Mulher morre em grave acidente envolvendo três veículos no trevo de Brasitânia, em Fernandópolis",
+"p": "Uma mulher morreu e outras duas pessoas ficaram feridas em um grave acidente de trânsito envolvendo três veículos na noite deste sábado (26), por volta das 20h, na Rodovia Percy Waldir Semeghini, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. Com a violência do impacto, o automóvel em que a vítima…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mulher-morre-em-grave-acidente-envolvendo-tres-veiculos-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "03:43",
+"t": "Professora de Iturama (MG) morre e marido, conselheiro tutelar, fica ferido em grave acidente no trevo de Brasitânia, em Fernandópolis",
+"p": "A professora Lizete Maria da Silva, de aproximadamente 60 anos e bastante conhecida no município de Iturama (MG), morreu em um grave acidente de trânsito registrado na noite deste sábado (26), por volta das 20h, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. O marido dela, um homem de 60 anos…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/professora-de-iturama-mg-morre-e-marido-conselheiro-tutelar-fica-ferido-em-grave-acidente-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "02:10",
+"t": "Frente fria e mais recordes de calor: como será a semana do Ano Novo em SP",
+"p": "Chuva forte pode atingir a capital neste domingo (27/12), mas alívio será breve; Inmet prevê até 38°C na quarta-feira (30/12)",
+"tema": "Meio ambiente",
+"s": "anunciado",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/frente-fria-e-mais-recordes-de-calor-como-sera-a-semana-do-ano-novo-em-sp",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "23:40",
+"t": "Professora de Iturama (MG) morre e marido, conselheiro tutelar, fica ferido em grave acidente no trevo de Brasitânia, em Fernandópolis",
+"p": "A professora Lizete Maria da Silva, de aproximadamente 60 anos e bastante conhecida no município de Iturama (MG), morreu em um grave acidente de trânsito registrado na noite deste sábado (26), por volta das 20h, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. O marido dela, um homem de 60 anos…",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/professora-de-iturama-mg-morre-e-marido-conselheiro-tutelar-fica-ferido-em-grave-acidente-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "23:30",
+"t": "Ministério da Saúde põe três cidades de SP em alerta para calor extremo",
+"p": "São Sebastião, Ilhabela e Caraguatatuba estão no nível mais grave neste sábado (26); capital está em alerta severo",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Caraguatatuba",
+"Ilhabela"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/ministerio-da-saude-poe-tres-cidades-de-sp-em-alerta-para-calor-extremo",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:39",
+"t": "Sabesp interrompe captação de água em Cubatão após acidente no rio; Santos, São Vicente e Guarujá sentirão impactos",
+"p": "Sabesp interrompe captação de água em Cubatão após acidente no rio e abastecimento de Santos, São Vicente, Cubatão e Guarujá é afetado.",
+"tema": "Saneamento",
+"s": "alerta",
+"c": [
+"Cubatão",
+"Guarujá",
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/sabesp-interrompe-captacao-de-agua-em-cubatao-apos-acidente-no-rio-santos-sao-vicente-e-guaruja-sentirao-impactos/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:28",
+"t": "Às vésperas do Réveillon, cidade turística no litoral de SP mobiliza força-tarefa para combater comércio irregular de alimentos durante a temporada de verão",
+"p": "Com praias movimentadas, temperaturas elevadas e a expectativa de receber milhares de turistas durante as festas de fim de ano, Bertioga, no litoral de São Paulo, intensificou a fiscalização do comércio de alimentos. Na quarta-feira (23), a Prefeitura realizou uma megaoperação para combater a venda de produtos sem…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Bertioga"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/as-vesperas-do-reveillon-cidade-turistica-no-litoral-de-sp-mobiliza-forca-tarefa-para-combater-comercio-irregular-de-alimentos-durante-a-temporada-de-verao/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:09",
+"t": "Mulher morre em grave acidente envolvendo três veículos no trevo de Brasitânia, em Fernandópolis",
+"p": "Uma mulher morreu e outras duas pessoas ficaram feridas em um grave acidente de trânsito envolvendo três veículos na noite deste sábado (26), por volta das 20h, na Rodovia Percy Waldir Semeghini, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. Com a violência do impacto, o automóvel em que a vítima…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mulher-morre-em-grave-acidente-envolvendo-tres-veiculos-no-trevo-de-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "22:00",
+"t": "Adolescente comprou pintura por apenas R$ 20 em 1967 e quase seis décadas depois a pintora virou um fenômeno e a obra foi a leilão por mais de R$ 100 mil",
+"p": "Uma pintura comprada por apenas 5 dólares canadenses, aproximadamente R$ 20 reais, em 1967 se transformou em uma verdadeira raridade no mercado de arte. Mais de cinco décadas depois, a obra da artista canadense Maud Lewis foi leiloada por CA$ 25.960 (Cerca de R$ 102 mil reais), valor que supera em milhares de vezes…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/estilo-de-vida/adolescente-comprou-pintura-por-apenas-r-20-em-1967-e-quase-seis-decadas-depois-a-pintora-virou-um-fenomeno-e-a-obra-foi-a-leilao-por-mais-de-r-100-mil/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:50",
+"t": "Notas de R$ 50, R$ 100 e R$ 200 podem desaparecer do Brasil e projeto prevê mudança que afetaria o dinheiro usado por milhões de brasileiros",
+"p": "Um projeto de lei apresentado pelo deputado federal Paulo Teixeira (PT-SP) propõe retirar gradualmente de circulação as cédulas de R$ 50, R$ 100 e R$ 200 em todo o Brasil. Se a proposta for aprovada pelo Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva (PT), a nota de R$ 20 passará a […]",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/notas-de-r-50-r-100-e-r-200-podem-desaparecer-do-brasil-e-projeto-preve-mudanca-que-afetaria-o-dinheiro-usado-por-milhoes-de-brasileiros/",
+"auto": true
+},
 {
 "d": "2026-12-26",
 "h": "21:37",
@@ -412,6 +564,20 @@
 ],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/zoobotanico-de-rio-preto-tem-programacao-de-ferias-para-criancas-com-tema-macacos-veja-atividades/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "16:55",
+"t": "Morre professora Laís, ex-diretora do Centro do Professorado Paulista em São Bernardo",
+"p": "Laismeris Cardoso de Andrade faleceu nesta sexta-feira (25), vítima de câncer; educadora também atuou na defesa dos direitos dos professores e da educação pública",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376405/morre-professora-lais-ex-diretora-do-centro-do-professorado-paulista-em-sao-bernardo",
 "auto": true
 },
 {
@@ -55614,214 +55780,6 @@
 "num": "Nº 8.253",
 "qd": true,
 "mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Dirce Reis: Convoca a 2ª Conferência Municipal dos Direitos da Criança e do Adolescente do Município de D i r c e R e i s e d á o u t r a s providências)",
-"p": "Decreto nº 2.394, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Dirce Reis"
-],
-"src": "Diário Oficial de Dirce Reis",
-"u": "https://data.queridodiario.ok.org.br/3513850/2026-12-01/75767d84ab692cdecf4f4387065b57b85749b817.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 2.394",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Igaraçu do Tietê: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 01/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Igaraçu do Tietê"
-],
-"src": "Diário Oficial de Igaraçu do Tietê",
-"u": "https://data.queridodiario.ok.org.br/3520004/2026-12-01/d31978409a6499bd04aabcdceb87df42fde41f1d.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 01/12",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Jaú: Decreta Luto Oficial no Município de Jahu",
-"p": "Decreto nº 9.371, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Jaú"
-],
-"src": "Diário Oficial de Jaú",
-"u": "https://data.queridodiario.ok.org.br/3525300/2026-12-01/d53f285d6407c4921d7de655a176beda348fc50b.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 9.371",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Itapuí: Dispõe sobre estrutura e funcionamento do Conselho Tutelar de Itapuí)",
-"p": "Decreto nº 3.414, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Itapuí"
-],
-"src": "Diário Oficial de Itapuí",
-"u": "https://data.queridodiario.ok.org.br/3522901/2026-12-01/6bc9234c4a7f59105ce35a7142fc3a871e248ad0.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 3.414",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Monte Mor: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 01/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Monte Mor"
-],
-"src": "Diário Oficial de Monte Mor",
-"u": "https://data.queridodiario.ok.org.br/3531803/2026-12-01/4367b117669c8ac473275fd25e9d04ef62226175.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 01/12",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 1.768,24 e dá outras providências",
-"p": "Decreto nº 444, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-01/9f476dd204aa91f19464a78f1645a4ed0a9aad82.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 444",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Salto: Dispõe sobre movimentação orçamentária no valor de R$ 220.902,00 e dá outras providências",
-"p": "Decreto nº 445, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Salto"
-],
-"src": "Diário Oficial de Salto",
-"u": "https://data.queridodiario.ok.org.br/3545209/2026-12-01/9f476dd204aa91f19464a78f1645a4ed0a9aad82.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 445",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Sarutaiá: Dispõe sobre ponto facultativo nas repartições públicas municipais públicas municipais, e dá outras providências",
-"p": "Decreto nº 68, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Sarutaiá"
-],
-"src": "Diário Oficial de Sarutaiá",
-"u": "https://data.queridodiario.ok.org.br/3551207/2026-12-01/058c95bcfbc453150797820633ba5910ad393434.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 68",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Tremembé: Dispõe sobre atual ização monetária de tributos.” CLEMENTE",
-"p": "Decreto nº 8.137, publicado no Diário Oficial do município em 01/12/2026.",
-"tema": "Decretos",
-"s": "decreto",
-"c": [
-"Tremembé"
-],
-"src": "Diário Oficial de Tremembé",
-"u": "https://data.queridodiario.ok.org.br/3554805/2026-12-01/a142452da73f021c267d328be20d938037de075d.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Nº 8.137",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "06:00",
-"t": "Tremembé: prefeitura abre créditos suplementares no orçamento",
-"p": "O Diário Oficial do município de 01/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
-"tema": "Contas públicas",
-"s": "decreto",
-"c": [
-"Tremembé"
-],
-"src": "Diário Oficial de Tremembé",
-"u": "https://data.queridodiario.ok.org.br/3554805/2026-12-01/a142452da73f021c267d328be20d938037de075d.pdf",
-"auto": true,
-"org": "Prefeitura",
-"num": "Créditos 01/12",
-"qd": true,
-"mun": true
-},
-{
-"d": "2026-12-01",
-"h": "05:00",
-"t": "Dia D elimina 24 focos da dengue e encontra 580 imóveis fechados em Marília",
-"p": "Imóveis fechados e recusas de moradores impediram a atuação dos agentes em cerca de 40% dos endereços visitados.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/dia-d-elimina-24-focos-da-dengue-e-encontra-580-imoveis-fechados-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "05:00",
-"t": "Prefeitura realiza melhorias em praça do distrito de Padre Nóbrega",
-"p": "Intervenções contemplam a recuperação da pavimentação e melhorias no tanque de areia.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-realiza-melhorias-em-praca-do-distrito-de-padre-nobrega/",
-"auto": true
 }
 ]
 }
