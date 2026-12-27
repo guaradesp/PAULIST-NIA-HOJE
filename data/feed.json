@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-26T17:51:45-03:00",
-"novos_nesta_coleta": 24,
+"atualizado": "2026-12-26T21:43:43-03:00",
+"novos_nesta_coleta": 23,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -52,6 +52,274 @@
 "itens": [
 {
 "d": "2026-12-26",
+"h": "21:37",
+"t": "Colisão entre Tracker e Corolla deixa dois motoristas feridos e carro tombado em cruzamento de Votuporanga",
+"p": "Um grave acidente de trânsito envolvendo dois automóveis mobilizou equipes de resgate na tarde deste sábado (26), no cruzamento das ruas Paraíba e Bahia, em Votuporanga. Com a violência do impacto, um dos veículos acabou tombando sobre a via. De acordo com as informações apuradas no local, um Chevrolet Tracker…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/colisao-entre-tracker-e-corolla-deixa-dois-motoristas-feridos-e-carro-tombado-em-cruzamento-de-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:37",
+"t": "Novo apagão atinge Shopping Center Fernandópolis e região, paralisa serviços, afeta lojas e restaurantes neste sábado (26)",
+"p": "Um novo apagão atingiu o Shopping Center Fernandópolis e estabelecimentos situados no entorno do complexo na noite deste sábado (26), após o local já ter enfrentado sucessivas oscilações e quedas no fornecimento de energia elétrica ao longo do dia. Com o corte no abastecimento externo, o centro de compras ficou…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/novo-apagao-atinge-shopping-center-fernandopolis-e-regiao-paralisa-servicos-afeta-lojas-e-restaurantes-neste-sabado-26/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:37",
+"t": "Colisão entre dois veículos deixa dois feridos no trevo de acesso a Brasitânia, em Fernandópolis",
+"p": "Um acidente de trânsito envolvendo dois automóveis deixou duas pessoas feridas na noite deste sábado (26), por volta das 20h, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. Equipes de resgate foram acionadas para prestar atendimento às vítimas no local. De acordo com as informações apuradas junto…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/colisao-entre-dois-veiculos-deixa-dois-feridos-no-trevo-de-acesso-a-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:35",
+"t": "Colisão entre dois veículos deixa dois feridos no trevo de acesso a Brasitânia, em Fernandópolis",
+"p": "Um acidente de trânsito envolvendo dois automóveis deixou duas pessoas feridas na noite deste sábado (26), por volta das 20h, no trevo de acesso ao Distrito de Brasitânia, em Fernandópolis. Equipes de resgate foram acionadas para prestar atendimento às vítimas no local. De acordo com as informações apuradas junto…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/colisao-entre-dois-veiculos-deixa-dois-feridos-no-trevo-de-acesso-a-brasitania-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:13",
+"t": "Novo apagão atinge Shopping Center Fernandópolis e região, paralisa serviços, afeta lojas e restaurantes neste sábado (26)",
+"p": "Um novo apagão atingiu o Shopping Center Fernandópolis e estabelecimentos situados no entorno do complexo na noite deste sábado (26), após o local já ter enfrentado sucessivas oscilações e quedas no fornecimento de energia elétrica ao longo do dia. Com o corte no abastecimento externo, o centro de compras ficou…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/novo-apagao-atinge-shopping-center-fernandopolis-e-regiao-paralisa-servicos-afeta-lojas-e-restaurantes-neste-sabado-26/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "21:09",
+"t": "Prefeitura interdita parque de diversões no litoral de SP após morte de adolescente de 17 anos; descarga elétrica ou mal súbito são investigados",
+"p": "A Prefeitura de Mongaguá interditou cautelarmente todo o parque de diversões Moreno’s Park, instalado em frente à Praça Dudu Samba, no Centro da cidade, depois da morte de um adolescente de 17 anos na noite de sexta-feira (25). A medida vale para todas as atrações e só será suspensa quando laudos técnicos…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Mongaguá"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/prefeitura-interdita-parque-de-diversoes-no-litoral-de-sp-apos-morte-de-adolescente-de-17-anos-descarga-eletrica-ou-mal-subito-sao-investigados/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "20:14",
+"t": "Sabesp alerta para aumento no consumo de água em razão da onda de calor",
+"p": "Sabesp conta com reforço de 106 caminhões-pipa, 130 geradores, 78 bombas estratégicas e 38 caminhões para limpeza e desobstrução das redes de esgoto",
+"tema": "Saneamento",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/consumo-de-agua-no-litoral/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "20:04",
+"t": "Arsesp intensifica fiscalização e monitora operação da Sabesp durante todo o final de ano",
+"p": "A Agência Reguladora de Serviços Públicos do Estado de São Paulo (Arsesp) intensificou a fiscalização dos serviços de abastecimento de água e acompanhará a operação da Sabesp durante todo o final de ano. Desde o início das ocorrências de falta d’água, a Agência determinou à concessionária a adoção de medidas…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/arsesp-intensifica-fiscalizacao-e-monitora-operacao-da-sabesp-durante-todo-o-final-de-ano/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "20:04",
+"t": "Defesa Civil de SP alerta que onda de calor seguirá por todo estado, com temperaturas de até 42° e previsão de temporais",
+"p": "A intensa onda de calor deve persistir em todo o estado de São Paulo entre domingo (27) e quinta-feira (31), mantendo as temperaturas elevadas em praticamente todas as regiões. As máximas devem alcançar pelo menos 35°, com possibilidade de atingir 42° em pontos isolados da região Oeste e Noroeste. LEIA TAMBÉM:…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:59",
+"t": "Colisão entre Tracker e Corolla deixa dois motoristas feridos e carro tombado em cruzamento de Votuporanga",
+"p": "Um grave acidente de trânsito envolvendo dois automóveis mobilizou equipes de resgate na tarde deste sábado (26), no cruzamento das ruas Paraíba e Bahia, em Votuporanga. Com a violência do impacto, um dos veículos acabou tombando sobre a via. De acordo com as informações apuradas no local, um Chevrolet Tracker…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Votuporanga"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/colisao-entre-tracker-e-corolla-deixa-dois-motoristas-feridos-e-carro-tombado-em-cruzamento-de-votuporanga/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:58",
+"t": "Temporal: Campinas tem 117 quedas de árvores",
+"p": "Defesa Civil divulgou na noite deste sábado (26) um novo balanço de transtornos causados pelo temporal de Natal (25)",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/temporal-campinas-tem-117-quedas-de-arvores/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:44",
+"t": "Motoristas enfrentam trânsito lento na Anchieta e Imigrantes no sentido São Paulo",
+"p": "Congestionamento é provocado pelo excesso de veículos nos trechos de serra das duas rodovias na noite deste sábado (26)",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376402/motoristas-enfrentam-transito-lento-na-anchieta-e-imigrantes-no-sentido-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:42",
+"t": "É hoje: Thaeme & Thiago fazem show na Praça da Matriz de Macedônia",
+"p": "A dupla sertaneja Thaeme & Thiago se apresenta hoje, sábado, 26 de dezembro, na Praça da Matriz de Macedônia. O show começa às 22h e é uma realização da Prefeitura Municipal de Macedônia, por meio da Secretaria de Turismo, Cultura e Lazer, com apoio do Ministério do Turismo. Formada em 2011, a dupla está há […]",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/e-hoje-thaeme-thiago-fazem-show-na-praca-da-matriz-de-macedonia/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:33",
+"t": "Santos abre conversas para contratar Arboleda em meio a impasse com o São Paulo",
+"p": "Créditos: Rubens Chiri / São Paulo FC Arboleda negocia rescisão com o Tricolor",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/santos-abre-conversas-para-contratar-arboleda-em-meio-a-impasse-com-o-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:26",
+"t": "Criança e adolescente desaparecem em barragem de SP; um corpo é encontrado",
+"p": "Vítimas têm 7 e 17 anos, segundo informações preliminares. As buscas devem afetar abastecimento de água em 4 cidades da Baixada Santista",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/crianca-e-adolescente-desaparecem-em-barragem-de-sp-um-corpo-e-encontrado",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "19:17",
+"t": "Temporais severos atingem 5 estados e chuva forte chega a outros 15 neste domingo",
+"p": "Temporal severo ameaça 5 estados e chuva forte chega a 15 neste domingo (27); alerta cresce entre o fim da tarde e o início da noite.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/temporais-severos-atingem-5-estados-e-chuva-forte-chega-a-outros-15-neste-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "18:22",
+"t": "Fumaça se espalha pelo Shopping Center Norte após princípio de incêndio, provoca evacuação de lojas e assusta clientes em São Paulo",
+"p": "Um princípio de incêndio em uma das lojas do Shopping Center Norte, na Vila Guilherme, zona norte de São Paulo, provocou a evacuação de estabelecimentos próximos neste sábado (26/12). A retirada de clientes e funcionários ocorreu como medida preventiva, seguindo os protocolos de segurança do centro comercial.…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/fumaca-se-espalha-pelo-shopping-center-norte-apos-principio-de-incendio-provoca-evacuacao-de-lojas-e-assusta-clientes-em-sao-paulo/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "18:17",
+"t": "Transporte público precário aprofunda a desigualdade nas cidades",
+"p": "Em São Paulo, mais de 75% da população vive longe de estações de média e alta capacidade; projeto na divisa com Osasco propõe soluções.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Osasco"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "18:00",
+"t": "Cacau Show tem ex-consultora investigada por desvio de mais de R$ 240 mil de franqueados e Justiça bloqueia 30 contas ligadas a ela",
+"p": "A Polícia Civil do Distrito Federal investiga uma ex-consultora de negócios da Cacau Show suspeita de aplicar fraudes contra franqueados e desviar mais de R$ 240 mil. A Justiça determinou o bloqueio de aproximadamente 30 contas bancárias vinculadas à investigada, Lilmara Neto Oliveira, para impedir a movimentação…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/cacau-show-tem-ex-consultora-investigada-por-desvio-de-mais-de-r-240-mil-de-franqueados-e-justica-bloqueia-30-contas-ligadas-a-ela/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "18:00",
+"t": "Adolescente se apresenta à polícia após morte de homem espancado em Guarujá",
+"p": "Reprodução Menor compareceu à delegacia acompanhado da mãe e identificou, em imagens, sua participação nas agressões contra Ronaldo do Prado Silva.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarujá"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/policia/adolescente-se-apresenta-a-policia-apos-morte-de-homem-espancado-em-guaruja/",
+"auto": true
+},
+{
+"d": "2026-12-26",
 "h": "17:48",
 "t": "GCM ironiza perseguição e comemora queda de suspeitos: \"Vai morrer, gordão\"",
 "p": "Suspeitos estavam em moto durante perseguição; vídeo publicado por GCM nas redes já supera 6 milhões de visualizações e 33 mil comentários;",
@@ -60,6 +328,33 @@
 "c": [],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/gcm-ironiza-perseguicao-e-comemora-queda-de-suspeitos-vai-morrer-gordao",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "17:30",
+"t": "Frente fria chega a São Paulo e pode derrubar temperaturas de 38°C para 27°C, mas alívio do calor será passageiro e termômetros voltam a subir antes do Ano Novo",
+"p": "A chegada de uma frente fria ao Estado de São Paulo neste sábado (26/12) pode amenizar as altas temperaturas nos próximos dias, principalmente na faixa leste paulista. A mudança no tempo deve aumentar as instabilidades e trazer pancadas de chuva até segunda-feira (28/12), segundo a Defesa Civil. Na Capital, a…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/frente-fria-chega-a-sao-paulo-e-pode-derrubar-temperaturas-de-38c-para-27c-mas-alivio-do-calor-sera-passageiro-e-termometros-voltam-a-subir-antes-do-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "17:25",
+"t": "Adolescente se entrega à Polícia Civil por participar da morte do morador de Diadema em Guarujá",
+"p": "Ao lado da mãe, jovem esteve na delegacia acompanhado da mãe na madrugada de quinta-feira",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Diadema",
+"Guarujá"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376393/adolescente-se-entrega-a-policia-civil-por-participar-da-morte-do-morador-de-diadema-em-guaruja",
 "auto": true
 },
 {
@@ -131,6 +426,20 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4376389/sao-bernardo-renova-contrato-com-zagueiro-luizao",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "16:43",
+"t": "São Bernardo FC renova contrato com zagueiro Luizão",
+"p": "Atleta permanece no clube até novembro de 2027",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376389/sao-bernardo-fc-renova-contrato-com-zagueiro-luizao",
 "auto": true
 },
 {
@@ -55512,317 +55821,6 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mariliaeregiao/prefeitura-realiza-melhorias-em-praca-do-distrito-de-padre-nobrega/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "05:00",
-"t": "Michele Freitas é eleita presidente da Câmara de Guarujá para o biênio 2027-2028",
-"p": "Divulgação Vereadora do PSB recebeu 10 votos, contra nove de Juninho Eroso (PP), em eleição realizada durante sessão extraordinária nesta segunda-feira (30).",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Guarujá"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/michele-freitas-e-eleita-presidente-da-camara-de-guaruja-para-o-bienio-2027-2028/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "03:03",
-"t": "Defesa Civil renova alerta de chuvas persistentes em todo o Estado de São Paulo até terça-feira (1º)",
-"p": "A Defesa Civil do Estado de São Paulo renovou, nesta segunda-feira (30), o alerta meteorológico para a ocorrência de chuvas persistentes em todo o território paulista até terça-feira, 1º de dezembro.O cenário de instabilidade é provocado pelo deslocamento lento de um sistema meteorológico combinado ao transporte de…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/defesa-civil-renova-alerta-de-chuvas-persistentes-em-todo-o-estado-de-sao-paulo-ate-terca-feira-1o/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "03:03",
-"t": "Previsão do tempo para terça-feira (1º) aponta persistência de chuvas e raios",
-"p": "As instabilidades atmosféricas devem continuar atingindo grande parte do estado de São Paulo nesta terça-feira, 1º de dezembro, sob influência da Zona de Convergência do Atlântico Sul (ZCAS). A previsão indica pancadas de chuva intermitentes, variando de intensidade moderada a forte, com maior concentração a partir…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/previsao-do-tempo-para-terca-feira-1o-aponta-persistencia-de-chuvas-e-raios/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "03:03",
-"t": "Governo de SP destina R$ 21,2 milhões a obras preventivas e entrega 19 viaturas da Defesa Civil",
-"p": "O Governo de São Paulo anunciou, nesta segunda-feira (30), a destinação de R$ 21,2 milhões para obras de prevenção a desastres e para o reforço estrutural das Defesas Civis municipais. Em cerimônia no Palácio dos Bandeirantes, o governador Tarcísio de Freitas assinou 20 convênios com prefeituras — somando R$ 16,4…",
-"tema": "Meio ambiente",
-"s": "entregue",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/governo-de-sp-destina-r-212-milhoes-a-obras-preventivas-e-entrega-19-viaturas-da-defesa-civil/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "03:03",
-"t": "Adolescente esfaqueia colega e fere o próprio pai em frente a escola",
-"p": "Um adolescente de 16 anos esfaqueou um estudante de 17 e atingiu também o próprio pai na manhã desta segunda-feira (30) em frente à Escola Municipal de Ensino Fundamental e Médio (EMEFM) Linneu Prestes, localizada no bairro de Santo Amaro, na Zona Sul da capital paulista. A Polícia Militar foi acionada para atender…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/adolescente-esfaqueia-colega-e-fere-o-proprio-pai-em-frente-a-escola/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "02:30",
-"t": "MPSP investiga surto de bactéria que matou 3 após hemodiálise em hospital",
-"p": "Outros pacientes foram internados em hospitais da região após complicações severas durante tratamento no Conjunto Hospitalar de Sorocaba",
-"tema": "Saúde",
-"s": "alerta",
-"c": [
-"Sorocaba"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/mpsp-investiga-surto-de-bacteria-que-matou-3-apos-hemodialise-em-hospital",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "01:45",
-"t": "Detran-SP lança campanha de segurança no trânsito com foco em motociclistas",
-"p": "O Departamento Estadual de Trânsito de São Paulo lançou uma nova campanha de conscientização sobre o excesso de velocidade nesta segunda-feira (30), tendo como público-alvo os motociclistas – uma das categorias mais vulneráveis no trânsito. De acordo com a plataforma Infosiga, Sistema de Informações Gerenciais de…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/detran-sp-lanca-campanha-de-seguranca-no-transito-com-foco-em-motociclistas/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "01:45",
-"t": "São Paulo reduz feminicídios em 19,6% e aumenta em 40% as prisões por violência doméstica",
-"p": "A cidade de São Paulo registrou uma queda de 19,6% nos casos de feminicídio entre janeiro e outubro de 2026, na comparação com o mesmo período de 2025. Foram 41 ocorrências neste ano, contra 51 no ano anterior. O resultado reforça a importância das ações do Governo de São Paulo no enfrentamento à violência…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/sao-paulo-reduz-feminicidios-em-196-e-aumenta-em-40-as-prisoes-por-violencia-domestica/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "01:45",
-"t": "Com ações estratégicas das Polícias Civil e Militar, roubos caem 17,5% no estado de SP em dez meses",
-"p": "O estado de São Paulo registrou, entre janeiro e outubro deste ano, uma redução de 17,5% nos roubos em relação ao mesmo período de 2025. Foram 113.669 casos, 24.231 a menos em comparação aos 137.900 registrados no ano passado. Esse é o menor número registrado desde 2001. Segundo os dados da Secretaria da Segurança…",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/com-acoes-estrategicas-das-policias-civil-e-militar-roubos-caem-175-no-estado-de-sp-em-dez-meses/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "01:45",
-"t": "Fundo Social de SP e Defesa Civil enviam ajuda humanitária a Tambaú e outros cinco municípios atingidos por fortes chuvas",
-"p": "O Fundo Social de São Paulo enviou, nesta segunda-feira (30), ajuda humanitária a Tambaú, no nordeste paulista, para atender famílias atingidas pelas fortes chuvas dos últimos dias. A remessa integra uma série de ações realizadas em parceria com a Defesa Civil do Estado desde sexta-feira (27), que já contemplou…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo",
-"Tambaú"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/fundo-social-de-sp-e-defesa-civil-enviam-ajuda-humanitaria-a-tambau-e-outros-cinco-municipios-atingidos-por-fortes-chuvas/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "01:02",
-"t": "Quer ter um gato persa? Veja coisas que você precisa saber",
-"p": "O gato persa está entre as raças felinas mais populares no Brasil. No PetCenso 2025, levantamento feito com animais cadastrados nas plataformas da Petlove, ele representou 2% dos gatos da base e ficou atrás apenas do siamês entre os de raça definida. De temperamento geralmente calmo e dócil, ele é reconhecido pela…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/canal/viver-bem/quer-ter-um-gato-persa-veja-coisas-que-voce-precisa-saber/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:28",
-"t": "Sada busca diálogo com Prefeitura de São Bernardo para resolver problemas",
-"p": "Representante de grupo empresarial mineiro se diz disposto a solucionar operação ilegal e dívida que atinge R$ 180 milhões",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4371671/sada-busca-dialogo-com-prefeitura-de-sao-bernardo-para-resolver-problemas",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:05",
-"t": "Free flow começa a operar no sistema Anchieta-Imigrantes nesta terça-feira",
-"p": "Com o novo modelo na Anchieta-Imigrantes, a tarifa para veículos de passeio, que era R$ 40,60, será dividida em duas parcelas de R$ 20,30",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/free-flow-comeca-a-operar-no-sistema-anchieta-imigrantes-nesta-terca-feira",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "Prefeitura de Prudente abre novo leilão para venda de 55 terrenos",
-"p": "",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67840",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "UFA promove desafio de 24 horas ininterruptas de corrida de rua no parque do povo",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67839",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "Semob, Detran e Cart promovem blitz educativa de trânsito para motoclistas",
-"p": "",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67838",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "Campanha Fique Sabendo realiza 244 testes de HIV e sífilis na Praça 9 de Julho",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67837",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "Jornada Empreendedora promove capacitações voltadas às mulheres nesta terça e quinta",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67836",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "Junta de Serviço Militar orienta reservistas sobre apresentação anual do Exército",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67835",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "00:00",
-"t": "Sedepp promove palestra para boxistas do Shopping Popular com tema “Do Corre ao Resultado”",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67834",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "23:02",
-"t": "Homem é preso suspeito de dopar esposa e transferir quase R$ 700 mil em SP",
-"p": "Segundo a polícia, vítima era mantida em cárcere privado e teria sido submetida a transações financeiras e assinaturas de contratos",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/homem-e-preso-suspeito-de-dopar-esposa-e-transferir-quase-r-700-mil-em-sp",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "22:34",
-"t": "Decisão do STF suspende ação de R$ 130 milhões da Santa Casa de Votuporanga",
-"p": "Medida do ministro Gilmar Mendes, tomada a pedido do Governo Federal, paralisa processos judiciais que reivindicam a revisão dos valores da Tabela SUS em todo o país. A Santa Casa de Votuporanga confirmou ao Diário de Votuporanga que será diretamente afetada pela decisão do ministro Gilmar Mendes, do Supremo…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/decisao-do-stf-suspende-acao-de-r-130-milhoes-da-santa-casa-de-votuporanga/",
-"auto": true
-},
-{
-"d": "2026-11-30",
-"h": "22:30",
-"t": "Motorista é alvo de tiros na Rodovia Péricles Bellini em Votuporanga",
-"p": "Veículo foi atingido por pelo menos quatro disparos na SP-461; motorista não ficou ferido e caso é investigado pela Polícia Civil. Uma tentativa de homicídio foi registrada nesta segunda-feira (30.nov), na Rodovia Péricles Bellini (SP-461), em Votuporanga/SP. Segundo as informações apuradas, o condutor de um…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/motorista-e-alvo-de-tiros-na-rodovia-pericles-bellini-em-votuporanga/",
 "auto": true
 }
 ]
