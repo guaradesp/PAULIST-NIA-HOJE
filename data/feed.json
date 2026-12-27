@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-27T11:31:55-03:00",
-"novos_nesta_coleta": 46,
+"atualizado": "2026-12-27T16:44:13-03:00",
+"novos_nesta_coleta": 35,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -50,6 +50,467 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-27",
+"h": "16:23",
+"t": "Daniela Albuquerque, apresentadora da RedeTV!, revela violência doméstica na infância e desabafa: ‘Eu vivi muito isso dentro da minha casa’ em entrevista à Gazeta",
+"p": "A apresentadora e jornalista Daniela Albuquerque relembrou episódios de violência doméstica que viveu durante a infância em entrevista exclusiva à Gazeta. À frente do programa Sensacional, da RedeTV!, há 11 anos, a comunicadora também falou sobre os desafios da televisão, as críticas recebidas ao longo da carreira…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/daniela-albuquerque-apresentadora-da-redetv-revela-violencia-domestica-na-infancia-e-desabafa-eu-vivi-muito-isso-dentro-da-minha-casa-em-entrevista-a-gazeta/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "16:19",
+"t": "Serra do Japi tem fiscalização intensificada após aumento da procura por cachoeiras",
+"p": "Foto: Prefeitura de Jundiaí Operação conjunta da Guarda Municipal e dos agentes de trânsito busca combater irregularidades, preservar o meio ambiente e garantir a circulação de veículos.",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/fiscalizacao-serra-do-japi-calor-cachoeiras/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "16:02",
+"t": "GCM de Sorocaba prende homem por tráfico de drogas no Parque São Bento e localiza e apreende porções de entorpecente no bairro do Éden",
+"p": "Fotos: Divulgação/Sesu Na manhã do último sábado (26), a Guarda Civil Municipal (GCM) de Sorocaba prendeu um homem de 29 anos por tráfico de drogas, no bairro Parque São Bento. Com ele, foram apreendidas 153 porções de cocaína e R$ 560,60 em dinheiro. Durante patrulhamento preventivo nas proximidades do CEI 140,…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/gcm-de-sorocaba-prende-homem-por-trafico-de-drogas-no-parque-sao-bento-e-localiza-e-apreende-porcoes-de-entorpecente-no-bairro-do-eden/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "15:56",
+"t": "Dono de fortuna estimada em R$ 6,8 bilhões, Cristiano Ronaldo aposta em negócio de R$ 120 milhões para engarrafar até 600 milhões de litros de água por ano",
+"p": "Com uma fortuna estimada em US$ 1,2 bilhão pela revista Forbes, equivalente a aproximadamente R$ 6,8 bilhões, Cristiano Ronaldo amplia seus investimentos fora dos gramados. Aos 41 anos, o jogador português participa da construção de uma fábrica de água mineral natural na aldeia de Gostei, no município de Bragança,…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/esportes/dono-de-fortuna-estimada-em-r-68-bilhoes-cristiano-ronaldo-aposta-em-negocio-de-r-120-milhoes-para-engarrafar-ate-600-milhoes-de-litros-de-agua-por-ano/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "15:54",
+"t": "Aquário de Santos abre 500 vagas gratuitas para oficinas de férias e visitas noturnas em janeiro",
+"p": "Programação inclui pintura, teatro, experiências científicas, palestras sobre a Antártica e duas edições do passeio \"Os peixes dormem?\"",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/santos/aquario-de-santos-abre-500-vagas-gratuitas-para-oficinas-de-ferias-e-visitas-noturnas-em-janeiro.html",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "15:51",
+"t": "Ação conjunta apreende mais de 28 kg de drogas vindas do Paraguai entre Suzanápolis e Aparecida d’Oeste",
+"p": "Uma operação integrada entre equipes da Força Tática do 16º Batalhão de Polícia Militar do Interior e o Grupo Tático Rodoviário de Minas Gerais interceptou um veículo na manhã deste sábado (26) em uma estrada vicinal que liga Suzanápolis a Aparecida d’Oeste, no noroeste paulista. A abordagem ocorreu após…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Aparecida d'Oeste",
+"Suzanápolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/acao-conjunta-apreende-mais-de-28-kg-de-drogas-vindas-do-paraguai-entre-suzanapolis-e-aparecida-doeste/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "15:19",
+"t": "Após mortes em barragem, Baixada deve ter água normalizada até segunda",
+"p": "Abastecimento de água foi interrompido por 7h para buscas de jovens que desapareceram no entorno da Barragem Subálvea, em Cubatão",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Cubatão"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/apos-mortes-em-barragem-baixada-deve-ter-agua-normalizada-ate-2a-feira",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "15:00",
+"t": "Quem é Diogo Moreira, primeiro brasileiro campeão mundial e estreante na MotoGP que se envolveu em acidente com seis carros na Espanha aos 22 anos",
+"p": "O piloto brasileiro Diogo Moreira, de 22 anos, se envolveu em um acidente de trânsito na cidade de Lleida, na Espanha, na véspera de Natal. Segundo o jornal local Segre, ele atingiu cerca de seis veículos, alguns estacionados, e apresentou resultado positivo no teste do bafômetro realizado pela Guarda Urbana.…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/esportes/quem-e-diogo-moreira-primeiro-brasileiro-campeao-mundial-e-estreante-na-motogp-que-se-envolveu-em-acidente-com-seis-carros-na-espanha-aos-22-anos/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "15:00",
+"t": "Ônibus da Cometa quebra e passageiros enfrentam quase quatro horas espera",
+"p": "Repórter Yuri Macri está entre os 60 passageiros que seguiam para São Paulo",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/onibus-da-cometa-quebra-e-passageiros-enfrentam-quase-quatro-horas-espera/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:54",
+"t": "Jundiaí tem 3,5 milhões de pés de uva e produz cerca de 40 mil toneladas por ano",
+"p": "Foto: Prefeitura de Jundiaí Para além da tradicional Festa da Uva, a viticultura integra o cotidiano dos produtores rurais e os atrativos turísticos da cidade.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/turismo/jundiai-tem-35-milhoes-de-pes-de-uva-e-produz-cerca-de-40-mil-toneladas-por-ano/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:50",
+"t": "São Silvestre pode ter mudanças na programação devido ao calor intenso em São Paulo",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376485/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:43",
+"t": "PM identifica 30 irregularidades em 251 fiscalizações da saidinha em Rio Preto",
+"p": "A Polícia Militar realizou 251 fiscalizações de pessoas beneficiadas pela saída temporária em Rio Preto. Desse total, foram identificados 30 descumprimentos das condições estabelecidas pela Justiça, segundo balanço divulgado pelo 17º Batalhão de Polícia Militar do Interior (17º BPM/I). A irregularidade mais…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/pm-identifica-30-irregularidades-em-251-fiscalizacoes-da-saidinha-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:43",
+"t": "Com mar, lagoa, cachoeira e acesso à ilha, praia do Prumirim é roteiro completo em Ubatuba",
+"p": "Praia rústica reúne faixa de areia clara, quiosques, travessia rápida de barco e poços de água doce tudo no mesmo passeio",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Ubatuba"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/turismo/com-mar-lagoa-cachoeira-e-acesso-a-ilha-praia-do-prumirim-e-roteiro-completo-em-ubatuba.html",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:42",
+"t": "Trânsito para o litoral de SP tem lentidão na Imigrantes e restrição na Mogi-Bertioga nesta tarde de domingo",
+"p": "Motoristas que seguem para as praias de São Paulo devem se preparar para congestionamento nesta tarde de domingo (27). A Rodovia dos Imigrantes e a Mogi-Bertioga apresentam pontos de atenção por excesso de veículos, enquanto outras estradas que dão acesso à Baixada Santista e ao Litoral Norte têm trechos com…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/transito-para-o-litoral-de-sp-tem-lentidao-na-imigrantes-e-restricao-na-mogi-bertioga-nesta-tarde-de-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:34",
+"t": "Piscina de centro esportivo fica fechada após invasão",
+"p": "Invasores entraram na água durante tratamento químico, espalharam lixo pelo espaço e deixaram a piscina sem condições de uso",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/piscina-de-centro-esportivo-fica-fechada-apos-invasao/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:22",
+"t": "Carteirinha gratuita do Sesc dá acesso a piscinas, shows e viagens; veja quem tem direito e como solicitar",
+"p": "O Serviço Social do Comércio (Sesc) possui diversas unidades espalhadas pelo país e muitos cidadãos paulistas podem ter direito a uma carteirinha gratuita para aproveitar uma série de atividades culturais, esportivas e de lazer em diferentes unidades do Estado. A chamada Credencial Plena é destinada principalmente…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/estilo-de-vida/carteirinha-gratuita-do-sesc-da-acesso-a-piscinas-shows-e-viagens-veja-quem-tem-direito-e-como-solicitar/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:18",
+"t": "Banho de ofurô leva conforto e acolhimento a bebês prematuros em hospital de São Vicente",
+"p": "Cronograma organizado pela enfermagem prioriza o ganho de peso diário dos recém-nascidos; prática também aproxima mães e filhos durante internação",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/saovicente/banho-de-ofuro-leva-conforto-e-acolhimento-a-bebes-prematuros-em-hospital-de-sao-vicente.html",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:07",
+"t": "Acompanhe em tempo real: Sistema Anchieta-Imigrantes está em Operação 5×2 e registra pontos de lentidão neste domingo (27)",
+"p": "Na tarde deste domingo (27), as rodovias do Sistema Anchieta-Imigrantes registram alguns pontos de lentidão. As informações foram divulgadas pela Artesp (Agência de Transporte do Estado de São Paulo) e serão atualizadas em tempo real pela reportagem do Diário do Litoral. A cobrança dos pedágios segue sendo feita…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/sistema-anchieta-imigrantes-esta-em-operacao-5x2-e-registra-pontos-de-lentidao-neste-domingo-27/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "14:00",
+"t": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
+"p": "Redução está associada à vacinação de gestantes",
+"tema": "Saúde",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/vida/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:51",
+"t": "Sesc Verão oferece música, dança, teatro e esporte, veja programação",
+"p": "Unidades em Santo André e São Caetano terão atividades para crianças e adultos com presença de atletas e artistas variados",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santo André",
+"São Caetano do Sul"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376481/sesc-verao-oferece-musica-danca-teatro-e-esporte-veja-programacao",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:45",
+"t": "Mosaico de 2,4 mil anos é encontrado em escola onde Aristóteles ensinou Alexandre, o Grande e revela luxo da elite macedônia na Grécia",
+"p": "Na imagem, o mosaico encontrado na Grecia",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/mundo/mosaico-de-2-400-anos-e-encontrado-em-escola-onde-aristoteles-ensinou-alexandre-o-grande-e-revela-luxo-da-elite-macedonia-na-grecia/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:25",
+"t": "São Paulo fecha contratação de Kanu; contrato será até 2028",
+"p": "Fotos: Rafael Rodrigues/EC Bahia Falta apenas a assinatura para que o jogador seja do Tricolor",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-kanu-contrato-sera-ate-2028/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:21",
+"t": "Milton Leite é transferido da prisão e fica sob custódia em hospital de SP",
+"p": "",
+"tema": "Saúde",
+"s": "alerta",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376476/milton-leite-e-transferido-da-prisao-e-fica-sob-custodia-em-hospital-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:16",
+"t": "A 700 metros de altitude, paraíso escondido em SC tem ilhas, lagos e hortênsias que parecem de conto de fadas",
+"p": "Imagine percorrer uma estrada cercada por hortênsias, observar araucárias espalhadas pelas montanhas e, de repente, encontrar pequenas ilhas cercadas por grandes extensões de água. A paisagem parece distante dos destinos tradicionais de férias, mas fica no interior de Santa Catarina. O cenário está na Região dos…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/turismo/a-700-metros-de-altitude-paraiso-escondido-em-sc-tem-ilhas-lagos-e-hortensias-que-parecem-de-conto-de-fadas/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:12",
+"t": "Técnica de enfermagem é morta com blusa de crochê",
+"p": "Ex-companheiro, de 56 anos, é suspeito de matar a técnica de enfermagem e está sendo procurado pela Polícia Civil",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/tecnica-de-enfermagem-e-morta-com-blusa-de-croche/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "13:11",
+"t": "Chuva deixa zona norte de SP em estado de atenção para alagamentos",
+"p": "Passagem de frente fria associada à combinação do calor e da umidade provoca chuvas e risco de alagamentos neste domingo (27/12) em SP",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/chuva-deixa-zona-norte-de-sp-em-estado-de-atencao-para-alagamentos",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "12:58",
+"t": "Homem é preso suspeito de chutar barriga da companheira grávida",
+"p": "Segundo a polícia, homem teria chutado a barriga da companheira grávida e dado socos na cabeça da vítima",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/homem-e-preso-suspeito-de-chutar-barriga-de-companheira-gravida/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "12:55",
+"t": "Discussão leva PM a descobrir mandados de prisão contra manobrista em Rio Preto",
+"p": "Homem de 29 anos era procurado pela Justiça de Tanabi por dois processos",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Tanabi",
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/discussao-leva-pm-a-descobrir-mandados-de-prisao-contra-manobrista-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "12:42",
+"t": "Quatro cidades da Baixada Santista têm abastecimento afetado após acidente em rio",
+"p": "Governo de São Paulo montou gabinete de crise para acompanhar a retomada do serviço em Santos, São Vicente, Cubatão e Guarujá",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Cubatão",
+"Guarujá",
+"Santos"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/quatro-cidades-da-baixada-santista-tem-abastecimento-afetado-apos-acidente-em-rio.html",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "12:35",
+"t": "Duas quedas de balão em menos de 1 semana impactam transporte público de SP",
+"p": "Balões provocaram incêndios em terminal de ônibus de São Mateus, na zona leste, e na rede aérea da Linha 7-Rubi de trens, na zona noroeste",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/duas-quedas-de-balao-em-menos-de-1-semana-impactam-transporte-publico-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "12:00",
+"t": "Gabinete de crise monitora abastecimento após mortes no Rio Cubatão",
+"p": "Divulgação/Sabesp Grupo vai monitorar a retomada do serviço em Santos, São Vicente, Cubatão e Guarujá após a suspensão da captação devido ao afogamento de dois jovens.",
+"tema": "Saneamento",
+"s": "alerta",
+"c": [
+"Cubatão",
+"Guarujá",
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/gabinete-de-crise-monitora-abastecimento-apos-mortes-no-rio-cubatao/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "11:59",
+"t": "Saiu o resultado! Confira os números da Quina, Lotofácil, Timemania, Dia de Sorte e +Milionária deste domingo (27)",
+"p": "As Loterias da Caixa sortearam na manhã deste domingo (27/12/2026) os prêmios de concursos da Quina, Lotofácil, Timemania, +Milionária e Dia de Sorte.",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/variedades/saiu-o-resultado-confira-os-numeros-da-quina-lotofacil-timemania-dia-de-sorte-e-milionaria-deste-domingo-27/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "11:49",
+"t": "Onda de calor continua e temperaturas podem chegar a 42°C, diz Defesa Civil",
+"p": "Defesa Civil alerta para calor intenso, temporais com raios e ventos fortes",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/onda-de-calor-continua-e-temperaturas-podem-chegar-a-42c-diz-defesa-civil/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "11:48",
+"t": "Polícia Federal prende advogado investigado por incitar atentado contra Lula",
+"p": "Ele foi abordado pela Polícia Rodoviária Federal (PRF) e encaminhado à Delegacia da Polícia Federal em Uberlândia (MG)",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/policia-federal-prende-advogado-investigado-por-incitar-atentado-contra-lula/",
+"auto": true
+},
 {
 "d": "2026-12-27",
 "h": "11:20",
@@ -1264,6 +1725,20 @@
 ],
 "src": "Gazeta de S.Paulo",
 "u": "https://www.gazetasp.com.br/brasil/praias-de-sao-paulo-terao-fiscalizacao-reforcada-no-verao-com-76-vistorias-em-sistemas-de-esgoto-e-uso-de-satelites-e-inteligencia-artificial-para-detectar-poluicao/",
+"auto": true
+},
+{
+"d": "2026-12-26",
+"h": "16:20",
+"t": "Registro celebra a chegada de 2027 com show da Banda Baddini na Praça Beira Rio",
+"p": "Réveillon 2027",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Registro"
+],
+"src": "Prefeitura de Registro",
+"u": "https://registro.sp.gov.br/registro-celebra-a-chegada-de-2027-com-show-da-banda-baddini-na-praca-beira-rio/",
 "auto": true
 },
 {
@@ -55267,487 +55742,6 @@
 ],
 "src": "ACidade ON Campinas",
 "u": "https://www.acidadeon.com/campinas/politica/tarcisio-escolhe-mae-de-isabella-nardoni-para-secretaria/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "18:08",
-"t": "Promotoria requer que gestão Nunes implemente câmeras corporais na GCM",
-"p": "Ministério Público de SP ajuizou ação contra a prefeitura para a elaboração de um plano de implementação dos dispositivos no uniforme da GCM",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/promotoria-requer-que-gestao-nunes-implemente-cameras-corporais-na-gcm",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:56",
-"t": "BikeCine exibe ‘Elio’ no Centro Esportivo Vila Gabriel nesta sexta-feira (4)",
-"p": "Sessão gratuita de cinema começa às 18h30, com seleção de curtas. Ingressos estão disponíveis pelo site https://bikecine.com.br/ O Centro Esportivo “Jornalista Armando Bacelli”, na Vila Gabriel, sedia nesta sexta-feira (4), a partir das 18h30, o BikeCine. O cinema itinerante e movido a bicicletas, que funciona…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/bikecine-exibe-elio-no-centro-esportivo-vila-gabriel-nesta-sexta-feira-4/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:48",
-"t": "Programação de Natal em Suzano começa nesta quinta-feira (3) com o acender das luzes na Praça João Pessoa",
-"p": "Evento conta com a chegada do Papai Noel, apresentações musicais, teatrais e de dança",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Suzano"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/suzano/programacao-de-natal-em-suzano-comeca-nesta-quinta-feira-3-com-o-acender-das-luzes-na-praca-joao-pessoa/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:44",
-"t": "Responsabilidade fiscal e continuidade: veja íntegra do discurso de Trabuco",
-"p": "Novo ministro da Fazenda do governo Lula 4, Luiz Trabuco, faz aceno ao mercado e ao Congresso para pavimentar a gestão e elogiou Haddad",
-"tema": "Geral",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/responsabilidade-fiscal-e-continuidade-veja-integra-do-discurso-de-trabuco",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:42",
-"t": "Tarcísio anuncia mãe de Isabella Nardoni como secretária dos Direitos da Pessoa com Deficiência em SP",
-"p": "Ela substitui Marcos da Costa, secretário desde 2023; Tarcísio também confirmou a manutenção de Ana Biselli à frente da Secretaria de Turismo e Viagens",
-"tema": "Política",
-"s": "anunciado",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/tarcisio-anuncia-mae-de-isabella-nardoni-como-secretaria-dos-direitos-da-pessoa-com-deficiencia-em-sp/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:38",
-"t": "USF Rodrigo promove ação de combate à hipertensão e diabetes",
-"p": "A equipe da Unidade de Saúde da Família (USF Rodrigo) promoveu, na manhã desta terça-feira (1º), uma ação de conscientização e combate à hipertensão e diabetes para a comunidade local. Foram abordados temas referentes ao tratamento e cuidados diários, incluindo a avaliação dos pés. Os agentes de saúde prepararam um…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/usf-rodrigo-promove-acao-de-combate-a-hipertensao-e-diabetes/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:30",
-"t": "Tribunal de Contas instaura auditoria para apurar decoração natalina de SP",
-"p": "O TCM recebeu duas representações de parlamentares relacionadas aos contratos da decoração de Natal da capital paulista",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/tribunal-de-contas-instaura-auditoria-para-apurar-decoracao-natalina-de-sp",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:24",
-"t": "Câmara deve votar nesta quarta-feira orçamento da cidade de SP para 2027",
-"p": "Pauta do dia prevê a votação do PL 752/2026 e também de outros dois projetos de lei",
-"tema": "Contas públicas",
-"s": "anunciado",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/camara-deve-votar-nesta-quarta-feira-orcamento-da-cidade-de-sp-para-2027",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:23",
-"t": "Manga, prefeito de Sorocaba, quer proibir uso de burca e niqab na cidade",
-"p": "O prefeito alega que as vestimentas podem ser usadas para esconder menores de idade escravizadas ou procuradas criminosas",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/manga-prefeito-de-sorocaba-quer-proibir-uso-de-burca-e-niqab-na-cidade",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:21",
-"t": "City Tour está com inscrições abertas para passeios neste fim de semana (5 e 6)",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria do Turismo (Setur), está com inscrições abertas para o City Tour deste sábado (5) e domingo (6). Gratuitos e realizados em um ônibus estilo panorâmico, os passeios terão início às 9h, nos dois dias, com saída da Casa do Turista. As inscrições devem ser feitas pelo…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/city-tour-esta-com-inscricoes-abertas-para-passeios-neste-fim-de-semana-5-e-6/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:19",
-"t": "Sociedade civil pode se inscrever para participar do Conselho Municipal de Política Cultural de Sorocaba até dia 31 de dezembro",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria de Cultura (Secult), está recebendo inscrições de representantes da sociedade civil interessados em compor áreas do Conselho Municipal de Política Cultural (CMPC). As inscrições devem ser feitas, exclusivamente, pelo e-mail: secult@sorocaba.sp.gov.br, com cópia para…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/sociedade-civil-pode-se-inscrever-para-participar-do-conselho-municipal-de-politica-cultural-de-sorocaba-ate-dia-31-de-dezembro/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:09",
-"t": "Médico cai no golpe do falso advogado e perde cerca de R$ 85 mil em Marília",
-"p": "Caso está sendo investigado pela Polícia Civil de Marília Criminoso enviou falsa sentença judicial pelo WhatsApp e induziu a vítima a acessar links durante chamada de vídeo.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/medico-cai-no-golpe-do-falso-advogado-e-perde-cerca-de-r-85-mil-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "17:09",
-"t": "Prefeitura tem 14 vagas em concurso e salários de R$ 8,5 mil",
-"p": "Inscrições para concurso da Prefeitura de Jaboticabal devem ser realizadas de forma online até dia 7 de janeiro de 2027",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jaboticabal"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/prefeitura-tem-14-vagas-em-concurso-e-salarios-de-r-85-mil/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:58",
-"t": "Veja o momento em que ex-prefeito Lula Cabeleira é preso em São Paulo",
-"p": "Suspeito esteve à frente de cidade alagoana por quatro mandatos e foi localizado em SP após operação contra desvio de dinheiro público",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/veja-o-momento-em-que-ex-prefeito-lula-cabeleira-e-preso-em-sao-paulo",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:58",
-"t": "Secretaria da Educação leva projeto de Robótica e Sustentabilidade para alunos de escola da rede municipal de ensino",
-"p": "Fotos: Divulgação Secretaria da Educação (Sedu), em parceria com a iniciativa privada, proporciona Oficinas de Robótica para alunos do Ensino Fundamental, na E.M. “Irineu Leister”, na Zona Oeste da cidade. A iniciativa partiu de doação de kits de robótica feita pela Associação dos Engenheiros e Arquitetos de…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/secretaria-da-educacao-leva-projeto-de-robotica-e-sustentabilidade-para-alunos-de-escola-da-rede-municipal-de-ensino/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:54",
-"t": "Trecho da rodovia dos Imigrantes sentido São Paulo está interditado nesta terça-feira (01)",
-"p": "Bloqueio ocorre devido à restrição operacional; de acordo com a Ecovias Imigrantes, rodovia Anchieta opera com tráfego normal",
-"tema": "Transporte",
-"s": "alerta",
-"c": [],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/sistema-anchieta-imigrantes/trecho-da-rodovia-dos-imigrantes-no-sentido-sao-paulo-esta-interditado-nesta-terca-feira-01.html",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:47",
-"t": "Prefeitura divulga programação gratuita das Bibliotecas Municipais de Sorocaba em dezembro",
-"p": "Em dezembro, a Prefeitura de Sorocaba, por meio da Secretaria de Cultura (Secult), oferece programação gratuita na Biblioteca Municipal “Jorge Guilherme Senger”, no Alto da Boa Vista, e na Biblioteca Infantil Municipal “Renato Sêneca de Sá Fleury”, que fica no Centro, voltada às pessoas de todas as idades. As…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-divulga-programacao-gratuita-das-bibliotecas-municipais-de-sorocaba-em-dezembro/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:20",
-"t": "Festival de ginástica artística reúne turmas de centros esportivos",
-"p": "Projeto da Prefeitura de Sorocaba oferece aulas gratuitas a cerca de 200 crianças e adolescentes A Prefeitura de Sorocaba, por meio da Secretaria de Esporte e Qualidade de Vida (Sequav), promoveu, na manhã do último domingo (29), um festival voltado às turmas de ginástica artística dos centros esportivos…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/festival-de-ginastica-artistica-reune-turmas-de-centros-esportivos/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:17",
-"t": "Tarcísio cobra rigor contra facções após anúncio de Alckmin na Segurança",
-"p": "Governador Tarcísio de Freitas defendeu atuação integrada entre União e estados, mas pediu soluções mais duras contra crime organizado",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/tarcisio-cobra-rigor-contra-faccoes-apos-anuncio-de-alckmin-na-seguranca",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:12",
-"t": "Conflito entre gangues motivou tiroteio com 1 morto e 14 feridos em SP",
-"p": "Polícia Civil de Caraguatatuba, litoral norte de São Paulo, já identificou todos envolvidos no tiroteio e procura por 3 foragidos",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Caraguatatuba",
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/conflito-entre-gangues-motivou-tiroteio-com-1-morto-e-14-feridos-em-sp",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:10",
-"t": "Sebrae-SP forma nova turma em curso de esmaltação em gel para participantes de Ribeirão Branco",
-"p": "O Sebrae-SP, em parceria com a Prefeitura Municipal de Ribeirão Branco e o Sebrae Aqui, realizou o curso gratuito ‘Aprenda Técnicas de Esmaltação em Gel’, oferecendo às participantes a oportunidade de desenvolver novas habilidades e ampliar as possibilidades de atuação profissional no setor da beleza. A capacitação…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ribeirão Branco"
-],
-"src": "Jornal Ita News",
-"u": "https://jornalitanews.com.br/curso-esmaltacao-gel/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:07",
-"t": "Governo de SP leiloa 515 veículos em Rio Preto",
-"p": "Lote inclui até caminhão dos Bombeiros",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/governo-de-sp-leiloa-515-veiculos-em-rio-preto/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:04",
-"t": "Em seis anos Sorocaba cria quase 50.000 novos empregos",
-"p": "Desempenho foi melhor do que o do estado de São Paulo e do Brasil De acordo com os dados do Cadastro Geral de Empregados e Desempregados (Caged), divulgados na tarde desta segunda-feira (30), nos últimos seis anos, o estoque de empregos em Sorocaba passou de 189.654 para os atuais 238.663 (49.009 profissionais com…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/em-seis-anos-sorocaba-cria-quase-50-000-novos-empregos/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:00",
-"t": "Atleta vicentino conquista título pan-americano e projeta desafios no Powerlifting",
-"p": "Divulgação/Prefeitura de São Vicente O vicentino Marcos Alvino ganhou o título de campeão pan-americano de Powerlifting, na categoria até 140 kg.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Vicente"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/esporte/atleta-vicentino-conquista-titulo-pan-americano-e-projeta-desafios-no-powerlifting/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "16:00",
-"t": "Foragido por estupro de vulnerável é preso em obra dentro de condomínio em Guarujá",
-"p": "Arquivo/SSP Um procurado da Justiça foi localizado e preso na última sexta-feira (27) por estupro de vulnerável, no Condomínio Jardim Acapulco, em Guarujá.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Guarujá"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/guaruja-baixada/procurado-por-estupro-de-vulneravel-e-preso-fazendo-obras-em-condominio-de-guaruja/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "15:58",
-"t": "Cidades da região têm alto risco de dengue; veja quais",
-"p": "Levantamento aponta 112 áreas de alto risco em 21 cidades da região de Campinas; veja quais são os municípios",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/cidades-da-regiao-tem-alto-risco-de-dengue-veja-quais/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "15:45",
-"t": "Procon Sorocaba promove 3º Feirão Limpa Nome nesta sexta-feira (4)",
-"p": "Mutirão de atendimentos acontece das 9h às 17h, na agência central dos Correios A Prefeitura de Sorocaba, por meio do Procon Municipal, órgão ligado à Secretaria de Governo (Segov), realiza nesta sexta-feira (4), das 9h às 17h, a 3ª edição do Feirão Limpa Nome. O mutirão de atendimentos faz parte do Programa de…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/procon-sorocaba-promove-3o-feirao-limpa-nome-nesta-sexta-feira-4/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "15:11",
-"t": "Tarcísio anuncia nome para Direitos da Pessoa com Deficiência",
-"p": "Mudança no primeiro escalão do governo paulista substitui Marcos da Costa, que estava à frente da secretaria desde 2023",
-"tema": "Política",
-"s": "anunciado",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/tarcisio-anuncia-nome-para-direitos-da-pessoa-com-deficiencia/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "15:07",
-"t": "Câmara recebe 7 pedidos para cassar Dário e vereadores",
-"p": "Denúncias atingem seis vereadores da oposição e o prefeito; pedidos serão analisados pela Procuradoria da Câmara",
-"tema": "Política",
-"s": "alerta",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/camara-recebe-sete-pedidos-de-cassacao-em-campinas/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "15:04",
-"t": "Obras de transformação avançam em diferentes trechos da SP-055, entre Praia Grande e Peruíbe",
-"p": "Intervenções integram pacote de investimentos superior a R$ 500 milhões e deve alcançar R$ 1 bilhão até 2027",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Peruíbe"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/litoral/obras-de-transformacao-avancam-em-diferentes-trechos-da-sp-055-entre-praia-grande-e-peruibe/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "14:50",
-"t": "Comunicado: Informações sobre a autorização de eventos na Praça dos Expedicionários",
-"p": "Espaços públicos",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Registro"
-],
-"src": "Prefeitura de Registro",
-"u": "https://registro.sp.gov.br/comunicado-informacoes-sobre-a-autorizacao-de-eventos-na-praca-dos-expedicionarios/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "14:46",
-"t": "São Vicente resgata mais de 300 animais das ruas em 2026",
-"p": "No Dezembro Verde, Prefeitura reforça combate ao abandono e maus-tratos",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/litoral/sao-vicente-resgata-mais-de-300-animais-das-ruas-em-2026/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "14:29",
-"t": "Petrobras reajusta preço médio do querosene de aviação em 0,8%",
-"p": "Desde o início da guerra no Oriente Médio, combustível sobe 87,7%",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "14:19",
-"t": "Vera Cruz abre concurso com 23 vagas e salários de até R$ 4,5 mil",
-"p": "Edital prevê contratação de profissionais para áreas da saúde, educação, administração e serviços operacionais.",
-"tema": "Saúde",
-"s": "anunciado",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/vera-cruz-abre-concurso-com-23-vagas-e-salarios-de-ate-r-45-mil/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "13:57",
-"t": "Foragido pela morte de Guilherme Romero é preso pela PM em Alagoas",
-"p": "Ação da Polícia Militar localizou o acusado em Rio Largo, na Região Metropolitana de Maceió, em Alagoas.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/foragido-pela-morte-de-guilherme-romero-e-preso-pela-pm-em-alagoas/",
 "auto": true
 }
 ]
