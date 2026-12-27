@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-27T16:44:13-03:00",
-"novos_nesta_coleta": 35,
+"atualizado": "2026-12-27T20:50:01-03:00",
+"novos_nesta_coleta": 29,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -23,13 +23,12 @@
 "Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
-"Prefeitura de Presidente Prudente",
 "Prefeitura de Sorocaba",
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário)"
+"Diários Oficiais municipais (Querido Diário, 55 cidades com edição recente)"
 ],
 "fontes_com_erro": [
 {
@@ -47,9 +46,391 @@
 {
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
+},
+{
+"fonte": "Prefeitura de Presidente Prudente",
+"erro": "HTTP Error 404: Not Found"
 }
 ],
 "itens": [
+{
+"d": "2026-12-27",
+"h": "20:49",
+"t": "Após tragédia em reservatório, abastecimento de água volta à normalidade",
+"p": "O serviço ficou interrompido por sete horas, provocando o desabasteciment0 em residências e comércios de Santos, São Vicente, Cubatão e Guarujá, especialmente quem não tinha reserva de água",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Cubatão",
+"Guarujá",
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/reservatorio-em-cubatao-tragedia/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:44",
+"t": "Discussão leva PM a descobrir mandados de prisão contra manobrista em Rio Preto",
+"p": "Um manobrista de 29 anos foi preso neste sábado (26/12), depois que policiais militares descobriram a existência de dois mandados de prisão em aberto contra ele durante o atendimento de uma ocorrência de ameaça em uma pensão na região central de Rio Preto. Segundo o boletim de ocorrência, a Polícia Militar foi…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/discussao-leva-pm-a-descobrir-mandados-de-prisao-contra-manobrista-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:44",
+"t": "Ônibus da Cometa quebra e passageiros enfrentam quase quatro horas espera",
+"p": "Em um dos dias mais quentes do ano, passageiros de um ônibus da Viação Cometa enfrentam uma verdadeira maratona de transtornos neste domingo (27). O veículo, que saiu do Terminal Rodoviário da Barra Funda, em São Paulo, com destino a São José do Rio Preto, apresentou problemas mecânicos nas proximidades de Sumaré,…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São José do Rio Preto",
+"São Paulo",
+"Sumaré"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/onibus-da-cometa-quebra-e-passageiros-enfrentam-quase-quatro-horas-espera/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:18",
+"t": "Polícia de SP cumpre mandados de busca e apreensão e de internação contra um adolescente investigado por violência on-line",
+"p": "A Polícia Civil de São Paulo cumpriu mandados judiciais de busca e apreensão e de internação provisória contra um adolescente investigado por integrar e administrar um grupo virtual ligado a redes internacionais de violência on-line. Segundo a investigação, o grupo induzia crianças e adolescentes à automutilação,…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-de-sp-cumpre-mandados-de-busca-e-apreensao-e-de-internacao-contra-um-adolescente-investigado-por-violencia-on-line/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:14",
+"t": "Defesa Civil envia alerta para chuvas fortes, raios e granizo em duas cidades do litoral de São Paulo na noite deste domingo",
+"p": "A Defesa Civil emitiu um alerta de chuvas fortes nos celulares da população de Praia Grande e Itanhaém às 20h02. No comunicado, foi alertado que há chances de raios e de chuva de granizo. Conforme noticiado pelo Diário do Litoral, o Centro de Gerenciamento de Emergências Climáticas (CGE) da Prefeitura de São Paulo…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Praia Grande",
+"São Paulo",
+"Itanhaém"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/defesa-civil-alerta-praia-grande-e-itanhaem-para-chuvas-fortes-raios-e-granizo-na-noite-deste-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:09",
+"t": "Inscrições para a programação do “Férias Quentes” abrem nesta semana",
+"p": "A Prefeitura de Sorocaba abrirá, nesta semana, as inscrições para a programação especial do “Férias Quentes”, voltada às famílias sorocabanas, no Clube União Recreativo Campestre, do dia 5 a 31 de janeiro. Os interessados devem se inscrever no site da Prefeitura (https://www.sorocaba.sp.gov.br/). O objetivo é…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/inscricoes-para-a-programacao-do-ferias-quentes-abrem-nesta-semana/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:01",
+"t": "Produção de água é normalizada pela Sabesp no litoral de SP, mas o impacto no abastecimento pode durar até segunda em quatro cidades",
+"p": "A Sabesp informou neste domingo (27) que a produção de água foi normalizada depois de um acidente ocorrido no rio Cubatão na noite de sábado (26), mas o sistema ainda segue em recuperação. Segundo a companhia, por conta deste cenário, haverá impactos no abastecimento de Santos, São Vicente, Cubatão e Guarujá, que…",
+"tema": "Saneamento",
+"s": "alerta",
+"c": [
+"Cubatão",
+"Guarujá",
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/producao-de-agua-e-normalizada-pela-sabesp-no-litoral-de-sp-mas-o-impacto-no-abastecimento-pode-durar-ate-segunda-em-quatro-cidades/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:00",
+"t": "Chuva e alagamentos: regiões de SP têm alerta e entram em estado de atenção",
+"p": "As zonas norte, oeste e central da cidade de São Paulo entraram em estado de alerta para alagamentos às 18h50 deste domingo (27/12)",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/chuva-e-alagamentos-regioes-de-sp-tem-alerta-e-entram-em-estado-de-atencao",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:00",
+"t": "Em 1991, Saddam Hussein mandou drenar os pântanos do Iraque, transformou a região em deserto e destruiu 90% da área alagada; 35 anos depois, a água voltou e famílias começaram a retornar",
+"p": "Os pântanos do Iraque perderam 90% da área alagada após a drenagem de Saddam Hussein. Agora, a água voltou a transformar a região.",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/em-1991-saddam-hussein-mandou-drenar-os-pantanos-do-iraque-transformou-a-regiao-em-deserto-e-destruiu-90-da-area-alagada-35-anos-depois-a-agua-voltou-e-familias-comecaram-a-retornar/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "19:28",
+"t": "Volta do litoral provoca congestionamento nas rodovias em direção a São Paulo, enquanto capital registra 40 km de lentidão neste domingo",
+"p": "Os motoristas que retornam para São Paulo neste domingo (27/12) encontram pontos de congestionamento nas rodovias que ligam o litoral à capital paulista. A lentidão se concentra principalmente na Rodovia dos Imigrantes, na Anchieta e na Padre Manoel da Nóbrega, no sentido São Paulo. Como está o trânsito Na Rodovia…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/volta-do-litoral-provoca-congestionamento-nas-rodovias-em-direcao-a-sao-paulo-enquanto-capital-registra-40-km-de-lentidao-neste-domingo/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "19:16",
+"t": "SP: motorista é esfaqueada por ex ao deixar garagem de ônibus na zona leste",
+"p": "Homem tentou esfaquear a ex-companheira de 48 anos, que trabalhava como motorista de ônibus; suspeito foi preso neste domingo (27/12)",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/sp-motorista-e-esfaqueada-por-ex-ao-deixar-garagem-de-onibus-na-zona-leste",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "19:11",
+"t": "Chuva, granizo e vento forte causam estragos em Ribeirão Preto",
+"p": "Chuva causou transtornos no final da tarde deste domingo (27), em diversos pontos da cidade",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-granizo-e-vento-forte-causam-estragos-em-ribeirao-preto/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "19:11",
+"t": "Homem é preso após incendiar a própria casa e veículo durante discussão com a esposa em Fernandópolis",
+"p": "Um homem de 36 anos foi preso pela Polícia Militar no final da tarde deste domingo, 27 de dezembro, após atear fogo na própria residência e em um veículo na Rua Noruega, no bairro Parque Industrial, em Fernandópolis. O incêndio ocorreu durante uma discussão com a esposa. De acordo com as primeiras informações, o…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/homem-e-preso-apos-incendiar-a-propria-casa-e-veiculo-durante-discussao-com-a-esposa-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "18:59",
+"t": "Onda de calor continua em São Paulo apesar da chegada de frente fria, com temperaturas de até 42°C e previsão de temporais com ventos de 75 km/h até o Ano Novo",
+"p": "A onda de calor deve persistir em todo o estado de São Paulo até quinta-feira (31/12), com temperaturas de pelo menos 35°C e possibilidade de chegar a 42°C em pontos isolados das regiões Oeste e Noroeste do interior. A previsão da Defesa Civil também indica risco de temporais entre domingo (27/12) e segunda-feira…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/onda-de-calor-continua-em-sao-paulo-apesar-da-chegada-de-frente-fria-com-temperaturas-de-ate-42c-e-previsao-de-temporais-com-ventos-de-75-km-h-ate-o-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "18:50",
+"t": "Temporal provoca alagamentos, queda de árvore e deixa ônibus ilhado",
+"p": "Temporal provocou 28 ocorrências em Campinas, entre alagamentos, quedas de árvores e de muros",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/temporal-provoca-alagamentos-queda-de-arvore-e-deixa-onibus-ilhado/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "18:33",
+"t": "Grupo de 13 jovens é resgatado após se perder em trilha de cachoeira na Serra do Japi, em Jundiaí",
+"p": "Foto: Prefeitura de Jundiaí Equipes da Guarda Municipal localizaram o grupo durante a noite de sábado (26), nas proximidades da Cachoeira do Cipó; ninguém ficou ferido.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/jovens-resgatados-trilha-cachoeira-serra-do-japi/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "18:10",
+"t": "CET de Santos reajusta tarifas de guincho e diárias no pátio municipal para motos, carros e pesados",
+"p": "A Companhia de Engenharia de Tráfego (CET) vai reajustar as tarifas dos serviços de guincho e das diárias dos veículos apreendidos e levados ao pátio municipal a partir desta sexta-feira (1º). O aumento foi estabelecido pela Resolução 8, assinada pelo diretor-presidente da empresa, Antonio Carlos Silva Gonçalves, e…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/motoristas-de-santos-vao-pagar-mais-caro-no-guincho-e-no-patio-apos-aumento-da-cet-previsto-para-os-proximos-dias/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "18:02",
+"t": "Casa de repouso que pegou fogo em SP tinha licença expedida pela prefeitura",
+"p": "Documento foi emitido eletronicamente pela Prefeitura de São Paulo no dia 6 de novembro; uma idosa morreu e outros quatro ficaram feridos",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/casa-de-repouso-que-pegou-fogo-em-sp-tinha-licenca-expedida-pela-prefeitura",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:51",
+"t": "Chuva de granizo atinge Ribeirão Preto; veja vídeo",
+"p": "Moradores da zona Leste registraram chuva de granizo após dia de temperaturas elevadas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/chuva-de-granizo-atinge-ribeirao-preto-veja-video/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:38",
+"t": "Incêndio em casa de repouso deixa uma idosa morta e quatro feridas",
+"p": "Uma mulher de 78 anos morreu e outras quatro residentes, com idades entre 60 e 96 anos, ficaram feridas após um incêndio atingir uma casa de repouso na madrugada deste domingo (27), na zona leste da capital paulista. De acordo com informações confirmadas pela Secretaria da Segurança Pública (SSP) à Agência Brasil,…",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/incendio-em-casa-de-repouso-deixa-uma-idosa-morta-e-quatro-feridas/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:21",
+"t": "Mulher morre em acidente em rodovia no interior de SP",
+"p": "Mulher morreu em acidente na Rodovia Percy Waldir Semeguini em Fernandópolis (SP). Reprodução / Região Noroeste Uma mulher de 63 anos morreu em um acidente na Rodovia Percy Waldir Semeguini (SP-543) na noite deste sábado (26) em Fernandópolis (SP). Segundo a Polícia Rodoviária Estadual (PRE), por volta das 20h30, o…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mulher-morre-em-acidente-em-rodovia-no-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:21",
+"t": "VÍDEO: cachorro ‘caramelo’ se refresca em fonte de praça durante onda de calor no interior de SP",
+"p": "Cachorro ‘caramelo’ se refresca em fonte de praça de Rio Preto, SP 🐕 Um cachorro “caramelo” foi flagrado aproveitando a água da fonte da Praça Rui Barbosa, em São José do Rio Preto(SP), para se refrescar do calor intenso na quarta-feira (24), véspera de Natal. O vídeo foi gravado pelo morador Éd Mendonça, de 54 […]",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/video-cachorro-caramelo-se-refresca-em-fonte-de-praca-durante-onda-de-calor-no-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:21",
+"t": "Onda de calor faz procura por água mineral crescer 30% e indústria contrata novos funcionários no interior de SP",
+"p": "Altas temperaturas impulsionam o comércio de bebidas na região de Rio Preto As altas temperaturas do início do verão em consequência da onda de calor que atinge grande parte do país têm aquecido o comércio e a indústria de bebidas em São José do Rio Preto, no interior de São Paulo. Água mineral, refrigerantes e […]",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/onda-de-calor-faz-procura-por-agua-mineral-crescer-30-e-industria-contrata-novos-funcionarios-no-interior-de-sp/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:03",
+"t": "GCM de Sorocaba recupera motocicleta furtada e prende dois homens no Parque São Bento",
+"p": "A Guarda Civil Municipal (GCM) de Sorocaba recuperou, na tarde deste sábado (26), por volta de 15h, no Parque São Bento, Zona Norte da cidade, uma motocicleta Honda CG 160 Fan, que tinha sido furtada naquela tarde. Dois homens de 25 anos foram detidos por receptação dolosa e associação criminosa. A equipe recebeu…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/gcm-de-sorocaba-recupera-motocicleta-furtada-e-prende-dois-homens-no-parque-sao-bento/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "17:00",
+"t": "Volta do feriado de Natal provoca congestionamento na Anchieta e Imigrantes",
+"p": "Excesso de veículos causa lentidão em trechos das rodovias no sentido São Paulo e Litoral Sul neste domingo (27)",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376509/volta-do-feriado-de-natal-provoca-congestionamento-na-anchieta-e-imigrantes-",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "16:51",
+"t": "Rodovias de SP têm congestionamento em acessos ao litoral neste domingo",
+"p": "",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376507/rodovias-de-sp-tem-congestionamento-em-acessos-ao-litoral-neste-domingo",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "16:42",
+"t": "Água tranquila não significa segurança: Defesa Civil alerta para perigos invisíveis em locais inadequados",
+"p": "Foto: Reprodução/ POP TV Com o calor intenso, a busca por locais para se refrescar exige atenção redobrada para evitar afogamentos e outros acidentes.",
+"tema": "Água",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/saude/bem-estar/calor-riscos-nadar-locais-inadequados-defesa-civil/",
+"auto": true
+},
 {
 "d": "2026-12-27",
 "h": "16:23",
@@ -988,6 +1369,20 @@
 "c": [],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/queda-de-balao-provoca-incendio-em-terminal-de-onibus-na-zona-leste-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "08:41",
+"t": "Defesa Civil alerta para riscos de banhos em estruturas urbanas",
+"p": "Locais que não são destinados à natação podem esconder perigos como sucção, correntezas, contaminação, profundidade desconhecida e mudanças repentinas no nível da água",
+"tema": "Água",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/defesa-civil-alerta-para-riscos-de-banhos-em-estruturas-urbanas/",
 "auto": true
 },
 {
@@ -2604,6 +2999,24 @@
 "src": "Santa Portal",
 "u": "https://santaportal.com.br/baixada/numero-de-pessoas-com-diabetes-cresce-em-cidades-da-baixada-santista/",
 "auto": true
+},
+{
+"d": "2026-12-26",
+"h": "06:00",
+"t": "Águas de São Pedro: Declara Situação de Emergência",
+"p": "Decreto nº 6874, publicado no Diário Oficial do município em 26/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Águas de São Pedro"
+],
+"src": "Diário Oficial de Águas de São Pedro",
+"u": "https://data.queridodiario.ok.org.br/3500600/2026-12-26/ff94334c999b9cba7a42d026e093d34c946253b8.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 6874",
+"qd": true,
+"mun": true
 },
 {
 "d": "2026-12-26",
@@ -55340,408 +55753,6 @@
 ],
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/mulher-simula-pedido-de-pizza-pelo-190-para-denunciar-agressoes-do-companheiro/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "23:00",
-"t": "Bares, padarias e escolas terão novas regras contra engasgos em 2027; confira sa mudanças",
-"p": "A contagem regressiva de 180 dias para adaptar o comércio de alimentação às novas regras de prevenção contra engasgos já começou. Publicada no Diário Oficial da União na segunda-feira (30), a Lei nº 15.556 obriga bares, padarias, restaurantes e lanchonetes a colarem cartazes com manobras de salvamento em local…",
-"tema": "Educação",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/politica/bares-padarias-e-escolas-terao-novas-regras-contra-engasgos-em-2027-confira-sa-mudancas/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "22:53",
-"t": "Entidade muçulmana de SP repudia plano de Manga de proibir burca e niqab",
-"p": "Sociedade Beneficente Muçulmana diz que proposta divulgada pelo prefeito de Sorocaba fere liberdade religiosa e pede retirada",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/entidade-muculmana-de-sp-repudia-plano-de-manga-de-proibir-burca-e-niqab",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "21:28",
-"t": "Prefeito de Sorocaba quer proibir uso de burca por mulheres muçulmanas",
-"p": "",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4371877/prefeito-de-sorocaba-quer-proibir-uso-de-burca-por-mulheres-muculmanas",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "21:11",
-"t": "Homem quebra o pé ao invadir casa da ex e rasteja para atacá-la com faca",
-"p": "Vítima conseguiu trancar agressor dentro do imóvel, fugir do local e acionar a polícia. Homem, de 45 anos, foi preso em flagrante",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/homem-quebra-o-pe-ao-invadir-casa-da-ex-e-rasteja-para-ataca-la-com-faca",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "21:03",
-"t": "Mega-Sena de R$ 87,4 milhões divulga os números sorteados e a divisão dos prêmios desta terça-feira (1º)",
-"p": "A Caixa Econômica Federal realizou na noite desta terça-feira (1/12) o sorteio do concurso 3093 da Mega-Sena, com um prêmio estimado em R$ 87,4 milhões para o apostador que acertar as seis dezenas principais. As dezenas sorteadas no concurso foram: 09-11-20-32-40-49. Além da faixa principal para quem crava as seis…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/mega-sena-de-r-874-milhoes-divulga-os-numeros-sorteados-e-a-divisao-dos-premios-desta-terca-feira-1o/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "21:02",
-"t": "Quem é Anderson Pomini, chefe do Porto de Santos, indicado pelo partido Republicanos para assumir ministério no novo governo Lula",
-"p": "O Republicanos indicou Anderson Pomini, atual presidente da Autoridade Portuária de Santos (APS), para assumir o Ministério de Portos e Aeroportos no próximo mandato do presidente Luiz Inácio Lula da Silva. A indicação foi apresentada ao presidente do PT, Edinho Silva, responsável pelas articulações com partidos…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/quem-e-anderson-pomini-chefe-do-porto-de-santos-indicado-pelo-partido-republicanos-para-assumir-ministerio-no-novo-governo-lula/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:59",
-"t": "Menina de 12 anos morre após cair de cavalo em propriedade rural de Pedranópolis",
-"p": "Uma menina de 12 anos morreu no fim da tarde desta terça-feira, 1º de dezembro, após sofrer uma queda de cavalo em uma propriedade rural de Pedranópolis. A vítima chegou a ser levada à Unidade Básica de Saúde (UBS) Maria Marangoni Mantelo, onde recebeu atendimento de emergência da Unidade de Suporte Avançado (USA)…",
-"tema": "Saúde",
-"s": "alerta",
-"c": [
-"Pedranópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/menina-de-12-anos-morre-apos-cair-de-cavalo-em-propriedade-rural-de-pedranopolis/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:58",
-"t": "Somente em Atibaia, 22 participantes apresentam febre após prova na lama",
-"p": "Outros participantes da mesma competição relataram estarem internados com suspeita de leptospirose, mas Prefeitura não confirma a informação",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Atibaia"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/somente-em-atibaia-22-participantes-apresentam-febre-apos-prova-na-lama",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:45",
-"t": "Aos 59 anos, dona de pensão acolhia idosos vulneráveis, roubava suas aposentadorias e escondia corpos no jardim da própria casa",
-"p": "Dorothea Puente acolhia idosos em uma pensão nos EUA e foi condenada por assassinatos após a polícia descobrir corpos enterrados no jardim",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/dona-de-pensao-acolhia-idosos-vulneraveis-roubava-suas-aposentadorias-e-escondia-corpos-no-jardim-da-propria-casa/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:28",
-"t": "MP pede condenação e cassação do mandato de Rogério Nogueira",
-"p": "Deputado estadual do PSD é acusado de integrar esquema que teria desviado R$ 4,1 milhões da Alesp; parlamentar nega",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/mp-pede-condenacao-e-cassacao-do-mandato-de-rogerio-nogueira/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:27",
-"t": "Diadema e Ribeirão Pires realizam campanha de combate à Aids",
-"p": "Programação inclui seminários, rodas de conversa, orientações sobre prevenção e oferta de testes rápidos gratuitos para HIV, sífilis e hepatites virais",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Ribeirão Pires",
-"Diadema"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4371872/diadema-e-ribeirao-pires-realizam-campanha-de-combate-a-aids",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:22",
-"t": "Atletas de Votuporanga conquistam títulos brasileiros nas Paralimpíadas Escolares",
-"p": "Alunos da Escola Estadual Enny Tereza Longo Fracaro foram os únicos representantes da região a subir ao pódio nos Jogos Escolares Brasileiros Paralímpicos, realizados em São Paulo. O esporte paralímpico de Votuporanga voltou a ganhar destaque nacional. Os atletas da Escola Estadual Enny Tereza Longo Fracaro,…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Votuporanga",
-"São Paulo"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/atletas-de-votuporanga-conquistam-titulos-brasileiros-nas-paralimpiadas-escolares/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:07",
-"t": "Guto Volpi, prefeito de Ribeirão Pires | Política em Cena Especial Prefeitos",
-"p": "",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ribeirão Pires"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4371867/guto-volpi-prefeito-de-ribeirao-pires-%7C-politica-em-cena-especial-prefeitos",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:00",
-"t": "Rossini Diniz é eleito presidente da Câmara e promete gestão com diálogo",
-"p": "Vereador do MDB admitiu ter recebido apoio do vice-prefeito Fábio Marcondes na articulação pela presidência.",
-"tema": "Política",
-"s": "anunciado",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/rossini-diniz-e-eleito-presidente-da-camara-e-promete-gestao-com-dialogo/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "20:00",
-"t": "Segurança preso com pistola em Porsche é solto após pagar R$ 8 mil de fiança em Cubatão",
-"p": "Reprodução Além de segurança, o autuado Robson da Silva Martins, de 32 anos, afirmou ser também motorista do patrão misterioso e “CAC” nas horas vagas.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Cubatão"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/policia/seguranca-preso-com-pistola-em-porsche-e-solto-apos-pagar-r-8-mil-de-fianca-em-cubatao/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:56",
-"t": "Em marco histórico para a reciclagem, Coopervinte assume Coleta Seletiva de Votuporanga",
-"p": "Assinatura da ordem de serviço ocorreu nesta terça-feira (1º), no Paço Municipal, e marca a participação direta da cooperativa de catadores de materiais recicláveis. Votuporanga passa a contar com um modelo inédito de gestão da Coleta Seletiva, com a contratação da Cooperativa dos Catadores de Materiais Recicláveis…",
-"tema": "Geral",
-"s": "obra",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/em-marco-historico-para-a-reciclagem-coopervinte-assume-coleta-seletiva-de-votuporanga/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:55",
-"t": "Polícia Civil prende últimos suspeitos de roubo durante operação em Votuporanga",
-"p": "Ação da DIG de Fernandópolis, com apoio da Polícia Civil de Votuporanga, cumpriu mandados de prisão e busca contra os dois últimos investigados; grupo é apontado como responsável por roubo ocorrido em dezembro de 2025. A Polícia Civil prendeu, na manhã desta terça-feira (1º.dez), em Votuporanga/SP, mais dois…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Fernandópolis",
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/policia-civil-prende-ultimos-suspeitos-de-roubo-durante-operacao-em-votuporanga/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:53",
-"t": "Câmara presta homenagem histórica a Dr. Atílio Pozzobon Neto",
-"p": "Médico e ex-prefeito recebeu a principal honraria do Legislativo em reconhecimento aos mais de 40 anos de dedicação à medicina e às contribuições para o desenvolvimento de Votuporanga. Jorge Honorio jorgehonoriojornalista@gmail.com A Câmara Municipal de Votuporanga realizou na noite desta segunda-feira (30.nov), no…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/camara-presta-homenagem-historica-a-dr-atilio-pozzobon-neto/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:51",
-"t": "Reforma do Camprev: Prefeitura e sindicatos chegam a acordo",
-"p": "Acordo reuniu também o Conselho do Camprev e prevê pedágio menor e idade mínima de 61 anos para novas servidoras",
-"tema": "Transporte",
-"s": "anunciado",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/reforma-do-camprev-prefeitura-e-sindicatos-chegam-a-acordo/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:49",
-"t": "Mulher morre após carro atingir árvore ao tentar desviar de animal entre Riolândia e Cardoso",
-"p": "Maria Rosa dos Santos Matos, de 79 anos, não resistiu aos ferimentos e morreu no local. O motorista, de 73 anos, permanece internado na Santa Casa de Votuporanga. Uma idosa de 79 anos morreu e seu marido, de 73 anos, ficou gravemente ferido em um acidente registrado na manhã desta terça-feira (1º.dez) na Rodovia…",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Votuporanga",
-"Riolândia"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/mulher-morre-apos-carro-atingir-arvore-ao-tentar-desviar-de-animal-entre-riolandia-e-cardoso/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:48",
-"t": "Morador da região Sul ganha scooter elétrica em sorteio do Moeda Verde Digital",
-"p": "Felipe Roberto Mathar Martins foi contemplado no primeiro sorteio anual do programa que incentiva a reciclagem e o descarte correto de resíduos em Votuporanga; veículo será entregue no dia 5 de dezembro, durante evento que marca os 58 anos da Saev Ambiental. Um morador da região Sul de Votuporanga foi o ganhador da…",
-"tema": "Geral",
-"s": "entregue",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/morador-da-regiao-sul-ganha-scooter-eletrica-em-sorteio-do-moeda-verde-digital/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:45",
-"t": "Taxar o lucro duas vezes",
-"p": "Na semana passada, deputados do PT e de partidos aliados protocolaram na Câmara o PL 5.854/2026. A ideia é cobrar 15% de Imposto de Renda sobre todo lucro e dividendo que a empresa distribui ao sócio. Todo, mesmo. Sem valor mínimo. Desde janeiro, só sofre retenção de 10% quem recebe mais de R$ 50 mil […]",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/taxar-o-lucro-duas-vezes/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:26",
-"t": "Natal em Itaquaquecetuba terá shows musicais e espetáculo com Tirullipa",
-"p": "Programação tem início nesta sexta-feira (4) e espaço ficará disponível para visitação até 23 de dezembro",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Itaquaquecetuba"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/alto-tiete/natal-em-itaquaquecetuba-tera-shows-musicais-e-espetaculo-com-tirullipa/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "19:00",
-"t": "Ilhabela implanta ensino bilíngue em duas escolas municipais",
-"p": "Programa atenderá 272 estudantes da Educação Infantil e do Ensino Fundamental, com aulas em inglês integradas à rotina escolar",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Ilhabela"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/educacao/ilhabela-implanta-ensino-bilingue-em-duas-escolas-municipais.html",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "18:58",
-"t": "‘Nós vamos para a rua’, diz moradora de comunidade próxima à barragem",
-"p": "Famílias de Ribeirão questionam auxílio de R$ 810 para deixar área de risco da barragem Santa Teresa e cobram moradia digna",
-"tema": "Habitação",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/nos-vamos-para-a-rua-diz-moradora-de-comunidade-proxima-a-barragem/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "18:54",
-"t": "Veja cidades da região terão alta na conta de água",
-"p": "Reajuste de 6,2% nas tarifas da Sabesp começa a valer em 1º de janeiro de 2027 e supera a inflação do período",
-"tema": "Saneamento",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/economia/veja-cidades-da-regiao-terao-alta-na-conta-de-agua/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "18:50",
-"t": "Neymar critica falta de diálogo da comissão técnica antes da Copa e diz que Seleção é segundo plano",
-"p": "O atacante Neymar, camisa 10 do Santos, desabafou nesta terça-feira (1º) sobre os bastidores de sua preparação para a Copa do Mundo de 2026, competição em que o Brasil acabou eliminado pela Noruega nas oitavas de final. Durante participação no programa “Os Donos da Bola”, da TV Bandeirantes, o jogador afirmou que…",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/neymar-critica-falta-de-dialogo-da-comissao-tecnica-antes-da-copa-e-diz-que-selecao-e-segundo-plano/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "18:46",
-"t": "Bares e restaurantes serão obrigados a exibir cartazes com orientações sobre manobras de desengasgo",
-"p": "Lei nº 15.556/2026 entra em vigor em 180 dias",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/bares-e-restaurantes-serao-obrigados-a-exibir-cartazes-com-orientacoes-sobre-manobras-de-desengasgo/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "18:09",
-"t": "Tarcísio escolhe mãe de Isabella Nardoni para secretaria",
-"p": "Tarcísio de Freitas, escolheu a vereadora da capital paulista Ana Carolina Oliveira, mãe de Isabella Nardoni",
-"tema": "Política",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/tarcisio-escolhe-mae-de-isabella-nardoni-para-secretaria/",
 "auto": true
 }
 ]
