@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-27T20:50:01-03:00",
-"novos_nesta_coleta": 29,
+"atualizado": "2026-12-28T03:23:29-03:00",
+"novos_nesta_coleta": 15,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -28,7 +28,7 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário, 55 cidades com edição recente)"
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
@@ -53,6 +53,182 @@
 }
 ],
 "itens": [
+{
+"d": "2026-12-28",
+"h": "02:20",
+"t": "Parque ou demolição: futuro do Minhocão deve entrar em debate em 2027",
+"p": "Símbolo do centro, Minhocão pode ser desativado a partir da obra de extensão da Avenida Marquês de São Vicente, na zona oeste",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/parque-ou-demolicao-futuro-do-minhocao-deve-entrar-em-debate-em-2027",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "02:00",
+"t": "Prefeitura de SP: disputa em 2028 mobiliza direita e esquerda; veja cotados",
+"p": "Possíveis candidatos se colocam à disposição dos partidos para o pleito; ex-ministros, deputados, vereadores e secretários estão na lista",
+"tema": "Eleições",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/prefeitura-de-sp-disputa-em-2028-mobiliza-direita-e-esquerda-veja-cotados",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "01:30",
+"t": "‘Roque Santeiro’: Lulu confessa beijo ao padre e temporal interrompe procissão nesta segunda (28)",
+"p": "No capítulo desta segunda-feira (28), em ‘Roque Santeiro’, um ato de fé interrompido pela chuva e um segredo íntimo revelado no confessionário movimentam o início da semana em Asa Branca. Enquanto as beatas tentam rezar um terço em frente à boate Sexus, a procissão é interrompida por um forte temporal, pois a…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/roque-santeiro-lulu-confessa-beijo-ao-padre-e-temporal-interrompe-procissao-nesta-segunda-28/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "23:39",
+"t": "Praias do litoral de SP terão fiscalização reforçada, resposta em até 24 horas e tecnologia inédita para identificar sinais de poluição",
+"p": "A Companhia Ambiental do Estado de São Paulo (Cetesb) vai intensificar a fiscalização de estruturas de saneamento no litoral paulista durante a temporada de verão. O plano prevê 76 vistorias em estações de tratamento de esgoto, estações elevatórias, rios e canais que deságuam no mar, além da implantação de um…",
+"tema": "Saneamento",
+"s": "anunciado",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/praias-do-litoral-de-sp-terao-fiscalizacao-reforcada-resposta-em-ate-24-horas-e-tecnologia-inedita-para-identificar-sinais-de-poluicao/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "23:06",
+"t": "Enxurrada arrasta pessoa, que fica presa sob veículo na zona norte de SP",
+"p": "Vítima foi encontrada em parada cardiorrespiratória na Brasilândia; chuva forte colocou parte da capital em alerta para alagamentos",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/enxurrada-arrasta-pessoa-que-fica-presa-sob-veiculo-na-zona-norte-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "22:55",
+"t": "Cetesb procura bactérias invisíveis em 175 pontos do litoral de SP e explica por que uma praia pode estar imprópria mesmo com água limpa",
+"p": "A água transparente nem sempre está própria para banho. Da mesma forma, uma praia com aparência mais escura não é necessariamente imprópria. Para descobrir se o mar oferece condições adequadas aos banhistas, a Companhia Ambiental do Estado de São Paulo (Cetesb) realiza um trabalho que vai muito além da observação…",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/cetesb-procura-bacterias-invisiveis-em-175-pontos-do-litoral-de-sp-e-explica-por-que-uma-praia-pode-estar-impropria-mesmo-com-agua-limpa/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "22:50",
+"t": "Confederação pede antecipação em 2h da largada da São Silvestre por calor",
+"p": "CBAt cobra plano médico da prova e diz que antecipação deve ser de, no mínimo, uma hora e meia, mas organização ainda não anunciou decisão",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/confederacao-pede-antecipacao-em-2h-da-largada-da-sao-silvestre-por-calor",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "21:51",
+"t": "Homem é preso após incendiar a própria casa e veículo durante discussão com a esposa em Fernandópolis",
+"p": "Um homem de 36 anos foi preso pela Polícia Militar no final da tarde deste domingo, 27 de dezembro, após atear fogo na própria residência e em um veículo na Rua Noruega, no bairro Parque Industrial, em Fernandópolis. O incêndio ocorreu durante uma discussão com a esposa. De acordo com as primeiras informações, o…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/homem-e-preso-apos-incendiar-a-propria-casa-e-veiculo-durante-discussao-com-a-esposa-em-fernandopolis/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "21:51",
+"t": "Polícia apreende adolescente suspeito de chefiar grupo virtual de automutilação e violência on-line",
+"p": "A Polícia Civil do Estado de São Paulo cumpriu mandados judiciais de busca e apreensão e de internação provisória contra um adolescente investigado por administrar um grupo virtual conectado a redes internacionais de violência digital. De acordo com as apurações, a comunidade on-line coagia crianças e adolescentes…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/policia-apreende-adolescente-suspeito-de-chefiar-grupo-virtual-de-automutilacao-e-violencia-on-line/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "21:33",
+"t": "Chuva e alagamentos: regiões de SP entram em estado de atenção",
+"p": "",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376561/chuva-e-alagamentos-regioes-de-sp-entram-em-estado-de-atencao",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "21:15",
+"t": "Cubos de led com clipes musicais e cinema se destacam na orla de Praia Grande",
+"p": "O início da programação gratuita acontece a partir de terça (29), seguindo, de forma diária, até 24 de janeiro, das 12h às 00h.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/cubos-em-praia-grande/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "21:11",
+"t": "Polícia apreende adolescente suspeito de chefiar grupo virtual de automutilação e violência on-line",
+"p": "A Polícia Civil do Estado de São Paulo cumpriu mandados judiciais de busca e apreensão e de internação provisória contra um adolescente investigado por administrar um grupo virtual conectado a redes internacionais de violência digital. De acordo com as apurações, a comunidade on-line coagia crianças e adolescentes…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/policia-apreende-adolescente-suspeito-de-chefiar-grupo-virtual-de-automutilacao-e-violencia-on-line/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "21:08",
+"t": "Grupo forma cordão humano para resgatar mulheres de alagamento",
+"p": "Mulheres foram resgatadas de área alagada durante temporal em Campinas; chuva provocou 50 ocorrências na cidade",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/grupo-forma-cordao-humano-para-resgatar-mulheres-de-alagamento/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:53",
+"t": "Mais de 30 balões são flagrados sobrevoando SP neste fim de semana, diz PM",
+"p": "Corporação diz que levantamento foi feito pela Fundação Florestal, que registra os casos nas câmeras de monitoramento e repassa à polícia",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/mais-de-30-baloes-sao-flagrados-sobrevoando-sp-neste-fim-de-semana-diz-pm",
+"auto": true
+},
 {
 "d": "2026-12-27",
 "h": "20:49",
@@ -97,6 +273,23 @@
 ],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/onibus-da-cometa-quebra-e-passageiros-enfrentam-quase-quatro-horas-espera/",
+"auto": true
+},
+{
+"d": "2026-12-27",
+"h": "20:32",
+"t": "Grande ABC prevê R$ 13 bi em impostos e repasses para 2027",
+"p": "São Bernardo e Santo André concentram 58% do montante, enquanto Ribeirão Pires e Rio Grande da Serra dependem mais do FPM",
+"tema": "Contas públicas",
+"s": "anunciado",
+"c": [
+"Rio Grande da Serra",
+"Ribeirão Pires",
+"Santo André",
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376554/grande-abc-preve-rs-13-bi-em-impostos-e-repasses-para-2027",
 "auto": true
 },
 {
@@ -55557,202 +55750,6 @@
 "c": [],
 "src": "Informa Noroeste",
 "u": "https://informanoroeste.com.br/defesa-civil-mantem-alerta-ate-domingo-6-com-previsao-de-temporais-ventos-e-granizo/",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "03:20",
-"t": "Previsão do tempo indica instabilidade, raios e rajadas de vento nesta quarta-feira (2)",
-"p": "A atuação de um cavado meteorológico aliada à aproximação de uma frente fria deve provocar instabilidade climática em todo o Estado de São Paulo ao longo desta quarta-feira (2).Segundo a Defesa Civil estadual, há previsão de pancadas de chuva em diferentes regiões, com maior intensidade concentrada entre os…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/previsao-do-tempo-indica-instabilidade-raios-e-rajadas-de-vento-nesta-quarta-feira-2/",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "02:20",
-"t": "Preso em SP, Karl Marx é réu por homicídio no CE e espera júri há 15 anos",
-"p": "Acusado de atirar contra policiais no Guarujá, ele conseguiu autorização da Justiça, em 2017, para morar em SP enquanto aguardava julgamento",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Guarujá"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/preso-em-sp-karl-marx-e-reu-por-homicidio-no-ce-e-espera-juri-ha-15-anos",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "02:00",
-"t": "Avanço do PCC e queda de homicídios: como foi a segurança em SP sob Alckmin",
-"p": "Confirmado para comandar o Ministério da Segurança Pública, Alckmin acumulou controvérsias nos quase 13 anos em que governou São Paulo",
-"tema": "Segurança",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/avanco-do-pcc-e-queda-de-homicidios-como-foi-a-seguranca-em-sp-sob-alckmin",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "01:30",
-"t": "‘Roque Santeiro’: Mocinha pede demissão da prefeitura por causa de boate e Lulu se confessa ao Padre Hipólito nesta quarta (2)",
-"p": "No capítulo desta quarta-feira (2), em ‘Roque Santeiro’, os conflitos morais da Asa Branca e as paixões secretas do povo ganham novos contornos na rotina da cidade. Revoltada com o retorno da vida noturna que considera imoral para o município, a ex-noiva do milagreiro toma uma atitude radical contra a administração…",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/roque-santeiro-mocinha-pede-demissao-da-prefeitura-por-causa-de-boate-e-lulu-se-confessa-ao-padre-hipolito-nesta-quarta-2/",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "00:00",
-"t": "Karatecas conquistam prata e bronze no Campeonato Brasileiro em Londrina",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67846",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "00:00",
-"t": "Conselho Municipal de Saúde de Prudente realiza audiência pública",
-"p": "",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67845",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "00:00",
-"t": "Abertura da Vila Natal terá Orquestra do Guri e Chegada do Papai Noel no dia 11",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67844",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "00:00",
-"t": "Sedepp faz operação de retirada de faixas, placas e cartazes instalados em vias públicas",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67843",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "00:00",
-"t": "IV Fórum de Desenvolvimento Rural debate manejo de pastagens, crédito e legalização",
-"p": "",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67842",
-"auto": true
-},
-{
-"d": "2026-12-02",
-"h": "00:00",
-"t": "Conto de Natal do Cidadescola 2026 reúne famílias no Teatro Paulo Roberto Lisboa",
-"p": "",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Presidente Prudente"
-],
-"src": "Prefeitura de Presidente Prudente",
-"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/67841",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "23:30",
-"t": "Dois homens morrem após carro ser arrastado por enxurrada em SP",
-"p": "Temporal acumulou 118 mm de chuva em apenas 1h30; corpos das vítimas foram encontrados a cerca de 1 km do local onde o veículo foi levado",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/dois-homens-morrem-apos-carro-ser-arrastado-por-enxurrada-em-sp",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "23:30",
-"t": "Parentes que tentarem tomar bens de idosos na Justiça podem perder direito à herança",
-"p": "A exclusão do direito à herança para parentes ou terceiros que utilizarem a curatela de má-fé contra pessoas idosas foi aprovada pela Câmara dos Deputados por meio do PL 464/2026. De autoria do deputado Eriberto Medeiros (PSB-PE), a proposta modifica o Código Civil e o Estatuto da Pessoa Idosa para impedir que…",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/politica/parentes-que-tentarem-tomar-bens-de-idosos-na-justica-podem-perder-direito-a-heranca/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "23:05",
-"t": "Previsão do tempo indica instabilidade, raios e rajadas de vento nesta quarta-feira (2)",
-"p": "A atuação de um cavado meteorológico aliada à aproximação de uma frente fria deve provocar instabilidade climática em todo o Estado de São Paulo ao longo desta quarta-feira (2).Segundo a Defesa Civil estadual, há previsão de pancadas de chuva em diferentes regiões, com maior intensidade concentrada entre os…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/previsao-do-tempo-indica-instabilidade-raios-e-rajadas-de-vento-nesta-quarta-feira-2/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "23:05",
-"t": "Defesa Civil mantém alerta até domingo (6) com previsão de temporais, ventos e granizo",
-"p": "A Defesa Civil do Estado de São Paulo mantém um alerta meteorológico válido entre esta quarta-feira (2) e o próximo domingo (6) devido à previsão de chuvas frequentes, de moderada a forte intensidade, em todo o território paulista. Segundo o órgão, as precipitações devem ocorrer acompanhadas de descargas elétricas,…",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/defesa-civil-mantem-alerta-ate-domingo-6-com-previsao-de-temporais-ventos-e-granizo/",
-"auto": true
-},
-{
-"d": "2026-12-01",
-"h": "23:03",
-"t": "Mulher simula pedido de pizza pelo 190 para denunciar agressões do companheiro",
-"p": "Uma mulher conseguiu acionar a Polícia Militar de forma discreta na noite do último sábado (28), em Itaquaquecetuba, na Grande São Paulo, após ser agredida e ameaçada pelo companheiro. Durante a ligação para o telefone de emergência 190, a vítima fingiu estar fazendo um pedido de pizza antes de a chamada cair, o…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Itaquaquecetuba"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/mulher-simula-pedido-de-pizza-pelo-190-para-denunciar-agressoes-do-companheiro/",
 "auto": true
 }
 ]
