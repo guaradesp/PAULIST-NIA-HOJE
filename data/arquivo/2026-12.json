@@ -2,6 +2,207 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-29",
+"h": "06:02",
+"t": "Raio-X de Fernandópolis: Educação avança no Ideb, comércio lidera empregos e saneamento supera média paulista",
+"p": "Situada a 525 quilômetros da capital paulista, Fernandópolis encerra 2026 com uma população estimada em 73.706 habitantes, apresentando ritmo de crescimento demográfico superior ao da maioria dos municípios do estado.Segundo compilação de dados oficiais reunida pela plataforma Dado Bruto a partir de fontes como…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Fernandópolis",
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/raio-x-de-fernandopolis-educacao-avanca-no-ideb-comercio-lidera-empregos-e-saneamento-supera-media-paulista/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:01",
+"t": "São João das Duas Pontes celebra a virada do ano com shows musicais e queima de fogos sem estampido",
+"p": "A Prefeitura de São João das Duas Pontes preparou uma programação especial para celebrar a chegada de 2027 junto à população. A festa da virada acontece na próxima quinta-feira (31), a partir das 22h, na Praça da Matriz, localizada na Rua Arnaldo Rodrigues Neto, reunindo música ao vivo e confraternização aberta ao…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"São João das Duas Pontes"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/sao-joao-das-duas-pontes-celebra-a-virada-do-ano-com-shows-musicais-e-queima-de-fogos-sem-estampido/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:01",
+"t": "Mira Estrela prepara festa de Réveillon com shows musicais na Praça Central",
+"p": "O município de Mira Estrela se prepara para celebrar a chegada de 2027 com uma programação festiva aberta à comunidade na próxima quinta-feira (31). O evento acontece a partir das 22h, na Praça Central da cidade, reunindo moradores e visitantes em uma noite voltada ao lazer e à confraternização entre familiares e…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Mira Estrela"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/mira-estrela-prepara-festa-de-reveillon-com-shows-musicais-na-praca-central/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:01",
+"t": "Macedônia celebra a chegada de 2027 com show da Banda Bonde do Barão e queima de fogos",
+"p": "A Prefeitura de Macedônia preparou uma programação especial para receber o ano de 2027 em grande estilo junto à população local e visitantes da região. Batizada de “Virada Feliz”, a celebração acontece nesta quinta-feira, dia 31 de dezembro, a partir das 22h, na Praça da Matriz, com entrada gratuita e estrutura…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/macedonia-celebra-a-chegada-de-2027-com-show-da-banda-bonde-do-barao-e-queima-de-fogos/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Registros de contaminação na água da Sabesp atingem 106 cidades paulistas e geram cobranças por fiscalização",
+"p": "Levantamentos reunidos por entidades civis e órgãos públicos apontam o aumento de ocorrências envolvendo a qualidade da água distribuída em municípios paulistas atendidos pela Companhia de Saneamento Básico do Estado de São Paulo (Sabesp). Dados do Sistema de Informação de Vigilância da Qualidade da Água para…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/registros-de-contaminacao-na-agua-da-sabesp-atingem-106-cidades-paulistas-e-geram-cobrancas-por-fiscalizacao/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Governo de SP alerta para riscos de desidratação e insolação durante onda de calor",
+"p": "A forte onda de calor que atinge tanto a capital quanto o interior do estado de São Paulo neste fim de ano levou a Secretaria de Estado da Saúde (SES-SP) a emitir um alerta preventivo à população. A pasta orienta os moradores a redobrarem os cuidados diários e a observarem os primeiros sintomas de desidratação, […]",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/governo-de-sp-alerta-para-riscos-de-desidratacao-e-insolacao-durante-onda-de-calor/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Programa Saúde Digital Paulista resolve mais de 80% dos casos na atenção básica",
+"p": "Mais de oito em cada dez pacientes atendidos pelo programa Saúde Digital Paulista na atenção primária têm seus problemas solucionados diretamente pelas equipes locais, dispensando encaminhamentos para unidades de maior complexidade. Criada em 2024 pelo Governo de São Paulo e coordenada pela Secretaria de Estado da…",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/programa-saude-digital-paulista-resolve-mais-de-80-dos-casos-na-atencao-basica/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "Marília integra rede de apoio a jovens após saída da Fundação Casa",
+"p": "Iniciativa reúne 149 municípios paulistas e oferece acompanhamento para acesso à educação, qualificação profissional, emprego e serviços públicos.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/marilia-fundacao-casa-programa-reinsercao-social/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "Sesc Verão estreia em Marília com atividades gratuitas e atletas convidados",
+"p": "Programação gratuita começa em 2 de janeiro e reúne vivências esportivas, torneios e encontros com atletas convidados.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/sesc-verao-marilia-2027-atletas-programacao/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "Veja o que abre e fecha em Marília durante o feriado de Ano Novo",
+"p": "Repartições municipais retomam atendimento em 4 de janeiro; serviços essenciais terão funcionamento diferenciado.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/o-que-abre-e-fecha-ano-novo-marilia/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "TCE cita falhas graves e manda anular PPP do lixo em Marília",
+"p": "Licitação está suspensa desde setembro, e decisão do conselheiro ainda será submetida ao plenário do Tribunal de Contas.",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/tce-cita-falhas-graves-e-manda-anular-ppp-do-lixo/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "Santos amplia retaguarda hospitalar com nove leitos para casos relacionados ao calor",
+"p": "Raimundo Rosa/Divulgação Prefeitura de Santos Serão quatro leitos no Complexo Hospitalar David Capistrano e Filho e mais cinco na Beneficência Portuguesa.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santos-amplia-retaguarda-hospitalar-com-nove-leitos-para-casos-relacionados-ao-calor/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "Bom Prato da Baixada Santista serve almoço especial de Ano Novo por R$ 1",
+"p": "Divulgação/Governo de SP Na quinta, as unidades do Bom Prato na Baixada Santista servirão exclusivamente o almoço especial, e não haverá jantar.",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/bom-prato-da-baixada-santista-serve-almoco-especial-de-ano-novo-por-r-1/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "05:00",
+"t": "Após frente fria, Baixada Santista volta a ter temperaturas elevadas a partir desta terça",
+"p": "Arquivo/Prefeitura de Santos O tempo deve voltar a ficar mais firme na Baixada Santista a partir desta terça-feira (29), com máximas que podem chegar a 36ºC.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/apos-frente-fria-baixada-santista-volta-a-ter-temperaturas-elevadas-a-partir-desta-terca/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "00:05",
+"t": "Surto de diarreia e vômito em prédio é investigado pela Prefeitura de SP",
+"p": "Em menos de uma semana, 34 moradores apresentaram sintomas. Prefeitura investiga o caso desde o último sábado (26/12)",
+"tema": "Política",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/surto-de-diarreia-e-vomito-em-predio-e-investigado-pela-prefeitura-de-sp",
+"auto": true
+},
+{
 "d": "2026-12-28",
 "h": "22:37",
 "t": "Chef de Campos do Jordão dá dicas para reduzir o desperdício na ceia de Ano-Novo",
@@ -27,6 +228,20 @@
 ],
 "src": "NetCampos",
 "u": "https://www.netcampos.com/noticias/2026/12/campos-do-jordao-331-ar-condicionado-rede-ensino-2027.html",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "22:30",
+"t": "Investigação sobre ‘Noite dos Balões’ em Santo André não encontra culpados",
+"p": "Inquérito sobre incêndios provocados pela queda de artefatos em 2025 foi arquivada pela Justiça por falta de provas",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376768/investigacao-sobre-noite-dos-baloes-em-santo-andre-nao-encontra-culpados",
 "auto": true
 },
 {
@@ -67,6 +282,34 @@
 ],
 "src": "Marília Notícia",
 "u": "https://marilianoticia.com.br/mac/torcida-do-mac-se-mobiliza-e-inicia-pintura-do-abreuzao-para-a-estreia-na-a2/",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "21:08",
+"t": "Caixa Econômica sorteia concursos 7197 da Quina e 3865 Lotofácil nesta segunda-feira (28); veja resultados",
+"p": "A Caixa Econômica Federal sorteou na noite desta segunda-feira (28/12) as dezenas dos concursos 7197 da Quina, com prêmio acumulado em R$ ,47 milhões, e 3865 da Lotofácil, que pode pagar R$ 2 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7197 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/caixa-economica-sorteia-concursos-7197-da-quina-e-3865-lotofacil-nesta-segunda-feira-28-veja-resultados/",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "21:03",
+"t": "Férias em São Paulo terão encontro com personagens de Angry Birds no zoológico, bastidores dos cuidados com animais e ingressos a partir de R$ 19,90",
+"p": "O Zoológico de São Paulo preparou uma programação especial para as férias escolares, com atividades educativas, apresentações de animais e experiências temáticas. Entre os destaques estão os encontros com os personagens de Angry Birds 3: O Filme, nos dias 9 e 16 de janeiro, com possibilidade de tirar fotos em um…",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/entretenimento/ferias-em-sao-paulo-terao-encontro-com-personagens-de-angry-birds-no-zoologico-bastidores-dos-cuidados-com-animais-e-ingressos-a-partir-de-r-1990/",
 "auto": true
 },
 {
@@ -124,6 +367,20 @@
 ],
 "src": "Diário de Votuporanga",
 "u": "https://diariodevotuporanga.com.br/votuporanga-pode-ferver-a-40c-na-virada-do-ano-calor-extremo-preocupa/",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "20:37",
+"t": "Ano Novo muda rotina em São Paulo e afeta Metrô, CPTM, Poupatempo e Bom Prato; veja o que abre e fecha durante o feriado",
+"p": "O feriado de Ano Novo, em 1º de janeiro, vai alterar o funcionamento de serviços públicos estaduais em São Paulo. Hospitais manterão atendimento de urgência e emergência, enquanto unidades do Poupatempo, Detran-SP, Bom Prato e equipamentos culturais terão horários especiais ou ficarão fechados. No transporte…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/ano-novo-muda-rotina-em-sao-paulo-e-afeta-metro-cptm-poupatempo-e-bom-prato-veja-o-que-abre-e-fecha-durante-o-feriado/",
 "auto": true
 },
 {
@@ -2141,6 +2398,48 @@
 "c": [],
 "src": "Diário do Litoral",
 "u": "https://www.diariodolitoral.com.br/entretenimento/roque-santeiro-lulu-confessa-beijo-ao-padre-e-temporal-interrompe-procissao-nesta-segunda-28/",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "00:00",
+"t": "Vila Natal encerra programação nesta terça (29); iluminação segue até 6 de janeiro",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/77922",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "00:00",
+"t": "Recape no Jardim Rio 400 chega à Rua João Bohac; trabalhos serão concluídos nesta semana",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/77921",
+"auto": true
+},
+{
+"d": "2026-12-28",
+"h": "00:00",
+"t": "Prefeitura registra 17 ocorrências após vendaval; equipes seguem mobilizadas",
+"p": "",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Presidente Prudente"
+],
+"src": "Prefeitura de Presidente Prudente",
+"u": "https://www.presidenteprudente.sp.gov.br/site/noticia/77920",
 "auto": true
 },
 {
