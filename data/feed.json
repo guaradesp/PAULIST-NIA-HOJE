@@ -1,6 +1,6 @@
 {
-"atualizado": "2026-12-29T20:34:33-03:00",
-"novos_nesta_coleta": 83,
+"atualizado": "2026-12-30T03:19:20-03:00",
+"novos_nesta_coleta": 27,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -21,12 +21,15 @@
 "Boqnews",
 "Costa Norte",
 "Jornal Ita News",
+"Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
 "Prefeitura de Sorocaba",
 "Prefeitura de Santos",
+"Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)"
+"Diário Oficial (via Alesp)",
+"Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
 {
@@ -44,21 +47,360 @@
 {
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
-},
-{
-"fonte": "Portal Regional (Dracena)",
-"erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-},
-{
-"fonte": "Prefeitura de Registro",
-"erro": "<urlopen error timed out>"
-},
-{
-"fonte": "Diários Oficiais municipais (Querido Diário)",
-"erro": "The read operation timed out | The read operation timed out | HTTP Error 520: <none> | The read operation timed out | The read operation timed out | HTTP Error "
 }
 ],
 "itens": [
+{
+"d": "2026-12-30",
+"h": "02:30",
+"t": "Cantareira e outros mananciais recebem dobro de água prevista para dezembro",
+"p": "Sistema Cantareira e demais mananciais que abastecem a Grande SP receberam quase o dobro da água prevista para o mês de dezembro",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/cantareira-e-outros-mananciais-recebem-dobro-de-agua-prevista-para-dezembro",
+"auto": true
+},
+{
+"d": "2026-12-30",
+"h": "02:00",
+"t": "Polícia vê indícios de luta em veleiro onde coronel foi achado morto",
+"p": "Coronel aposentado do Exército Adriano da Costa e Silva, de 49 anos, foi encontrado morto com tiro na cabeça em veleiro no litoral paulista",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-ve-indicios-de-luta-em-veleiro-onde-coronel-foi-achado-morto",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "23:44",
+"t": "Menina de 6 anos morre em UPA e mãe acusa negligência médica",
+"p": "Menina morreu no Natal após mãe levar criança para UPA por coração acelerado. Ida na unidade de saúde foi a terceira em um mês",
+"tema": "Saúde",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/menina-de-6-anos-morre-em-upa-e-mae-acusa-negligencia-medica",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "23:31",
+"t": "Quase meio milhão de carros passaram pela Anchieta e Imigrantes no Natal e operação especial termina sem nenhuma morte na pista",
+"p": "O Sistema Anchieta-Imigrantes (SAI) recebeu 422.985 veículos durante o feriado de Natal de 2026. Apesar do fluxo intenso entre a capital paulista e a Baixada Santista, a operação especial terminou sem mortes nas rodovias. Ao longo dos três dias, entre quarta-feira (23) e sexta-feira (25), a Ecovias Imigrantes…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/quase-meio-milhao-de-carros-passaram-pela-anchieta-e-imigrantes-no-natal-e-operacao-especial-termina-sem-nenhuma-morte-na-pista/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:59",
+"t": "Onda de calor: temperatura na capital iguala marca mais alta em 83 anos",
+"p": "Segundo a Defesa Civil, os 37,2ºC registrados nesta terça (29/12) na capital iguala maior marca da série história, iniciada em 1943",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/onda-de-calor-temperatura-na-capital-mais-alta-em-83-anos",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:35",
+"t": "Rodovias estaduais de SP terão operação especial para receber 35,5 milhões de veículos e DER divulga melhores horários para viajar no Ano Novo",
+"p": "As rodovias estaduais de São Paulo devem receber mais de 35,5 milhões de veículos durante o feriado de Ano Novo. Para atender ao movimento, o Departamento de Estradas de Rodagem de São Paulo (DER-SP) preparou uma operação especial com 1.459 colaboradores e 323 viaturas distribuídos estrategicamente pela malha…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/rodovias-estaduais-de-sp-terao-operacao-especial-para-receber-355-milhoes-de-veiculos-e-der-divulga-melhores-horarios-para-viajar-no-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:28",
+"t": "Trabalhadores e adolescentes são resgatados em situação análoga à escravidão na região",
+"p": "Quatro trabalhadores adultos e dois adolescentes de 16 anos, todos naturais do Maranhão, foram encontrados em situação análoga à escravidão na tarde desta terça-feira (29) em Birigui, na região de Araçatuba, interior de São Paulo. De acordo com as informações apuradas, o grupo havia sido contratado para atuar como…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Araçatuba",
+"Birigui"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/trabalhadores-e-adolescentes-sao-resgatados-em-situacao-analoga-a-escravidao-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:28",
+"t": "Goleiro do Santos desaparece no mar após acidente com lancha",
+"p": "O goleiro do Santos Futebol Clube, Diógenes Vinicius, está desaparecido após um acidente envolvendo duas lanchas nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos, no litoral do Rio de Janeiro. Enquanto a Prefeitura de Búzios confirmou três mortes decorrentes da ocorrência, o Corpo de Bombeiros do…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/goleiro-do-santos-desaparece-no-mar-apos-acidente-com-lancha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:27",
+"t": "Carlos Bolsonaro perde disputa pelo gabinete de Flávio no Senado para Mauro Mendes e reclama de ‘manobra estranha’",
+"p": "O senador eleito Carlos Bolsonaro (PL-SC) começará seu novo mandato em fevereiro de 2027 com um revés nos bastidores do Congresso Nacional: ele não herdará o gabinete do irmão, o senador Flávio Bolsonaro (PL-RJ), localizado no 17º andar do Anexo 1 do Senado, uma das áreas mais prestigiadas da Casa. O espaço será…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/carlos-bolsonaro-perde-disputa-pelo-gabinete-de-flavio-no-senado-para-mauro-mendes-e-reclama-de-manobra-estranha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:00",
+"t": "Marinheiro de lancha envolvida em acidente com goleiro do Santos é preso após fugir sem prestar socorro em Búzios, no Rio de Janeiro",
+"p": "O marinheiro responsável por conduzir uma das lanchas envolvidas no acidente que deixou o goleiro Diógenes Vinicius, do Santos, desaparecido foi detido pela Polícia Civil do Rio de Janeiro nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos. Segundo o delegado Lauro Coelho, responsável pela…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/marinheiro-de-lancha-envolvida-em-acidente-com-goleiro-do-santos-e-preso-apos-fugir-sem-prestar-socorro-em-buzios-no-rio-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:00",
+"t": "Aos 12 anos, menina compra papelaria por R$ 37 mil, contrata a própria mãe por pouco mais de um salário mínimo e muda o negócio após queda nas vendas",
+"p": "Menina de 12 anos investiu as próprias economias em uma papelaria na China, contratou a mãe e mudou o negócio após queda nas vendas.",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/aos-12-anos-menina-compra-papelaria-por-r-37-mil-contrata-a-propria-mae-por-pouco-mais-de-um-salario-minimo-e-muda-o-negocio-apos-queda-nas-vendas/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:52",
+"t": "Filho de Diógenes, goleiro do Santos, morre em acidente de lancha",
+"p": "Polícia Civil confirmou a morte de outras duas mulheres",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376967/filho-de-diogenes-goleiro-do-santos-morre-em-acidente-de-lancha",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:52",
+"t": "Goleiro do Santos desaparece no mar após acidente com lancha",
+"p": "O goleiro do Santos Futebol Clube, Diógenes Vinicius, está desaparecido após um acidente envolvendo duas lanchas nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos, no litoral do Rio de Janeiro. Enquanto a Prefeitura de Búzios confirmou três mortes decorrentes da ocorrência, o Corpo de Bombeiros do…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/goleiro-do-santos-desaparece-no-mar-apos-acidente-com-lancha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:45",
+"t": "São Paulo: Conselho aprova orçamento com déficit",
+"p": "Rubens Chiri / saopaulofc.net Os números projetam um cenário financeiro desafiador para a próxima temporada",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-conselho-aprova-orcamento-com-deficit/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:19",
+"t": "Calor extremo: 5 cidades de SP têm temperatura acima dos 40ºC nesta terça",
+"p": "Em Tupi Paulista, a temperatura atingiu 41,3ºC nesta terça-feira 929/12), segundo registro divulgado pela Defesa Civil do Estado",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Tupi Paulista"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/calor-extremo-5-cidades-de-sp-tem-temperatura-acima-dos-40oc-nesta-terca",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:19",
+"t": "Moeda Verde Digital terá novo sorteio em 11 de janeiro com TV 50’ e Air Fryer",
+"p": "Iniciativa da Saev Ambiental incentiva o descarte correto de materiais recicláveis nos Ecotudos; primeiros sorteios já premiaram moradores de Votuporanga. Os participantes do programa Moeda Verde Digital terão uma nova oportunidade de concorrer a prêmios no próximo dia 11 de janeiro. Promovida pela Saev Ambiental,…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/moeda-verde-digital-tera-novo-sorteio-em-11-de-janeiro-com-tv-50-e-air-fryer/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:19",
+"t": "Onda de calor abarrota Serviço de Verificação de Óbitos no Hospital Guilherme Álvaro",
+"p": "Segundo informações da Secretaria de Saúde do Estado de São Paulo, o Serviço de Verificação de Óbitos (SVO) de Santos reforçou suas equipes diante do aumento de 40% na demanda por exames necroscópicos entre 21 e 28 de dezembro. Dos 50 corpos que estavam no serviço no domingo (27), 15 ainda estavam na unidade 48…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/svo-mortes-por-calor/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:17",
+"t": "Lula telefona para presidente de Cuba e presta solidariedade",
+"p": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Planalto"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:07",
+"t": "Caixa Econômica sorteia concursos 7198 da Quina e 3866 Lotofácil nesta terça-feira (29); veja resultados",
+"p": "A Caixa Econômica Federal sorteou na noite desta terça-feira (29/12) as dezenas dos concursos 7198 da Quina, com prêmio acumulado em R$ 8,5 milhões, e 3866 da Lotofácil, que pode pagar R$ 2 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7198 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/caixa-economica-sorteia-concursos-7198-da-quina-e-3866-lotofacil-nesta-terca-feira-29-veja-resultados/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:02",
+"t": "Moraes reduz de 17 para 11 anos e meio pena de empresário de Votuporanga condenado pelo 8 de Janeiro",
+"p": "Kingo Takahashi teve condenação revista com base na Lei da Dosimetria; outros quatro condenados da região também foram beneficiados, enquanto defesa de Jair Bolsonaro aguarda decisão. O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 17 anos para 11 anos e seis meses a pena do empresário…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/moraes-reduz-de-17-para-11-anos-e-meio-pena-de-empresario-de-votuporanga-condenado-pelo-8-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:00",
+"t": "São Bernardo oferecerá ônibus grátis e frota extra nos dias 31 e 1º",
+"p": "Logo após a chegada do Novo Ano, a partir da meia-noite da virada, uma frota de reforço composta por 10 a 15 coletivos estará posicionada estrategicamente no Terminal João Setti",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376951/sao-bernardo-oferecera-onibus-gratis-e-frota-extra-nos-dias-31-e-1-",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:59",
+"t": "Carro bate em mureta, capota e deixa duas pessoas feridas na Rodovia Euclides da Cunha",
+"p": "Acidente aconteceu na manhã deste domingo (27), em Estrela d’Oeste; vítimas seriam moradoras de Jales e foram encaminhadas à Santa Casa. Duas pessoas ficaram feridas após um Fiat/Uno bater contra uma mureta de concreto e capotar na manhã deste domingo (27.dez), na Rodovia Euclides da Cunha (SP-320), em Estrela…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Estrela d'Oeste",
+"Cunha",
+"Jales"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/carro-bate-em-mureta-capota-e-deixa-duas-pessoas-feridas-na-rodovia-euclides-da-cunha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:57",
+"t": "Nunes aprova R$ 1,4 bilhão a consórcio que irá operar bonde no Centro de SP",
+"p": "Consórcio Transvida, responsável por linhas de ônibus e trólebus, terá aporte de R$ 1,4 bilhão para implementar projeto de bonde na capital",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/nunes-aprova-r-1-bilhao-a-consorcio-que-ira-operar-bonde-no-centro-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:43",
+"t": "Cidade do interior de SP proíbe lavar carros e encher piscinas após alerta de falta d?água",
+"p": "",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376961/cidade-do-interior-de-sp-proibe-lavar-carros-e-encher-piscinas-apos-alerta-de-falta-d-agua",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:38",
+"t": "Câmara dos Deputados e Senado terão reajuste de 90% no auxílio-moradia",
+"p": "Mudança entra em vigor a partir de 1º de fevereiro de 2027",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/camara-dos-deputados-e-senado-terao-reajuste-de-90-no-auxilio-moradia/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:38",
+"t": "Kassab confirma ex-prefeito de Ribeirão em secretaria de ministério no Lula 4",
+"p": "Ex-prefeito Duarte Nogueira assumirá a secretaria-executiva do Ministério das Cidades; posse está marcada para quarta (6), às 17h, em Brasília",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/kassab-confirma-ex-prefeito-de-ribeirao-em-secretaria-de-ministerio-no-lula-4/",
+"auto": true
+},
 {
 "d": "2026-12-29",
 "h": "20:32",
@@ -143,6 +485,18 @@
 ],
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-bairros-de-ribeirao-que-podem-ficar-sem-agua-na-quarta/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:05",
+"t": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
+"p": "O Tribunal de Contas do Estado de São Paulo (TCESP) suspendeu nesta terça-feira (29) três editais da Agência de Águas do Estado de São Paulo (SP Águas) para obras de limpeza, desobstrução e desassoreamento do Rio Tietê, no estado de São Paulo. A decisão de suspensão, publicada no Diário Oficial do TCESP, é do…",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
 "auto": true
 },
 {
@@ -55254,383 +55608,6 @@
 ],
 "src": "Boqnews",
 "u": "https://www.boqnews.com/esportes/nottingham-forest-oferece-e-18-milhoes-e-goleiro-john-por-gabriel-bontempo/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "15:05",
-"t": "Pai denuncia atribuição de notas de inglês sem aulas em escola de Marília",
-"p": "Prefeitura confirma afastamento de professora, mas não esclarece os critérios utilizados para avaliar os estudantes.",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/pai-denuncia-atribuicao-de-notas-de-ingles-sem-aulas-em-escola-de-marilia/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "15:00",
-"t": "Câmara de Fernandópolis homenageia Fábio José Cavariani por mais de 20 anos de dedicação ao esporte",
-"p": "A Câmara Municipal de Fernandópolis entregou uma Moção de Aplausos a Fábio José Cavariani em reconhecimento aos mais de 20 anos dedicados ao desenvolvimento do esporte no município. A homenagem, proposta pelo vereador Afonso Pessuto, destaca a atuação de Fábio tanto na formação de atletas e orientação técnica…",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/camara-de-fernandopolis-homenageia-fabio-jose-cavariani-por-mais-de-20-anos-de-dedicacao-ao-esporte/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:59",
-"t": "\"Se alguém errou, o pau vai torar\", diz Nunes sobre gastos de Natal em SP",
-"p": "Prefeito de SP comentou a polêmica envolvendo os gastos com os enfeites de Natal",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/se-alguem-errou-o-pau-vai-torar-diz-nunes-sobre-gastos-de-natal-em-sp",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:56",
-"t": "PM apreende cocaína, maconha e explosivos em imóvel usado como entreposto no Guarujá",
-"p": "Força Tática encontrou drogas e explosivos em imóvel usado para armazenamento e preparo; Gate atuou no local e caso é investigado pela Polícia Federal",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/pm-apreende-cocaina-maconha-e-explosivos-em-imovel-usado-como-entreposto-no-guaruja.html",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:55",
-"t": "Idoso perde mais de R$ 50 mil em movimentações bancárias suspeitas",
-"p": "Caso está sendo investigado pela Polícia Civil de Marília Aposentado identificou saques por biometria, transferências via Pix e pagamentos que afirma não ter autorizado.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/idoso-perde-mais-de-r-50-mil-em-movimentacoes-bancarias-suspeitas-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:45",
-"t": "Prefeitura de Sorocaba é selecionada para participar do programa ‘Governos na Era da IA!’",
-"p": "A Prefeitura de Sorocaba recebeu a confirmação oficial, na quinta-feira (3), de sua seleção para integrar a primeira turma do programa ‘Governos na Era da Inteligência Artificial’. A candidatura foi articulada e formalizada pela Secretaria de Parcerias (Separ), com a colaboração da Secretaria do Gabinete Central…",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-de-sorocaba-e-selecionada-para-participar-do-programa-governos-na-era-da-ia/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:39",
-"t": "Ecovias prevê iniciar terceira faixa da Washington Luís em Mirassol em 2027",
-"p": "Obra deve ligar a entrada principal da cidade ao entroncamento das rodovias Feliciano Salles Cunha e Euclides da Cunha",
-"tema": "Transporte",
-"s": "anunciado",
-"c": [
-"Mirassol",
-"Cunha"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/ecovias-preve-iniciar-terceira-faixa-da-washington-luis-em-mirassol-em-2027/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:12",
-"t": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
-"p": "Coalizão pede ao STF para manter culpa por tentativa de golpe do 8/1",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/entidades-veem-risco-a-democracia-em-julgamento-da-lei-da-dosimetria/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "14:02",
-"t": "Procurado pela Justiça é preso com cocaína e quase R$ 5 mil em Garça",
-"p": "Policiais militares flagraram suspeito envolvido com o tráfico de drogas em Marília Acusado tentou fugir da abordagem policial; duas mulheres foram encaminhadas à delegacia por desacato.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Marília",
-"Garça"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/procurado-pela-justica-e-preso-com-cocaina-e-quase-r-5-mil-em-garca/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:59",
-"t": "Especialista em El Niño assume a Defesa Civil de Ribeirão",
-"p": "Oficial da Polícia Militar já atuou no 3º BPM/I, em Ribeirão Preto, e chega para coordenar ações de prevenção e monitoramento de temporais",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/politica/especialista-em-el-nino-assume-a-defesa-civil-de-ribeirao/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:53",
-"t": "Itapeva celebra o empreendedorismo de jovens estudantes com feira do conhecimento e inovação",
-"p": "Criatividade, inovação, protagonismo e espírito empreendedor marcaram a IV Feira do Conhecimento e Inovação – Jovens Empreendedores Primeiros Passos (JEPP), realizada na sexta-feira, 27 de novembro, no Ginásio Poliesportivo da Unesp – Campus Itapeva. O evento reuniu estudantes de 16 escolas municipais, que…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Itapeva"
-],
-"src": "Jornal Ita News",
-"u": "https://jornalitanews.com.br/empreendedorismo-jovem/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:36",
-"t": "Testemunha e esposa de Féfin batem boca após depoimento na CP",
-"p": "Depoente concedia entrevista à imprensa quando foi interrompida pela esposa do vereador.",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mntv/testemunha-e-esposa-de-fefin-batem-boca-apos-depoimento-na-cp/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:33",
-"t": "Homem é preso após atirar e matar a sangue-frio balconista de pizzaria",
-"p": "Crime aconteceu na noite de quinta-feira (3/12) dentro de pizzaria em Rio Claro. Suspeito se entregou à polícia no dia seguinte",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Rio Claro"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/homem-e-preso-apos-atirar-e-matar-a-sangue-frio-balconista-de-pizzaria",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:32",
-"t": "Calçada da Lagoa do Taquaral preocupa pedestres e corredores",
-"p": "Relatos de quedas e ferimentos geram cobrança por reparos na calçada do Taquaral, que recebe milhares de visitantes",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Taquaral"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/calcada-da-lagoa-do-taquaral-preocupa-pedestres-e-corredores/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:15",
-"t": "Cata-Treco recolhe duas mil toneladas de materiais descartados em Marília em 2026",
-"p": "Secretário do Meio Ambiente e Serviços Públicos, Mário Rui Andrade de Moura Operação retira mais de sete toneladas por dia; moradores que denunciam descarte irregular podem receber parte do valor da multa.",
-"tema": "Política",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/cata-treco-recolhe-duas-mil-toneladas-de-materiais-descartados-em-marilia-em-2026/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:04",
-"t": "EPTV exibe especial de fim de ano neste domingo; veja atrações",
-"p": "Programa terá apresentações musicais e retrospectiva de 2026; exibição será após o Fantástico, com reprise no Globoplay",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/lazer-e-cultura/eptv-exibe-especial-de-fim-de-ano-neste-domingo-veja-atracoes/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "13:00",
-"t": "Calor, temporais e mar agitado: o que esperar do verão em Ubatuba, segundo a Defesa Civil",
-"p": "Primeira quinzena de dezembro deve concentrar os maiores volumes de chuva; previsão inclui risco de alagamentos, enxurradas e deslizamentos",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Ubatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/clima/calor-temporais-e-mar-agitado-o-que-esperar-do-verao-em-ubatuba-segundo-a-defesa-civil.html",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:55",
-"t": "Mogi-Bertioga tem interdição parcial por obras nesta sexta-feira (4)",
-"p": "Obras geram interdição parcial entre os quilômetros 56,65 e 63, em Mogi das Cruzes; demais trechos têm tráfego normal nesta sexta-feira (4) na SP-098",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/mogi-bertioga-tem-interdicao-parcial-por-obras-nesta-sexta-feira-4.html",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:54",
-"t": "PM é denunciada por postar foto com referência a grupo supremacista dos EUA",
-"p": "Ministério Público de São Paulo denunciou PM por foto publicada no Instagram com a legenda \"Patrulha Ku Klux Klan\", grupo supremacista",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/pm-e-denunciada-por-postar-foto-com-referencia-a-grupo-supremacista-dos-eua",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:53",
-"t": "Condenado por dupla tentativa de homicídio é preso em Marília",
-"p": "Suspeito foi preso pela PM em Marília Mandado de prisão foi expedido pela Justiça de Presidente Prudente um dia antes da captura na zona sul de Marília.",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Presidente Prudente",
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/condenado-por-dupla-tentativa-de-homicidio-e-preso-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:45",
-"t": "Navios gigantes vão testar passagem sob a maior ponte da América Latina de R$ 11,6 bilhões em simulador da USP para evitar acidentes no mar",
-"p": "A construção da maior ponte sobre o mar da América Latina terá um desafio importante antes de chegar à etapa final: garantir que grandes embarcações consigam navegar com segurança pela região. Para avaliar os riscos, manobras de navios serão reproduzidas em um simulador da Universidade de São Paulo (USP). Os testes…",
-"tema": "Investimentos",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/navios-gigantes-vao-testar-passagem-sob-a-maior-ponte-da-america-latina-de-r-116-bilhoes-em-simulador-da-usp-para-evitar-acidentes-no-mar/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:39",
-"t": "Justiça mantém condenação do HC de Marília por não informar paciente sobre câncer",
-"p": "HC Famema teve quase 2 mil cargos extintos em Marília Mulher permaneceu cerca de cinco meses sem conhecimento do diagnóstico; hospital foi condenado a indenizar os três filhos da paciente.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/justica-mantem-condenacao-do-hc-de-marilia-por-nao-informar-paciente-sobre-cancer/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:39",
-"t": "Perícia de SP soma mais de 457 mil pedidos de exames e destaca trabalho em data nacional",
-"p": "O Instituto de Criminalística (IC), ligado à Superintendência da Polícia Técnico-Científica (SPTC) de São Paulo, recebeu mais de 457 mil solicitações de exames periciais entre janeiro e novembro deste ano, realizando mais de 123,6 mil perícias em locais de crime e 12,5 mil análises em armas de fogo. Os números…",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/pericia-de-sp-soma-mais-de-457-mil-pedidos-de-exames-e-destaca-trabalho-em-data-nacional/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:34",
-"t": "Professores dão nota 9,19 à satisfação em trabalhar nas escolas estaduais de SP",
-"p": "As escolas da rede estadual de São Paulo receberam avaliações positivas dos professores como ambiente de trabalho, com média de 9,19 para a afirmação de que gostam de atuar na unidade e a recomendariam, segundo levantamento da Rede Brasileira de Certificação, Pesquisa e Inovação (RBCip) encomendado pela Secretaria…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/professores-dao-nota-919-a-satisfacao-em-trabalhar-nas-escolas-estaduais-de-sp/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:33",
-"t": "Podólogos têm apoio do Banco do Povo e relato de profissional de Jales destaca crescimento",
-"p": "No Dia do Podólogo, celebrado nesta sexta-feira (4), o Governo de São Paulo destaca o papel dos profissionais voltados à saúde dos pés e aponta o Banco do Povo Paulista (BPP), programa de microcrédito da Secretaria de Desenvolvimento Econômico (SDE), como alternativa de apoio financeiro para quem atua na área. Em…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Jales"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/podologos-tem-apoio-do-banco-do-povo-e-relato-de-profissional-de-jales-destaca-crescimento/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:33",
-"t": "Governo de SP amplia Residências Inclusivas em 24,4% e destina R$ 17,9 milhões para custeio em 2026",
-"p": "Em alusão ao Dia Internacional da Pessoa com Deficiência, celebrado em 3 de dezembro — data criada pela Organização das Nações Unidas (ONU) em 1992 para impulsionar a acessibilidade, a inclusão e a participação social —, o Governo de São Paulo destacou a expansão das Residências Inclusivas no estado. Executadas…",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/governo-de-sp-amplia-residencias-inclusivas-em-244-e-destina-r-179-milhoes-para-custeio-em-2026/",
-"auto": true
-},
-{
-"d": "2026-12-04",
-"h": "12:32",
-"t": "Marília divulga telefones oficiais de cobrança para evitar golpes contra contribuintes",
-"p": "Divulgação busca facilitar a identificação dos contatos oficiais de cobrança e evitar que contribuintes sejam vítimas de fraudes.",
-"tema": "Investimentos",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/marilia-divulga-telefones-oficiais-de-cobranca-para-evitar-golpes-contra-contribuintes/",
 "auto": true
 }
 ]

@@ -2,6 +2,357 @@
 "mes": "2026-12",
 "itens": [
 {
+"d": "2026-12-30",
+"h": "02:30",
+"t": "Cantareira e outros mananciais recebem dobro de água prevista para dezembro",
+"p": "Sistema Cantareira e demais mananciais que abastecem a Grande SP receberam quase o dobro da água prevista para o mês de dezembro",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/cantareira-e-outros-mananciais-recebem-dobro-de-agua-prevista-para-dezembro",
+"auto": true
+},
+{
+"d": "2026-12-30",
+"h": "02:00",
+"t": "Polícia vê indícios de luta em veleiro onde coronel foi achado morto",
+"p": "Coronel aposentado do Exército Adriano da Costa e Silva, de 49 anos, foi encontrado morto com tiro na cabeça em veleiro no litoral paulista",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/policia-ve-indicios-de-luta-em-veleiro-onde-coronel-foi-achado-morto",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "23:44",
+"t": "Menina de 6 anos morre em UPA e mãe acusa negligência médica",
+"p": "Menina morreu no Natal após mãe levar criança para UPA por coração acelerado. Ida na unidade de saúde foi a terceira em um mês",
+"tema": "Saúde",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/menina-de-6-anos-morre-em-upa-e-mae-acusa-negligencia-medica",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "23:31",
+"t": "Quase meio milhão de carros passaram pela Anchieta e Imigrantes no Natal e operação especial termina sem nenhuma morte na pista",
+"p": "O Sistema Anchieta-Imigrantes (SAI) recebeu 422.985 veículos durante o feriado de Natal de 2026. Apesar do fluxo intenso entre a capital paulista e a Baixada Santista, a operação especial terminou sem mortes nas rodovias. Ao longo dos três dias, entre quarta-feira (23) e sexta-feira (25), a Ecovias Imigrantes…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/quase-meio-milhao-de-carros-passaram-pela-anchieta-e-imigrantes-no-natal-e-operacao-especial-termina-sem-nenhuma-morte-na-pista/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:59",
+"t": "Onda de calor: temperatura na capital iguala marca mais alta em 83 anos",
+"p": "Segundo a Defesa Civil, os 37,2ºC registrados nesta terça (29/12) na capital iguala maior marca da série história, iniciada em 1943",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/onda-de-calor-temperatura-na-capital-mais-alta-em-83-anos",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:35",
+"t": "Rodovias estaduais de SP terão operação especial para receber 35,5 milhões de veículos e DER divulga melhores horários para viajar no Ano Novo",
+"p": "As rodovias estaduais de São Paulo devem receber mais de 35,5 milhões de veículos durante o feriado de Ano Novo. Para atender ao movimento, o Departamento de Estradas de Rodagem de São Paulo (DER-SP) preparou uma operação especial com 1.459 colaboradores e 323 viaturas distribuídos estrategicamente pela malha…",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/cotidiano/rodovias-estaduais-de-sp-terao-operacao-especial-para-receber-355-milhoes-de-veiculos-e-der-divulga-melhores-horarios-para-viajar-no-ano-novo/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:28",
+"t": "Trabalhadores e adolescentes são resgatados em situação análoga à escravidão na região",
+"p": "Quatro trabalhadores adultos e dois adolescentes de 16 anos, todos naturais do Maranhão, foram encontrados em situação análoga à escravidão na tarde desta terça-feira (29) em Birigui, na região de Araçatuba, interior de São Paulo. De acordo com as informações apuradas, o grupo havia sido contratado para atuar como…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Araçatuba",
+"Birigui"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/trabalhadores-e-adolescentes-sao-resgatados-em-situacao-analoga-a-escravidao-na-regiao/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:28",
+"t": "Goleiro do Santos desaparece no mar após acidente com lancha",
+"p": "O goleiro do Santos Futebol Clube, Diógenes Vinicius, está desaparecido após um acidente envolvendo duas lanchas nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos, no litoral do Rio de Janeiro. Enquanto a Prefeitura de Búzios confirmou três mortes decorrentes da ocorrência, o Corpo de Bombeiros do…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/goleiro-do-santos-desaparece-no-mar-apos-acidente-com-lancha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:27",
+"t": "Carlos Bolsonaro perde disputa pelo gabinete de Flávio no Senado para Mauro Mendes e reclama de ‘manobra estranha’",
+"p": "O senador eleito Carlos Bolsonaro (PL-SC) começará seu novo mandato em fevereiro de 2027 com um revés nos bastidores do Congresso Nacional: ele não herdará o gabinete do irmão, o senador Flávio Bolsonaro (PL-RJ), localizado no 17º andar do Anexo 1 do Senado, uma das áreas mais prestigiadas da Casa. O espaço será…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/carlos-bolsonaro-perde-disputa-pelo-gabinete-de-flavio-no-senado-para-mauro-mendes-e-reclama-de-manobra-estranha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:00",
+"t": "Marinheiro de lancha envolvida em acidente com goleiro do Santos é preso após fugir sem prestar socorro em Búzios, no Rio de Janeiro",
+"p": "O marinheiro responsável por conduzir uma das lanchas envolvidas no acidente que deixou o goleiro Diógenes Vinicius, do Santos, desaparecido foi detido pela Polícia Civil do Rio de Janeiro nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos. Segundo o delegado Lauro Coelho, responsável pela…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/marinheiro-de-lancha-envolvida-em-acidente-com-goleiro-do-santos-e-preso-apos-fugir-sem-prestar-socorro-em-buzios-no-rio-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "22:00",
+"t": "Aos 12 anos, menina compra papelaria por R$ 37 mil, contrata a própria mãe por pouco mais de um salário mínimo e muda o negócio após queda nas vendas",
+"p": "Menina de 12 anos investiu as próprias economias em uma papelaria na China, contratou a mãe e mudou o negócio após queda nas vendas.",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/aos-12-anos-menina-compra-papelaria-por-r-37-mil-contrata-a-propria-mae-por-pouco-mais-de-um-salario-minimo-e-muda-o-negocio-apos-queda-nas-vendas/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:52",
+"t": "Filho de Diógenes, goleiro do Santos, morre em acidente de lancha",
+"p": "Polícia Civil confirmou a morte de outras duas mulheres",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376967/filho-de-diogenes-goleiro-do-santos-morre-em-acidente-de-lancha",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:52",
+"t": "Goleiro do Santos desaparece no mar após acidente com lancha",
+"p": "O goleiro do Santos Futebol Clube, Diógenes Vinicius, está desaparecido após um acidente envolvendo duas lanchas nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos, no litoral do Rio de Janeiro. Enquanto a Prefeitura de Búzios confirmou três mortes decorrentes da ocorrência, o Corpo de Bombeiros do…",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/goleiro-do-santos-desaparece-no-mar-apos-acidente-com-lancha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:45",
+"t": "São Paulo: Conselho aprova orçamento com déficit",
+"p": "Rubens Chiri / saopaulofc.net Os números projetam um cenário financeiro desafiador para a próxima temporada",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-conselho-aprova-orcamento-com-deficit/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:19",
+"t": "Calor extremo: 5 cidades de SP têm temperatura acima dos 40ºC nesta terça",
+"p": "Em Tupi Paulista, a temperatura atingiu 41,3ºC nesta terça-feira 929/12), segundo registro divulgado pela Defesa Civil do Estado",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Tupi Paulista"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/calor-extremo-5-cidades-de-sp-tem-temperatura-acima-dos-40oc-nesta-terca",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:19",
+"t": "Moeda Verde Digital terá novo sorteio em 11 de janeiro com TV 50’ e Air Fryer",
+"p": "Iniciativa da Saev Ambiental incentiva o descarte correto de materiais recicláveis nos Ecotudos; primeiros sorteios já premiaram moradores de Votuporanga. Os participantes do programa Moeda Verde Digital terão uma nova oportunidade de concorrer a prêmios no próximo dia 11 de janeiro. Promovida pela Saev Ambiental,…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/moeda-verde-digital-tera-novo-sorteio-em-11-de-janeiro-com-tv-50-e-air-fryer/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:19",
+"t": "Onda de calor abarrota Serviço de Verificação de Óbitos no Hospital Guilherme Álvaro",
+"p": "Segundo informações da Secretaria de Saúde do Estado de São Paulo, o Serviço de Verificação de Óbitos (SVO) de Santos reforçou suas equipes diante do aumento de 40% na demanda por exames necroscópicos entre 21 e 28 de dezembro. Dos 50 corpos que estavam no serviço no domingo (27), 15 ainda estavam na unidade 48…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/svo-mortes-por-calor/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:17",
+"t": "Lula telefona para presidente de Cuba e presta solidariedade",
+"p": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Planalto"
+],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:07",
+"t": "Caixa Econômica sorteia concursos 7198 da Quina e 3866 Lotofácil nesta terça-feira (29); veja resultados",
+"p": "A Caixa Econômica Federal sorteou na noite desta terça-feira (29/12) as dezenas dos concursos 7198 da Quina, com prêmio acumulado em R$ 8,5 milhões, e 3866 da Lotofácil, que pode pagar R$ 2 milhões aos acertadores das 15 dezenas. Os sorteios ocorreram no Espaço da Sorte, em São Paulo. Resultado da Quina 7198 Os…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/economia/caixa-economica-sorteia-concursos-7198-da-quina-e-3866-lotofacil-nesta-terca-feira-29-veja-resultados/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:02",
+"t": "Moraes reduz de 17 para 11 anos e meio pena de empresário de Votuporanga condenado pelo 8 de Janeiro",
+"p": "Kingo Takahashi teve condenação revista com base na Lei da Dosimetria; outros quatro condenados da região também foram beneficiados, enquanto defesa de Jair Bolsonaro aguarda decisão. O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu de 17 anos para 11 anos e seis meses a pena do empresário…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Votuporanga"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/moraes-reduz-de-17-para-11-anos-e-meio-pena-de-empresario-de-votuporanga-condenado-pelo-8-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "21:00",
+"t": "São Bernardo oferecerá ônibus grátis e frota extra nos dias 31 e 1º",
+"p": "Logo após a chegada do Novo Ano, a partir da meia-noite da virada, uma frota de reforço composta por 10 a 15 coletivos estará posicionada estrategicamente no Terminal João Setti",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376951/sao-bernardo-oferecera-onibus-gratis-e-frota-extra-nos-dias-31-e-1-",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:59",
+"t": "Carro bate em mureta, capota e deixa duas pessoas feridas na Rodovia Euclides da Cunha",
+"p": "Acidente aconteceu na manhã deste domingo (27), em Estrela d’Oeste; vítimas seriam moradoras de Jales e foram encaminhadas à Santa Casa. Duas pessoas ficaram feridas após um Fiat/Uno bater contra uma mureta de concreto e capotar na manhã deste domingo (27.dez), na Rodovia Euclides da Cunha (SP-320), em Estrela…",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Estrela d'Oeste",
+"Cunha",
+"Jales"
+],
+"src": "Diário de Votuporanga",
+"u": "https://diariodevotuporanga.com.br/carro-bate-em-mureta-capota-e-deixa-duas-pessoas-feridas-na-rodovia-euclides-da-cunha/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:57",
+"t": "Nunes aprova R$ 1,4 bilhão a consórcio que irá operar bonde no Centro de SP",
+"p": "Consórcio Transvida, responsável por linhas de ônibus e trólebus, terá aporte de R$ 1,4 bilhão para implementar projeto de bonde na capital",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/nunes-aprova-r-1-bilhao-a-consorcio-que-ira-operar-bonde-no-centro-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:43",
+"t": "Cidade do interior de SP proíbe lavar carros e encher piscinas após alerta de falta d?água",
+"p": "",
+"tema": "Água",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4376961/cidade-do-interior-de-sp-proibe-lavar-carros-e-encher-piscinas-apos-alerta-de-falta-d-agua",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:38",
+"t": "Câmara dos Deputados e Senado terão reajuste de 90% no auxílio-moradia",
+"p": "Mudança entra em vigor a partir de 1º de fevereiro de 2027",
+"tema": "Habitação",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/camara-dos-deputados-e-senado-terao-reajuste-de-90-no-auxilio-moradia/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:38",
+"t": "Kassab confirma ex-prefeito de Ribeirão em secretaria de ministério no Lula 4",
+"p": "Ex-prefeito Duarte Nogueira assumirá a secretaria-executiva do Ministério das Cidades; posse está marcada para quarta (6), às 17h, em Brasília",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/politica/kassab-confirma-ex-prefeito-de-ribeirao-em-secretaria-de-ministerio-no-lula-4/",
+"auto": true
+},
+{
 "d": "2026-12-29",
 "h": "20:32",
 "t": "Trabalhadores e adolescentes são resgatados em situação análoga à escravidão na região",
@@ -85,6 +436,18 @@
 ],
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/veja-bairros-de-ribeirao-que-podem-ficar-sem-agua-na-quarta/",
+"auto": true
+},
+{
+"d": "2026-12-29",
+"h": "20:05",
+"t": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
+"p": "O Tribunal de Contas do Estado de São Paulo (TCESP) suspendeu nesta terça-feira (29) três editais da Agência de Águas do Estado de São Paulo (SP Águas) para obras de limpeza, desobstrução e desassoreamento do Rio Tietê, no estado de São Paulo. A decisão de suspensão, publicada no Diário Oficial do TCESP, é do…",
+"tema": "Investimentos",
+"s": "alerta",
+"c": [],
+"src": "Agência Brasil",
+"u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
 "auto": true
 },
 {
