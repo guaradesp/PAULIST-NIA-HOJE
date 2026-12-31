@@ -3,7 +3,8 @@
    O visual de cada tema fica em temas/<id>.css e temas/<id>.js, com os desenhos em temas/<id>/.
    Para ver um tema fora da data, abra o site com ?tema=natal no fim do endereço. Para ver sem tema, ?tema=nenhum. */
 window.DATAS=[
-  {id:"natal",nome:"Natal",de:"12-20",ate:"12-26"}
+  {id:"natal",nome:"Natal",de:"12-20",ate:"12-26"},
+  {id:"ano-novo",nome:"Ano-Novo",de:"12-30",ate:"01-02"}
 ];
 (function(){
   var hoje="",pedido=null,f=null;

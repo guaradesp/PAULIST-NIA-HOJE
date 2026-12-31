@@ -135,7 +135,8 @@ O botão "Mandar por e-mail" (aba Sobre) e o link "Corrigir" em cada notícia ab
 O site troca de roupa sozinho nas datas comemorativas e volta ao normal depois. Quem manda é o arquivo `temas/datas.js`, com uma linha por tema:
 
 ```
-{id:"natal",nome:"Natal",de:"12-20",ate:"12-26"}
+{id:"natal",nome:"Natal",de:"12-20",ate:"12-26"},
+{id:"ano-novo",nome:"Ano-Novo",de:"12-30",ate:"01-02"}
 ```
 
 - `de` e `ate`: mês e dia em que o tema entra e sai, no horário de São Paulo. Vale todo ano.
