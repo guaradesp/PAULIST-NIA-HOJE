@@ -1,15 +1,13 @@
 {
-"atualizado": "2027-01-01T05:14:52-03:00",
-"novos_nesta_coleta": 6,
+"atualizado": "2027-01-01T13:43:26-03:00",
+"novos_nesta_coleta": 45,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
-"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
-"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
@@ -20,7 +18,6 @@
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
-"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -28,10 +25,13 @@
 "Prefeitura de Santos",
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
-"Diário Oficial (via Alesp)",
 "Diários Oficiais municipais (Querido Diário)"
 ],
 "fontes_com_erro": [
+{
+"fonte": "Gazeta de S.Paulo",
+"erro": "HTTP Error 403: Forbidden"
+},
 {
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
@@ -41,15 +41,656 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
+"fonte": "Diário do Litoral",
+"erro": "HTTP Error 403: Forbidden"
+},
+{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
+},
+{
+"fonte": "Jornal Ita News",
+"erro": "HTTP Error 415: Unsupported Media Type"
+},
+{
+"fonte": "Diário Oficial (via Alesp)",
+"erro": "HTTP Error 503: Service Unavailable"
 }
 ],
 "itens": [
+{
+"d": "2027-01-01",
+"h": "13:24",
+"t": "São Paulo oficializa a contratação de Rafael Guanaes",
+"p": "Divulgação Guanaes chega acompanhado dos auxiliares Rainer Oliveira e Marcelo Mendes, além do analista de desempenho Conrado Hilgemberg",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/noticias/sao-paulo-oficializa-a-contratacao-de-rafael-guanaes/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "13:24",
+"t": "Cachorrinha de 5 anos morre após fogos na virada",
+"p": "Cachorrinha de 5 anos passou mal em Serrana e morreu antes do atendimento veterinário; lei municipal proíbe fogos com estampido desde 2020",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Serrana"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/cachorrinha-de-5-anos-morre-apos-fogos-na-virada/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "13:07",
+"t": "São Paulo anuncia contratação de Cícero Souza",
+"p": "Divulgação Em sua apresentação, o dirigente demonstrou entusiasmo com o novo desafio e destacou a oportunidade",
+"tema": "Geral",
+"s": "anunciado",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-anuncia-contratacao-de-cicero-souza/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "13:02",
+"t": "Tem pepino em casa? Aprenda a fazer 4 receitas de suco detox",
+"p": "Rico em água, minerais e compostos com propriedades antioxidantes e anti-inflamatórias, o pepino é um alimento versátil que pode contribuir para uma alimentação equilibrada. Uma das maneiras de aproveitar seus benefícios é incluí-lo no preparo de sucos detox, especialmente nos dias mais quentes, quando o organismo…",
+"tema": "Água",
+"s": "fato",
+"c": [
+"Mogi das Cruzes"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/canal/viver-bem/tem-pepino-em-casa-aprenda-a-fazer-4-receitas-de-suco-detox/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "13:00",
+"t": "Vivaleite ultrapassa R$ 1 bilhão em investimentos e distribui quase 195 milhões de litros de leite",
+"p": "O programa Vivaleite, iniciativa de segurança alimentar mantida pelo Governo de São Paulo por meio da Secretaria de Desenvolvimento Social (SEDS), acumulou mais de R$ 1 bilhão em aportes e distribuiu 194,9 milhões de litros de leite entre janeiro de 2023 e novembro de 2026. A operação alcançou todos os 645…",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/vivaleite-ultrapassa-r-1-bilhao-em-investimentos-e-distribui-quase-195-milhoes-de-litros-de-leite/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:59",
+"t": "Na praia: batida entre motos aquáticas deixa 1 morto na véspera de Ano-Novo",
+"p": "Homem envolvido em acidente fatal na orla da Praia da Enseada, no Guarujá, foi preso em flagrante pela Polícia Militar",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Guarujá"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/na-praia-batida-entre-motos-aquaticas-deixa-1-morto-na-vespera-de-ano-novo",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:54",
+"t": "Prefeitura faz fiscalização de fogos de artifício na madrugada de Ano Novo",
+"p": "A Prefeitura de Sorocaba, por meio da Fiscalização de Posturas, ligada à Secretaria de Planejamento e Desenvolvimento Urbano (Seplan), e com o apoio da Guarda Civil Municipal (GCM) realizou, na madrugada desta sexta-feira (1º), feriado de Ano Novo, fiscalização de soltura de fogos de artifício com estampido, em…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Sorocaba"
+],
+"src": "Prefeitura de Sorocaba",
+"u": "https://noticias.sorocaba.sp.gov.br/prefeitura-faz-fiscalizacao-de-fogos-de-artificio-na-madrugada-de-ano-novo/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:53",
+"t": "Mega da Virada: apostas do litoral paulista acertam a quina; veja onde saíram os prêmios",
+"p": "Bilhetes de nove municípios acertaram cinco dezenas no concurso especial; registros incluem apostas simples, bolões e uma premiação de R$305 mil em Peruíbe",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Peruíbe"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/loterias/mega-da-virada-apostas-do-litoral-paulista-acertam-a-quina-veja-onde-sairam-os-premios.html",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:48",
+"t": "Jovem de 23 anos morre em acidente na rodovia Mário Donegá",
+"p": "Acidente aconteceu entre Pradópolis e Dumont, na manhã desta sexta-feira (1º de janeiro); motorista do outro veículo, de 78 anos, não tinha sinais de embriaguez",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Pradópolis"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/jovem-de-23-anos-morre-em-acidente-na-rodovia-mario-donega/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:40",
+"t": "Motociclistas são flagrados a quase 150 km/h em rodovia no interior de SP",
+"p": "Dois motociclistas trafegavam a quase o dobro da velocidade permitida na BR-153, em Marília; um terceiro também foi flagrado acima do limite",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/motociclistas-sao-flagrados-a-quase-150-km-h-em-rodovia-no-interior-de-sp",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:30",
+"t": "Santos planeja homenagens e vai cumprir contrato de Diógenes, diz Teixeira",
+"p": "Reprodução O presidente do Santos, Marcelo Teixeira, compareceu ao velório do goleiro Diógenes, morto em acidente de lancha em Armação dos Búzios (RJ), na última terça-feira (29).",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/esporte/santos-homenagens-cumprir-contrato-diogenes-teixeira/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:25",
+"t": "Presidente do Santos quer pôr Diógenes em programa que remunera ídolos: 'Uma relação afetiva'",
+"p": "",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377351/presidente-do-santos-quer-por-diogenes-em-programa-que-remunera-idolos-uma-relacao-afetiva-",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:12",
+"t": "Novos impostos e cortes de incentivos fiscais entram em vigor em 2027; veja o que muda",
+"p": "Foto: Pexels Pacote fiscal amplia a tributação de bancos, grandes empresas de tecnologia e investimentos, além de estabelecer novas regras para os gastos públicos e repasses aos municípios.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/economia/impostos-2027-pacote-fiscal-novas-regras/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:00",
+"t": "Inscrições do concurso da GM terminam na próxima semana",
+"p": "Seleção oferece 100 vagas em Campinas, com salário de R$ 3,7 mil e auxílio-alimentação de R$ 2,1 mil; veja como participar",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/inscricoes-do-concurso-da-gm-terminam-na-proxima-semana/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:00",
+"t": "São Vicente e Cubatão celebraram chegada do Ano Novo com queima de fogos",
+"p": "Divulgação/Prefeitura de São Vicente As cidades da região promoveram queimas de fogos para celebrar a chegada do Ano Novo.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Vicente",
+"Cubatão"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/sao-vicente-e-cubatao-celebraram-chegada-do-ano-novo-com-queima-de-fogos/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "12:00",
+"t": "Turista morre afogado na Praia do Sonho, em Itanhaém",
+"p": "Arquivo/Flickr Prefeitura de Itanhaém Um turista de 23 anos morreu após se afogar na Praia do Sonho, em Itanhaém, no litoral de São Paulo, no fim da tarde desta quinta-feira (31).",
+"tema": "Política",
+"s": "alerta",
+"c": [
+"São Paulo",
+"Itanhaém"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/turista-morre-afogado-na-praia-do-sonho-em-itanhaem/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:46",
+"t": "Jovem morre afogado em lago do Vale Azul, em Jundiaí, durante a madrugada",
+"p": "Foto: POPTV Vítima tinha aproximadamente 19 anos e foi encontrada sem vida por equipes do Samu. Polícia Civil e perícia foram acionadas",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/policia/jovem-morre-afogado-lago-vale-azul-jundiai/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:42",
+"t": "Mulher denuncia marido por violência doméstica em Itaquaquecetuba e homem é preso pela PM",
+"p": "Segundo a vítima, o homem jogou água e cuspiu em seu rosto durante uma discussão",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Itaquaquecetuba"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/policia/mulher-denuncia-marido-por-violencia-domestica-em-itaquaquecetuba-e-homem-e-preso-pela-pm/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:33",
+"t": "Férias em Jundiaí: programação cultural, centros esportivos e parques são opções de lazer em janeiro",
+"p": "Jundiaí oferece diferentes opções de cultura, esporte e lazer para toda a família aproveitar o período de férias durante o mês de janeiro - Foto: Prefeitura de Jundiaí Bibliotecas, oficinas gratuitas, centros esportivos e parques municipais oferecem alternativas de cultura e diversão para crianças e adultos durante…",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/ferias-em-jundiai-programacao-cultural-centros-esportivos-e-parques-sao-opcoes-de-lazer-em-janeiro/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:31",
+"t": "Mega da Virada 2026: confira as dezenas sorteadas para o prêmio de R$ 905 milhões",
+"p": "Foto: Divulgação/Caixa Econômica Federal Concurso especial da Mega-Sena foi realizado na manhã desta sexta-feira (1º); Caixa ainda divulgará o número de apostas vencedoras.",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/loterias/mega-da-virada-2026-resultado/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:31",
+"t": "Mulher morre após moto atingir capivara em Paulínia",
+"p": "Homem de 31 anos também estava na motocicleta e ficou ferido; acidente ocorreu na Rodovia Professor Zeferino Vaz (SP-332)",
+"tema": "Educação",
+"s": "alerta",
+"c": [
+"Paulínia"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/mulher-morre-apos-moto-atingir-capivara-em-paulinia/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:26",
+"t": "Com greve, São Bernardo tem poucas linhas de ônibus na rua e espera de 1h30",
+"p": "A operação do transporte coletivo municipal em São Bernardo amanheceu severamente afetada nesta sexta-feira (1º)",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377346/com-greve-sao-bernardo-tem-poucas-linhas-de-onibus-na-rua-e-espera-de-1h30",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:17",
+"t": "José Sarney deixa a UTI após controlar pneumonia e infecção urinária",
+"p": "O ex-presidente da República José Sarney, de 96 anos, recebeu alta da Unidade de Terapia Intensiva (UTI) do Hospital Sírio-Libanês, em São Paulo, nesta quinta-feira (31). Conforme informações apuradas pelo jornal O Estado de São Paulo, ele foi transferido para um leito de cuidados semi-intensivos, apresenta bom…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/jose-sarney-deixa-a-uti-apos-controlar-pneumonia-e-infeccao-urinaria/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:06",
+"t": "Recado escrito por criança na mochila de entregador emociona motorista em Rio Preto",
+"p": "Uma mensagem escrita à mão na mochila térmica de um entregador de aplicativo chamou a atenção e emocionou uma jornalista na tarde desta quarta-feira (30), em São José do Rio Preto, no noroeste paulista. Cercado por desenhos infantis e um coração, o recado deixado na bag de transporte dizia: “Cuidado com ele, ele é…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/recado-escrito-por-crianca-na-mochila-de-entregador-emociona-motorista-em-rio-preto/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:06",
+"t": "Colisão frontal entre carro e duas carretas deixa dois mortos na BR-153 em Onda Verde",
+"p": "Duas pessoas morreram em um grave acidente envolvendo um automóvel de passeio e duas carretas na manhã desta sexta-feira (1º), na Rodovia Transbrasiliana (BR-153), no trecho de Onda Verde, no noroeste paulista. De acordo com informações da Polícia Rodoviária Federal (PRF), a colisão frontal ocorreu por volta das…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Onda Verde"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/colisao-frontal-entre-carro-e-duas-carretas-deixa-dois-mortos-na-br-153-em-onda-verde/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:06",
+"t": "Macedônia celebra chegada de 2027 com festa da virada e mensagens de otimismo das autoridades municipais",
+"p": "A população de Macedônia recebeu a chegada de 2027 em clima de celebração comunitária durante o evento “Virada Feliz”, realizado na noite desta quinta-feira (31). A programação festiva reuniu moradores e visitantes para acompanhar a contagem regressiva e a tradicional queima de fogos que marcou o início do novo ano…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Macedônia"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/macedonia-celebra-chegada-de-2027-com-festa-da-virada-e-mensagens-de-otimismo-das-autoridades-municipais/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "11:06",
+"t": "Mega da Virada sorteia prêmio estimado em R$ 1 bilhão nesta sexta-feira; veja como acompanhar",
+"p": "O sorteio do concurso especial da Mega-Sena da Virada acontece nesta sexta-feira (1º), a partir das 11h, diretamente do Espaço da Sorte, em São Paulo. Os apostadores poderão assistir à extração das dezenas em tempo real por meio das transmissões oficiais no canal da Caixa Econômica Federal no YouTube e na página…",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/mega-da-virada-sorteia-premio-estimado-em-r-1-bilhao-nesta-sexta-feira-veja-como-acompanhar/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "10:37",
+"t": "Veja os números sorteados na Mega da Virada",
+"p": "Transmissão ao vivo do sorteio da Mega da Virada começa às 11h; concurso não acumula e valor rende cerca de R$ 6,6 milhões no primeiro mês da poupança",
+"tema": "Investimentos",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/economia/ao-vivo-sorteio-da-mega-da-virada-hoje-premio-estimado-e-de-1-bilhao/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "10:25",
+"t": "Contribuintes de Arujá têm até 18 de janeiro para regularizar dívidas com descontos de até 100% em juros e multas",
+"p": "Programa da Prefeitura oferece condições especiais para pagamento de dívidas municipais, com possibilidade de parcelamento em até 36 vezes",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [
+"Arujá"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/contribuintes-de-aruja-tem-ate-18-de-janeiro-para-regularizar-dividas-com-descontos-de-ate-100-em-juros-e-multas/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "10:24",
+"t": "Maria Elis é a primeira bebê a nascer em 2027 em São Vicente",
+"p": "Menina nasceu às 2h49 desta sexta-feira (1º) e se tornou o primeiro nascimento de 2027 no Hospital Mãe, inaugurado em dezembro",
+"tema": "Saúde",
+"s": "entregue",
+"c": [
+"São Vicente"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/saovicente/maria-elis-e-a-primeira-bebe-a-nascer-em-2027-em-sao-vicente.html",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "10:22",
+"t": "Prefeitura de Suzano reforça proibição de acesso à Lagoa Azul com novas faixas e patrulhamento da GCM",
+"p": "Prefeitura alertou que local não deve ser utilizado para a prática esportiva por conta do risco de acidentes; no dia 20, um adolescente de 16 anos morreu no local",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Suzano"
+],
+"src": "O Diário de Mogi",
+"u": "https://www.odiariodemogi.net.br/alto-tiete/prefeitura-de-suzano-reforca-proibicao-de-acesso-a-lagoa-azul-com-novas-faixas-e-patrulhamento-da-gcm/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "10:08",
+"t": "Homem é suspeito de ameaçar matar a própria irmã e é abordado com arma de airsoft em Campo Limpo Paulista",
+"p": "Foto: Divulgação/ Polícia Militar Polícia Militar apreendeu o objeto no bairro Parque Internacional; suspeito negou ter feito ameaças",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Campo Limpo Paulista"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/policia/homem-suspeito-ameacar-irma-arma-airsoft-campo-limpo-paulista/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:53",
+"t": "Vídeo mostra explosão que matou pai, filho e genro durante Ano-Novo em SP",
+"p": "Câmera de segurança vai ser analisada pela Polícia Científica para tentar compreender toda dinâmica de tragédia que matou 3 e feriu um",
+"tema": "Segurança",
+"s": "fato",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/video-mostra-explosao-que-matou-pai-filho-e-genro-durante-ano-novo-em-sp",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:50",
+"t": "Jundiaí intensifica coleta de resíduos com força-tarefa nos bairros",
+"p": "Foto: Prefeitura de Jundiaí Força-tarefa prioriza regiões com maior acúmulo de resíduos; confira o cronograma de atendimento e as orientações para o feriado de Ano Novo",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-intensifica-coleta-lixo-mutirao-bairros/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:48",
+"t": "Empresário relata agressões e ameaça após encontro com mulher",
+"p": "Um empresário de 51 anos procurou a Polícia Civil para registrar uma ocorrência de agressão física e ameaça após um desentendimento com uma mulher com quem já havia mantido encontros amorosos ocasionais. O caso teria ocorrido na madrugada de quarta-feira (30), na Estância Jockey Clube, em Rio Preto. O boletim foi…",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/empresario-relata-agressoes-e-ameaca-apos-encontro-com-mulher/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:48",
+"t": "Primeiro fim de semana de 2027 terá calor de 36°C e previsão de trovoadas",
+"p": "O primeiro fim de semana de 2027 será de calor, tempo abafado e aumento da possibilidade de chuva em Rio Preto. Depois de uma sexta-feira (1º) com máxima prevista de 36°C, as temperaturas diminuem no sábado (2), quando há maior probabilidade de chuva. No domingo (3), o calor volta a ganhar força, acompanhado do…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/primeiro-fim-de-semana-de-2027-tera-calor-de-36c-e-previsao-de-trovoadas/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:48",
+"t": "Acidente com três veículos deixa dois mortos e interdita BR-153 em Onda Verde",
+"p": "Um acidente envolvendo um automóvel e duas carretas deixou duas pessoas mortas e provocou a interdição total da BR-153, na altura do km 40, em Onda Verde, na manhã desta sexta-feira (1º), primeiro dia de 2027. Segundo informações preliminares da Polícia Rodoviária Federal (PRF), a colisão frontal ocorreu por volta…",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"Onda Verde"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/acidente-com-tres-veiculos-deixa-dois-mortos-e-interdita-br-153-em-onda-verde/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:48",
+"t": "Martina é a primeira bebê de 2027 a nascer no HCM de Rio Preto",
+"p": "O ano de 2027 começou com um nascimento especial no Hospital da Criança e Maternidade (HCM) de Rio Preto. Martina foi a primeira bebê a nascer na unidade neste ano. A menina veio ao mundo às 3h47 desta quinta-feira (1º), por meio de parto normal, com 3,226 quilos e 49 centímetros. Filha de Mariana Carla […]",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/martina-e-a-primeira-bebe-de-2027-a-nascer-no-hcm-de-rio-preto/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:45",
+"t": "Com 39,8°C, Jundiaí registra o Réveillon mais quente em 33 anos",
+"p": "Foto: Prefeitura de Jundiaí Levantamento exclusivo do Tribuna de Jundiaí, com mais de 12 mil registros do CIIAGRO, revela que o último dia de 2026 foi o mais quente do ano entre as medições disponíveis e registrou a quinta maior temperatura da série histórica iniciada em 1993.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-reveillon-mais-quente-historia/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:12",
+"t": "Descumprimento de protetiva e ameaças de morte acabam em prisão em Vera Cruz",
+"p": "Caso ocorreu nesta quinta-feira (31) e foi apresentado na DDM de Marília, com suspeito permanecendo à disposição da Justiça.",
+"tema": "Geral",
+"s": "alerta",
+"c": [
+"Vera Cruz",
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/descumprimento-de-protetiva-e-ameacas-de-morte-acabam-em-prisao-em-vera-cruz/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:05",
+"t": "Obituário | Falecimentos registrados nesta sexta-feira (1º/1) em Marília e região",
+"p": "Velório Municipal de Marília Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta sexta-feira, dia 1º de janeiro.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-sexta-feira-1o-1-em-marilia-e-regiao/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:01",
+"t": "Confira como foi o Réveillon em Cubatão; festa reuniu 50 mil pessoas no píer",
+"p": "Festa teve apresentações musicais, espetáculo pirotécnico de 12 minutos e operação especial de trânsito, transporte e atendimento",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Cubatão"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/cubatao/confira-como-foi-o-reveillon-em-cubatao-festa-reuniu-50-mil-pessoas-no-pier.html",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "09:00",
+"t": "Primeiro fim de semana de 2027 terá calor de 36°C e previsão de trovoadas",
+"p": "Temperaturas começam a cair no sábado, mas instabilidade aumenta; domingo terá possibilidade de chuva e trovoadas",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/primeiro-fim-de-semana-de-2027-tera-calor-de-36c-e-previsao-de-trovoadas/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "08:00",
+"t": "Janeiro Branco reforça importância da saúde mental",
+"p": "Campanha destaca a necessidade de reconhecer sinais de sofrimento psicológico, fortalecer relações pessoais e adotar hábitos que contribuam para o bem-estar.",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/nacional/janeiro-branco-reforca-importancia-da-saude-mental/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "07:49",
+"t": "Confira a previsão do tempo para Marília nesta sexta-feira (1º/01)",
+"p": "Primeiro dia de 2027 terá temperaturas altas, períodos de nebulosidade e baixa possibilidade de chuva na cidade.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-nesta-sexta-feira-1o-01/",
+"auto": true
+},
 {
 "d": "2027-01-01",
 "h": "05:00",
@@ -55011,613 +55652,6 @@
 ],
 "src": "Metrópoles São Paulo",
 "u": "https://www.metropoles.com/sao-paulo/apos-ventania-e-chuva-municipio-da-grande-sp-amanhece-totalmente-sem-luz",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "07:53",
-"t": "Rodovia Floriano Rodrigues Pinheiro tem tráfego normal na manhã desta segunda (7)",
-"p": "Tráfego segue regular nos dois sentidos entre Taubaté e Campos do Jordão, com atenção para possibilidade de neblina no trecho de serra da rodovia",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Campos do Jordão",
-"Taubaté"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/sp-123-floriano-rodrigues-pinheiro/rodovia-floriano-rodrigues-pinheiro-tem-trafego-normal-na-manha-desta-segunda-7.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "07:30",
-"t": "Semana começa com chuva e previsão de novos temporais",
-"p": "A segunda-feira (7) será de tempo instável em São Paulo, com previsão de chuva em diferentes regiões do estado",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/semana-comeca-com-chuva-e-previsao-de-temporais/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "06:55",
-"t": "Obituário | Falecimentos registrados nesta segunda-feira (7/11) em Marília e região",
-"p": "Falecimentos registrados em Marília e região Serviços funerários divulgaram os falecimentos registrados em Marília e região nesta segunda-feira, dia 7 de dezembro.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/maisnoticias/obituario-falecimentos-registrados-nesta-segunda-feira-7-11-em-marilia-e-regiao/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "06:48",
-"t": "Ventos em SP chegam a 75 km/h e Defesa Civil emite alerta severo",
-"p": "Alerta foi enviado por volta das 6h da manhã; em toda região metropolitana de São Paulo, mais de 777 mil estão sem luz",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/ventos-em-sp-chegam-a-75-km-h-e-defesa-civil-emite-alerta-severo",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "06:27",
-"t": "Grande SP: chuva e ventania deixam 573 mil sem luz na manhã desta segunda",
-"p": "Defesa Civil emitiu alerta para fortes rajadas de vento na região metropolitana de São Paulo e risco de queda de árvores",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/ventania-deixa-regioes-de-sp-e-aeroporto-de-congonhas-sem-energia",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "22:30",
-"t": "Rodovia de São Paulo tem velocidade reduzida após deslizamento de terra",
-"p": "Deslizamento foi registrado na Rodovia Paulo Virgílio (SP-171) às 4h56 deste domingo, no quilômetro 4,5",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/rodovia-de-sao-paulo-tem-velocidade-reduzida-apos-deslizamento-de-terra",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "22:24",
-"t": "Confira as datas de pagamento do IPVA com início a partir de janeiro",
-"p": "Motoristas que pagarem em parcela única em janeiro terão desconto de 3% sobre o valor do imposto. O mesmo vale para quem for parcelar em até 5 vezes. A outra opção é parcela única - sem desconto - em fevereiro.",
-"tema": "Contas públicas",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/nacional/datas-do-ipva-em-2027/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "22:13",
-"t": "Em 6 dias, São Paulo acumulou 10% do esperado de chuvas para dezembro",
-"p": "São Paulo já recebeu volume de 19,7 dos 184 milímetros de chuva esperados para todo o mês de dezembro, diz CGE",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/em-6-dias-sao-paulo-acumulou-10-do-esperado-de-chuvas-para-dezembro",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "21:43",
-"t": "‘Quem Ama Cuida’: Adriana visita Diná no hospital, expulsa Pilar de casa e avança contra inimigos; veja o resumo de 7 a 12 de dezembro",
-"p": "A atriz Leticia Colin encena para a novela da Globo",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/quem-ama-cuida-adriana-visita-dina-no-hospital-expulsa-pilar-de-casa-e-avanca-contra-inimigos-veja-o-resumo-de-7-a-12-de-dezembro/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "21:02",
-"t": "Estação da CPTM em Mauá terá ação gratuita de saúde e bem-estar nesta quarta-feira (9)",
-"p": "Atividade será realizada das 9h às 16h e oferecerá aferição de pressão arterial, orientações sobre prevenção ao HIV e outras ISTs",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Mauá"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4372742/estacao-da-cptm-em-maua-tera-acao-gratuita-de-saude-e-bem-estar-nesta-quarta-feira-9-",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "21:00",
-"t": "Com a chegada de dias de chuva, Defesa Civil reforça orientações importantes para evitar alagamentos, acidentes e situações de risco dentro e fora de casa",
-"p": "Calhas limpas, documentos organizados e atenção aos sinais de perigo ajudam a prevenir ocorrências durante temporais",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/com-a-chegada-de-dias-de-chuva-defesa-civil-reforca-orientacoes-importantes-para-evitar-alagamentos-acidentes-e-situacoes-de-risco-dentro-e-fora-de-casa/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "19:42",
-"t": "Imigrantes tem trecho de lentidão no sentido São Paulo na noite deste domingo (6)",
-"p": "Excesso de veículos concentrados no quilômetros 51 e 53 da rodovia",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4372735/imigrantes-tem-trecho-de-lentidao-no-sentido-sao-paulo-na-noite-deste-domingo-6-",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "19:30",
-"t": "AEIA realiza Praia Limpa, Oceano Protegido em Itanhaém",
-"p": "*Por Fábio Tsubuco A Associação de Engenheiros e Arquitetos de Itanhaém (AEAI) realiza, no dia 12 de dezembro,, a 3ª edição do evento “Praia Limpa, Oceano Protegido”, uma iniciativa voltada à conscientização ambiental, à educação sustentável e à mobilização da sociedade para a preservação dos ecossistemas…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Itanhaém"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/brasil/aeia-realiza-praia-limpa-oceano-protegido-em-itanhaem/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "19:10",
-"t": "Ayrton Senna: “Sinto realmente pena da maioria das crianças de hoje que, por falta de espaço e, principalmente de segurança, não podem aproveitar a melhor fase da vida”",
-"p": "Em entrevista antiga, Ayrton Senna fez uma reflexão sobre a liberdade na infância e as mudanças na vida das crianças.",
-"tema": "Geral",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/esportes/ayrton-senna-sinto-realmente-pena-da-maioria-das-criancas-de-hoje-que-por-falta-de-espaco-e-principalmente-de-seguranca-nao-podem-aproveitar-a-melhor-fase-da-vida/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "18:00",
-"t": "Maior complexo materno-infantil da Baixada é inaugurado em São Vicente",
-"p": "Governo de SP/Caiuá Maia Unidade tem mais de 90 leitos e capacidade para realizar 1,5 mil partos por ano.",
-"tema": "Geral",
-"s": "entregue",
-"c": [
-"São Vicente",
-"Caiuá"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/baixada/maior-complexo-materno-infantil-da-baixada-e-inaugurado-em-sao-vicente/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "17:48",
-"t": "Ciclones trazem chuvas fortes ao estado de SP; veja previsão",
-"p": "Ciclones se formam nesta semana e meteorologia aponta mais chuva nos próximos dias",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ciclones-trazem-chuvas-fortes-ao-estado-de-sp-veja-previsao/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "17:31",
-"t": "Fernando Meirelles retorna aos grandes filmes depois de 7 anos, com suspense estrelado por Denzel Washington e Robert Pattinson",
-"p": "O cineasta brasileiro Fernando Meirelles volta a dirigir um longa-metragem internacional para a Netflix, sete anos depois de “Dois Papas”. “O Assalto” é um suspense policial estrelado por Denzel Washington, Robert Pattinson e Daisy Edgar-Jones. O filme está prestes a chegar ao catálogo do serviço de streaming em…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/entretenimento/fernando-meirelles-retorna-aos-grandes-filmes-depois-de-7-anos-com-suspense-estrelado-por-denzel-washington-e-robert-pattinson/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "17:30",
-"t": "Bolsa Família é antecipado em estratégia do governo para reduzir impactos do El Niño sobre milhões de famílias brasileiras",
-"p": "Mudança no cronograma busca facilitar o acesso aos recursos e evitar dificuldades nos canais bancários e lotéricos",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/economia/bolsa-familia-e-antecipado-em-estrategia-do-governo-para-reduzir-impactos-do-el-nino-sobre-milhoes-de-familias-brasileiras/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "17:17",
-"t": "Fuvest 2027: redação aborda mortalidade humana e obra de Clarice Lispector",
-"p": "Cerca de 31 mil candidatos puderam escolher entre dissertar sobre a permanência das criações humanas ou descrever personagem de Lispector",
-"tema": "Investimentos",
-"s": "fato",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/fuvest-2027-redacao-aborda-mortalidade-humana-e-obra-de-clarice-lispector",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:45",
-"t": "Quando chove nesta ilha, minerais descem das montanhas, tingem o mar de vermelho como sangue e fazem até a espuma das ondas ganhar tons rosados",
-"p": "Ilha de Ormuz possui praias ricas em ferro e montanhas coloridas que transformam o mar em um espetáculo avermelhado após chuvas",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/mundo/ilha-de-ormuz-mar-vermelho-sangue-chuva/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:45",
-"t": "Adolescente é apreendido após roubo de pulseira em São Vicente",
-"p": "Ocorrência foi registrada no bairro Itararé, na manhã de sexta-feira (4); outro envolvido conseguiu fugir durante a abordagem da GCM",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Vicente",
-"Itararé"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/adolescente-e-apreendido-apos-roubo-de-pulseira-em-sao-vicente.html",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:33",
-"t": "Bolsonaro pode ter pena reduzida com Lei da Dosimetria",
-"p": "Bolsonaro: STF formou maioria para validar Lei da Dosimetria que pode reduzir a pena e antecipar a progressão de regime",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/bolsonaro-pode-ter-pena-reduzida-com-lei-da-dosimetria/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:21",
-"t": "Treinador esportivo registra boletim de ocorrência por injúria e ameaça contra avó de aluno",
-"p": "Um professor e treinador esportivo de 52 anos procurou a Polícia Civil nesta sexta-feira (4) para registrar um boletim de ocorrência por injúria e ameaça contra a avó de um de seus alunos, em São José do Rio Preto, no noroeste paulista. O desentendimento ocorreu na tarde do dia 25 de novembro, durante uma atividade […]",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/treinador-esportivo-registra-boletim-de-ocorrencia-por-injuria-e-ameaca-contra-avo-de-aluno/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:21",
-"t": "Empresário denuncia funcionário por suspeita de falsificar oito atestados odontológicos",
-"p": "Um empresário de 58 anos procurou a Polícia Civil nesta sexta-feira (4) para denunciar um funcionário, de 25, por suspeita de falsidade ideológica após identificar indícios de fraude em oito atestados odontológicos entregues para abonar faltas no trabalho, em São José do Rio Preto, no noroeste paulista. Conforme o…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/empresario-denuncia-funcionario-por-suspeita-de-falsificar-oito-atestados-odontologicos/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:03",
-"t": "Rodovia Padre Manoel da Nóbrega registra tráfego normal na tarde deste domingo (6)",
-"p": "Motoristas encontram trânsito livre nos dois sentidos da SP-055, nos trechos administrados pela Ecovias e pela Concessionária Novo Litoral",
-"tema": "Transporte",
-"s": "fato",
-"c": [],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/rodovia-padre-manoel-da-nobrega-registra-trafego-normal-na-tarde-deste-domingo-6.html",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:02",
-"t": "Tarcísio anuncia três UBSs em São Vicente, com obras previstas para 2027 e novos investimentos estaduais na saúde do Litoral de SP",
-"p": "O governador de São Paulo, Tarcísio de Freitas, anunciou o financiamento estadual para a construção de três novas Unidades Básicas de Saúde (UBSs) em São Vicente, no litoral paulista. Durante a inauguração do Hospital MÃE, neste domingo (6), ele afirmou que as obras devem começar em 2027, com recursos repassados…",
-"tema": "Saúde",
-"s": "entregue",
-"c": [
-"São Vicente"
-],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/tarcisio-anuncia-tres-ubss-em-sao-vicente-com-obras-previstas-para-2027-e-novos-investimentos-estaduais-na-saude-do-litoral-de-sp/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "16:00",
-"t": "Adotado ainda filhote, cão resgatado vira presença diária em hospital de SP e surpreende equipe ao estimular interação de paciente internado há mais de um ano",
-"p": "A presença do animal também passou a integrar atividades de fisioterapia, enfermagem e humanização durante a internação",
-"tema": "Saúde",
-"s": "fato",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/brasil/adotado-ainda-filhote-cao-resgatado-vira-presenca-diaria-em-hospital-de-sp-e-surpreende-equipe-ao-estimular-interacao-de-paciente-internado-ha-mais-de-um-ano/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "15:54",
-"t": "Helicóptero que caiu ao atingir fiação fazia manutenção na rede elétrica",
-"p": "Empresa Isa Energia Brasil, responsável pela transmissão de energia no local, disse que aeronave pertencia a uma prestadora de serviços",
-"tema": "Segurança",
-"s": "alerta",
-"c": [],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/helicoptero-que-caiu-ao-atingir-fiacao-fazia-manutencao-na-rede-eletrica",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "15:51",
-"t": "Trem Iluminado reúne milhares de pessoas em noite de Natal em Schmitt",
-"p": "A chegada do Trem Iluminado à estação ferroviária de Engenheiro Schmitt, na noite deste sábado (5/12), reuniu milhares de pessoas que foram ao distrito de Rio Preto para acompanhar a programação especial de Natal. Decorada com luzes e personagens natalinos, a composição trouxe o Papai Noel, recebido com entusiasmo…",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Informa Noroeste",
-"u": "https://informanoroeste.com.br/trem-iluminado-reune-milhares-de-pessoas-em-noite-de-natal-em-schmitt/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "15:49",
-"t": "Carro capota após aquaplanar na chuva em rodovia da região",
-"p": "Carro capotou na manhã deste domingo (6), na rodovia Cândido Portinari, em Batatais",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Batatais"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/carro-capota-apos-aquaplanar-na-chuva-em-rodovia-da-regiao/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:58",
-"t": "Maternidade de cinco andares chega ao litoral de SP com atendimento exclusivo pelo SUS e investimento estadual de R$ 1,5 milhão mensal",
-"p": "São Vicente inaugurou uma nova maternidade municipal com atendimento totalmente gratuito e exclusivo pelo Sistema Único de Saúde (SUS). O equipamento não aceitará convênios médicos e passa a integrar a rede pública de assistência materno-infantil da cidade. A estrutura tem cinco andares e foi construída pela…",
-"tema": "Saúde",
-"s": "entregue",
-"c": [],
-"src": "Diário do Litoral",
-"u": "https://www.diariodolitoral.com.br/cotidiano/maternidade-de-cinco-andares-chega-ao-litoral-de-sp-com-atendimento-exclusivo-pelo-sus-e-investimento-estadual-de-r-15-milhao-mensal/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:53",
-"t": "PM apreende 167 kg de folha de coca com bolivianos na Grande SP",
-"p": "PM apreendeu 167 kg de folha de coca com bolivianos, neste domingo, nas proximidades da Rodovia Castello Branco, em Barueri, na Grande SP",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Barueri"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/pm-apreende-167-kg-de-folha-de-coca-com-bolivianos-na-grande-sp",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:52",
-"t": "Bombeiros mantêm monitoramento nas buscas por Keila em Ubatuba",
-"p": "Operação de 14 dias entrou em nova fase, com equipes do Corpo de Bombeiros e da Defesa Civil no Rio Indaiá e apoio de moto aquática nas buscas",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ubatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/bombeiros-mantem-monitoramento-nas-buscas-por-keila-em-ubatuba.html",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:40",
-"t": "Turminha do Futuro ganha nomes escolhidos pelos alunos da rede municipal de Mauá",
-"p": "Personagens foram batizados após atividades pedagógicas e votação nas escolas",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Mauá"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4372705/turminha-do-futuro-ganha-nomes-escolhidos-pelos-alunos-da-rede-municipal-de-maua",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:35",
-"t": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo",
-"p": "Foto: Reprodução/Youtube Fundo imobiliário cobra R$ 34,1 milhões referentes à unidade de Jundiaí; Justiça negou pedido de despejo imediato, mas ação segue em tramitação.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/economia/centro-de-distribuicao-casas-bahia-em-jundiai-pedido-de-despejo/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:27",
-"t": "Inmet emite alerta de ventos de até 100 km/h e granizo em SP",
-"p": "Alerta do Inmet prevê chuva de granizo, ventos de até 100 km/h e risco de alagamentos em SP neste domingo",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/inmet-emite-alerta-de-ventos-de-ate-100-km-h-e-granizo-em-sp/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:25",
-"t": "Responsáveis por contratos de decoração de Natal em SP são afastados",
-"p": "Servidores foram substituídos por auditores municipais de controle interno da própria CGM",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Mogi das Cruzes"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/brasil-e-mundo/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "14:09",
-"t": "Homem ameaça esfaquear ciclista durante tentativa de roubo de bicicleta em São Bernardo",
-"p": "Suspeito abordou a vítima em um ponto de ônibus na Avenida Senador Vergueiro",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Bernardo do Campo"
-],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4372699/homem-ameaca-esfaquear-ciclista-durante-tentativa-de-roubo-de-bicicleta-em-sao-bernardo",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "13:29",
-"t": "Mega-Sena: aposta de Campinas acerta e ganha na loteria",
-"p": "Uma aposta de Campinas acertou cinco números no concurso 3.095 da Mega-Sena, sorteado na manhã deste domingo",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/economia/mega-sena-aposta-de-campinas-acerta-e-ganha-na-loteria/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "13:18",
-"t": "Caminhão furtado tomba e drama de caminhoneiro já ultrapassa 40 horas em Votuporanga",
-"p": "Criminoso fez ligação direta no veículo, perdeu o controle da direção e fugiu após o acidente. Caminhão permanece tombado às margens da Rodovia Péricles Bellini (SP-461), enquanto proprietário enfrenta prejuízos, tentativas de saque e risco de novos acidentes. O que começou como uma tentativa de furto se…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Votuporanga"
-],
-"src": "Diário de Votuporanga",
-"u": "https://diariodevotuporanga.com.br/caminhao-furtado-tomba-e-drama-de-caminhoneiro-ja-ultrapassa-40-horas-em-votuporanga/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "12:40",
-"t": "Lula opera câncer de pele no braço e faz plástica nas pálpebras",
-"p": "Reprodução O presidente Luiz Inácio Lula da Silva submeteu-se neste sábado (5) a duas cirurgias no Hospital Sírio-Libanês, em São Paulo.",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Santa Portal",
-"u": "https://santaportal.com.br/geral/lula-opera-cancer-de-pele-no-braco-e-faz-plastica-nas-palpebras/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "12:40",
-"t": "Secretaria de Cultura realiza 1ª Rodada de Negócios Culturais na próxima sexta-feira (11)",
-"p": "A Prefeitura de Sorocaba, por meio da Secretaria de Cultura (Secult), promoverá a 1ª Rodada de Negócios Culturais na próxima sexta-feira (11), das 9h às 13h, na Biblioteca Municipal “Jorge Guilherme Senger”, no Alto da Boa Vista. Artistas e produtores podem se inscrever, até quarta-feira (9), pelo link:…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/secretaria-de-cultura-realiza-1a-rodada-de-negocios-culturais-na-proxima-sexta-feira-11/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "12:19",
-"t": "Sede do diretório estadual do PT em São Paulo é invadida e furtada",
-"p": "Invasão aconteceu durante a madrugada deste domingo (6/12). Polícia foi acionada, mas ladrão não foi encontrado",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/sede-do-diretorio-estadual-do-pt-em-sao-paulo-e-invadida-e-furtada",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "12:00",
-"t": "STF forma maioria para validar lei que pode reduzir penas de Bolsonaro e outros condenados",
-"p": "default Julgamento virtual tem placar de seis votos a zero pela constitucionalidade da norma, mas análise só deve ser concluída em 15 de dezembro.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/brasil/stf-forma-maioria-para-validar-lei-que-pode-reduzir-penas-de-bolsonaro-e-outros-condenados/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:50",
-"t": "Trem Iluminado reúne milhares de pessoas em noite de Natal em Schmitt",
-"p": "Papai Noel chegou de trem à estação ferroviária, onde foi recebido por crianças e adultos; evento teve música caipira, praça de alimentação e programação especial em celebração ao centenário do distrito",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/trem-iluminado-reune-milhares-de-pessoas-em-noite-de-natal-em-schmitt/",
 "auto": true
 }
 ]
