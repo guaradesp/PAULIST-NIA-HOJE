@@ -3,6 +3,312 @@
 "itens": [
 {
 "d": "2026-12-31",
+"h": "21:28",
+"t": "Com R$ 104 bilhões em quatro anos, Governo de SP consolida ciclo histórico de investimentos",
+"p": "O Governo do Estado de São Paulo deve alcançar R$ 104 bilhões em investimentos entre 2023 e 2026, o maior volume de recursos destinados a essa finalidade em um período de quatro anos na série histórica iniciada em 2015. O montante considera as projeções para 2026, cujos dados serão consolidados no início de 2027. A […]",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/com-r-104-bilhoes-em-quatro-anos-governo-de-sp-consolida-ciclo-historico-de-investimentos/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "21:28",
+"t": "Feminicídios caem 38,5% no estado de SP em novembro",
+"p": "O número de feminicídios no estado de São Paulo caiu 38,5% em novembro deste ano, na comparação com o mesmo mês de 2025. As ocorrências passaram de 26 para 16, segundo dados da Secretaria da Segurança Pública (SSP-SP). No acumulado de janeiro a novembro, os casos diminuíram 3%, de 230 para 223. “A prevenção da […]",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/feminicidios-caem-385-no-estado-de-sp-em-novembro/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "21:24",
+"t": "Baixada Santista terá qualidade das águas monitorada com inteligência artificial e imagens de satélite",
+"p": "Cetesb prevê 76 vistorias nos sistemas de esgoto de 16 municípios do litoral paulista durante a temporada de verão.",
+"tema": "Saneamento",
+"s": "anunciado",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/litoral/baixada-santista-tera-qualidade-das-aguas-monitorada-com-inteligencia-artificial-e-imagens-de-satelite/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "19:55",
+"t": "Após assembleia, motoristas de ônibus de São Bernardo entram em greve",
+"p": "Categoria decidiu paralisar atividades até que empresa regularize pagamentos do vale-alimentação e das férias de janeiro",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377309/apos-assembleia-motoristas-de-onibus-de-sao-bernardo-entram-em-greve",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "19:00",
+"t": "Santo André instala ponto de hidratação no terminal da Vila Luzita",
+"p": "Equipamento oferece água potável natural e gelada e integra ações contra calor extremo",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santo André"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377259/santo-andre-instala-ponto-de-hidratacao-no-terminal-da-vila-luzita",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "18:44",
+"t": "Multas de trânsito terão notificação eletrônica em todo o País a partir de 1º de janeiro",
+"p": "Sistema permite desconto de até 40% nas multas para motoristas que reconhecerem a infração, abrirem mão de defesa ou recurso e efetuarem o pagamento até o vencimento.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/nacional/multas-de-transito-terao-notificacao-eletronica-em-todo-o-pais-a-partir-de-1o-de-janeiro/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "18:34",
+"t": "Salva-vidas resgatam pescadores à deriva agarrados a botijão de gás e galão",
+"p": "Dois pescadores, de 63 e 48 anos, foram salvos por equipes do Grupamento de Bombeiros Marítimo e da Polícia Militar em Praia Grande (SP)",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/salva-vidas-resgatam-pescadores-a-deriva-agarrados-a-botijao-de-gas-e-galao",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "18:09",
+"t": "Autolotações dos morros de Santos terão subsídio para manter passagem a R$ 5,25",
+"p": "A medida prevê repasse municipal aos permissionários para compensar os custos operacionais e evitar aumento no valor cobrado dos passageiros.",
+"tema": "Investimentos",
+"s": "anunciado",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/autolotacoes-morros-santos-subsidio-passagem-525/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "18:08",
+"t": "Motoristas de ônibus protestam contra falta de pagamentos em São Bernardo",
+"p": "Trabalhadores relatam pendências nos depósitos do vale-alimentação e das férias",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377302/motoristas-de-onibus-protestam-contra-falta-de-pagamentos-em-sao-bernardo",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "18:00",
+"t": "Santos Sunset retorna neste sábado com música e lazer à beira-mar",
+"p": "Carlos Nogueira/Arquivo Prefeitura de Santos Neste dia 2, das 15h30 às 20h, o Santos Sunset retorna à Praça Luiz La Scala, com atrações gratuitas para todas as idades.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/1077-fm/santos-sunset-retorna-neste-sabado-com-musica-e-lazer-a-beira-mar/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "18:00",
+"t": "Santa Cecília TV transmite ao vivo queima de fogos em Santos do Réveillon 2027",
+"p": "Arquivo/Prefeitura de Santos A Santa Cecília TV transmitirá, a partir das 23h30, o Réveillon de Santos, com a tradicional queima de fogos para celebrar a chegada de 2027.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/santa-cecilia-tv-transmite-ao-vivo-queima-de-fogos-em-santos-do-reveillon-2027/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "17:58",
+"t": "Vítima de afogamento é socorrida com helicóptero Águia no litoral de SP",
+"p": "Durante patrulhamento aéreo, helicóptero da Polícia Militar salvou vítima em afogamento grau 3 em praia de Bertioga, no litoral paulista",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"Bertioga"
+],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/vitima-de-afogamento-e-socorrida-com-helicoptero-aguia-no-litoral-de-sp",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "17:57",
+"t": "Jundiaí beira os 39°C no último dia de 2026 e supera previsão de calor para o Réveillon",
+"p": "Foto: Prefeitura de Jundiaí Temperatura chegou a 38,9°C às 16h20, apenas 0,1°C abaixo da máxima registrada no Natal; município permanece sob alerta vermelho de onda de calor",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-registra-38-9-graus-ultimo-dia-2026-onda-calor/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "17:48",
+"t": "Veja o que abre e o que fecha durante feriado de Ano Novo em Rio Preto e Araçatuba",
+"p": "Natal em Rio Preto terá horário especiais; confira Daniel Martins/Prefeitura de Rio Preto 🎆🥂Devido ao feriado do Ano Novo, celebrado na sexta-feira (1º), algumas repartições públicas e serviços funcionam em horários diferenciados em São José do Rio Preto e em Araçatuba (SP). Os atendimentos médicos de urgência e…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José do Rio Preto",
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/veja-o-que-abre-e-o-que-fecha-durante-feriado-de-ano-novo-em-rio-preto-e-aracatuba/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "17:48",
+"t": "Noite da virada do ano terá calor e poucas chances de chuva no noroeste de SP, diz meteorologista",
+"p": "Araçatuba (SP) TV TEM / Lucas Fonseca A noite da virada do ano terá altas temperaturas e poucas chances de chuva nas regiões de Araçatuba e São José do Rio Preto, no interior de São Paulo. Nesta quinta-feira (31), o clima terá forte predominância da onda de calor que atinge 15 estados brasileiros e o […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"São José do Rio Preto",
+"Araçatuba"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/noite-da-virada-do-ano-tera-calor-e-poucas-chances-de-chuva-no-noroeste-de-sp-diz-meteorologista/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "17:00",
+"t": "Moradores de Campinas contam as melhores notícias que receberam em 2026",
+"p": "Saúde recuperada, bebês a caminho, conquistas na educação e promoções no trabalho estão entre os motivos para comemorar o ano",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Campinas"
+],
+"src": "ACidade ON Campinas",
+"u": "https://www.acidadeon.com/campinas/cotidiano/moradores-de-campinas-contam-as-melhores-noticias-que-receberam-em-2026/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "17:00",
+"t": "Derrotados nas urnas, Haddad, Tebet, Marina e França ficam fora do primeiro escalão de Lula em 2027",
+"p": "Quatro aliados de primeira hora do presidente Luiz Inácio Lula da Silva (PT) que aceitaram disputar eleições em São Paulo em 2026 como parte da estratégia palaciana para fortalecer o campo governista no maior colégio eleitoral do país começarão 2027 sem cadeira na Esplanada dos Ministérios. Fernando Haddad, Simone…",
+"tema": "Eleições",
+"s": "fato",
+"c": [
+"São Paulo"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/derrotados-nas-urnas-haddad-tebet-marina-e-franca-ficam-fora-do-primeiro-escalao-de-lula-em-2027/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "16:54",
+"t": "Prefeito Gustavo Martinelli lidera mutirão de limpeza nos bairros de Jundiaí",
+"p": "Foto: Prefeitura de Jundiaí Força-tarefa começou nesta quarta-feira (30), prioriza regiões com maior volume de lixo acumulado e segue até a normalização do serviço de coleta na cidade",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/mutirao-limpeza-bairros-jundiai-gustavo-martinelli/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "16:48",
+"t": "Governo de SP intensifica monitoramento do abastecimento de água no Réveillon com força-tarefa na Sabesp",
+"p": "O Governo do Estado de São Paulo acompanha de perto, nesta quinta-feira (31), a operação dos sistemas de abastecimento de água em todo o território paulista. Conduzida pela Agência Reguladora de Serviços Públicos do Estado de São Paulo (Arsesp) diretamente do Centro de Controle Operacional (CCO) da Sabesp, a ação…",
+"tema": "Saneamento",
+"s": "fato",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/governo-de-sp-intensifica-monitoramento-do-abastecimento-de-agua-no-reveillon-com-forca-tarefa-na-sabesp/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "16:28",
+"t": "Fogo atinge mata ao lado de rodovia na região; vídeo",
+"p": "Fogo atingiu mata ao lado de rodovia nesta quinta-feira (31), em Sertãozinho",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Sertãozinho"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/fogo-atinge-mata-ao-lado-de-rodovia-na-regiao-video/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "16:14",
+"t": "Festival Sol e Som estreia em Ilhabela com DJs, bandas e baterias de escolas de samba",
+"p": "Evento terá programação em dois fins de semana, entre os dias 1º e 17 de janeiro, das 15h às 20h, com atrações musicais e apresentações de escolas de samba",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/cidades/ilhabela/festival-sol-e-som-estreia-em-ilhabela-com-djs-bandas-e-baterias-de-escolas-de-samba.html",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "15:52",
+"t": "Braskem abre vagas para Programa de Estágio Técnico 2027",
+"p": "As vagas serão distribuídas em sete cidades: Triunfo (RS), Camaçari (BA), Maceió (AL), Santo André (SP), Mauá (SP), Cubatão (SP) e Duque de Caxias (RJ). Em Cubatão, há apenas uma vaga.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santo André",
+"Cubatão",
+"Mauá"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/nacional/braskem-vagas-de-estagio/",
+"auto": true
+},
+{
+"d": "2026-12-31",
 "h": "15:36",
 "t": "Réveillon: fogos com estampido em Rio Preto pode render multa de R$ 2 mil",
 "p": "A população deve ficar atenta à legislação sobre o uso de fogos de artifício com estampido durante as comemorações de fim de ano. Em São José do Rio Preto, a prática é proibida desde 2018, conforme a Lei Municipal nº 13.061. Quem descumpre a determinação está sujeito a multa de R$ 2.095,25, valor que dobra […]",
