@@ -1,22 +1,26 @@
 {
-"atualizado": "2026-12-31T21:31:44-03:00",
-"novos_nesta_coleta": 22,
+"atualizado": "2027-01-01T05:14:52-03:00",
+"novos_nesta_coleta": 6,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
+"Gazeta de S.Paulo",
 "Diário do Grande ABC",
 "O Diário de Mogi",
 "Tribuna de Jundiaí",
 "NetCampos",
+"Diário do Litoral",
 "Marília Notícia",
 "ACidade ON",
 "ACidade ON Ribeirão Preto",
 "ACidade ON Campinas",
+"Gazeta de Rio Preto",
 "Diário de Votuporanga",
 "Informa Noroeste",
 "Santa Portal",
 "Boqnews",
 "Costa Norte",
+"Jornal Ita News",
 "Portal Regional (Dracena)",
 "Região Noroeste",
 "Prefeitura de Presidente Prudente",
@@ -29,10 +33,6 @@
 ],
 "fontes_com_erro": [
 {
-"fonte": "Gazeta de S.Paulo",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Correio da Manhã",
 "erro": "HTTP Error 403: Forbidden"
 },
@@ -41,27 +41,69 @@
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Diário do Litoral",
-"erro": "HTTP Error 403: Forbidden"
-},
-{
 "fonte": "Jornal Cruzeiro do Sul",
 "erro": "HTTP Error 403: Forbidden"
 },
 {
-"fonte": "Gazeta de Rio Preto",
-"erro": "<urlopen error timed out>"
-},
-{
 "fonte": "Portal Sorocaba.com",
 "erro": "HTTP Error 404: Not Found"
-},
-{
-"fonte": "Jornal Ita News",
-"erro": "HTTP Error 415: Unsupported Media Type"
 }
 ],
 "itens": [
+{
+"d": "2027-01-01",
+"h": "05:00",
+"t": "Mortes no trânsito caem 45,5%, mas acidentes custam R$ 209 milhões em Marília",
+"p": "Levantamento do Infosiga aponta motociclistas como principais vítimas e revela as vias que concentram os sinistros mais graves.",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/mortes-transito-marilia-queda-custo-acidentes-2026/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "05:00",
+"t": "ANTT aprova aumento de 19,8% em pedágio da BR-153 na região de Marília",
+"p": "ANTT autorizou aumento, mas determinou que a cobrança seja aplicada junto com a próxima revisão tarifária.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/antt-aprova-aumento-de-198-em-pedagio-da-br-153-na-regiao-de-marilia/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "03:28",
+"t": "Santos recebeu 2027 com espetáculo de fogos e praias movimentadas",
+"p": "Programação musical, horário ampliado do comércio e operação especial de segurança marcaram as comemorações da virada.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/santos-recebeu-2027-com-espetaculo-de-fogos-e-praias-movimentadas/",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "22:15",
+"t": "6 hábitos simples para adotar em 2027 podem ajudar a reduzir o risco de câncer e melhorar a saúde com mudanças na alimentação e na rotina",
+"p": "Mulher segurando verduras",
+"tema": "Saúde",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/estilo-de-vida/6-habitos-simples-para-adotar-em-2027-podem-ajudar-a-reduzir-o-risco-de-cancer-e-melhorar-a-saude-com-mudancas-na-alimentacao-e-na-rotina/",
+"auto": true
+},
 {
 "d": "2026-12-31",
 "h": "21:28",
@@ -102,6 +144,18 @@
 },
 {
 "d": "2026-12-31",
+"h": "20:45",
+"t": "IPVA, IPTU e material escolar pressionam orçamento de janeiro; saiba como organizar os pagamentos e evitar dívidas no início de 2027",
+"p": "Planejamento financeiro",
+"tema": "Educação",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/estilo-de-vida/ipva-iptu-e-material-escolar-pressionam-orcamento-de-janeiro-saiba-como-organizar-os-pagamentos-e-evitar-dividas-no-inicio-de-2027/",
+"auto": true
+},
+{
+"d": "2026-12-31",
 "h": "19:55",
 "t": "Após assembleia, motoristas de ônibus de São Bernardo entram em greve",
 "p": "Categoria decidiu paralisar atividades até que empresa regularize pagamentos do vale-alimentação e das férias de janeiro",
@@ -112,6 +166,18 @@
 ],
 "src": "Diário do Grande ABC",
 "u": "https://www.dgabc.com.br/Noticia/4377309/apos-assembleia-motoristas-de-onibus-de-sao-bernardo-entram-em-greve",
+"auto": true
+},
+{
+"d": "2026-12-31",
+"h": "19:15",
+"t": "Resgatada debilitada após cair em uma obra, onça-parda perdeu a visão depois de comer gato infectado e não poderá voltar à natureza",
+"p": "Onça-parda cega chamada Luzia",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/brasil/resgatada-debilitada-apos-cair-em-uma-obra-onca-parda-perdeu-a-visao-depois-de-comer-gato-infectado-e-nao-podera-voltar-a-natureza/",
 "auto": true
 },
 {
@@ -55552,90 +55618,6 @@
 ],
 "src": "Gazeta de Rio Preto",
 "u": "https://www.gazetaderiopreto.com.br/trem-iluminado-reune-milhares-de-pessoas-em-noite-de-natal-em-schmitt/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:43",
-"t": "Linhas de ônibus terão novos horários noturnos; veja quais",
-"p": "Ônibus de Campinas terão viagens até meia-noite em duas linhas",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/linhas-de-onibus-terao-novos-horarios-noturnos-veja-quais/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:34",
-"t": "Justiça proíbe novas vendas no Jardim Botânico I e dá 30 dias para plano de obras",
-"p": "MP pede que Prefeitura assuma obras se responsáveis não concluírem a infraestrutura.",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/justica-proibe-novas-vendas-no-jardim-botanico-i-e-da-30-dias-para-plano-de-obras/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:25",
-"t": "MP aciona Prefeitura e associação por descarte irregular e danos ambientais",
-"p": "Entulhos ainda estão espalhados pelo local Ação civil pública de R$ 500 mil pede interrupção das atividades e recuperação ambiental de área no distrito de Avencas.",
-"tema": "Política",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/mp-aciona-prefeitura-e-associacao-por-descarte-irregular-e-danos-ambientais/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:02",
-"t": "Mega-Sena sorteia R$ 130 milhões; veja os números",
-"p": "Sorteio da Mega-Sena, concurso 3095, acontece no Espaço da Sorte, em São Paulo",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/mega-sena-sorteia-r-130-milhoes-assista-ao-vivo/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:01",
-"t": "Violência contra mulheres em Marília atinge maior volume de notificações da década",
-"p": "Caso foi registrado na DDM de Marília Estudo do Crime Brasil, fornecido com exclusividade ao Marília Notícia, reúne indicadores da saúde e da segurança pública sobre agressões, crimes sexuais e feminicídios.",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/policia/violencia-contra-mulheres-em-marilia-atinge-maior-volume-de-notificacoes-da-decada/",
-"auto": true
-},
-{
-"d": "2026-12-06",
-"h": "11:00",
-"t": "Sarutaiá e Conchas, no interior de SP, elegem prefeitos neste domingo",
-"p": "As 2 cidades do interior do estado terão eleições suplementares neste domingo (6/12). Prefeituros eleitos ficam no cargo até 2028",
-"tema": "Eleições",
-"s": "fato",
-"c": [
-"Sarutaiá"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/sarutaia-e-conchas-no-interior-de-sp-elegem-prefeitos-neste-domingo",
 "auto": true
 }
 ]

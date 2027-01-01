@@ -1,0 +1,47 @@
+{
+"mes": "2027-01",
+"itens": [
+{
+"d": "2027-01-01",
+"h": "05:00",
+"t": "Mortes no trânsito caem 45,5%, mas acidentes custam R$ 209 milhões em Marília",
+"p": "Levantamento do Infosiga aponta motociclistas como principais vítimas e revela as vias que concentram os sinistros mais graves.",
+"tema": "Transporte",
+"s": "alerta",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/policia/mortes-transito-marilia-queda-custo-acidentes-2026/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "05:00",
+"t": "ANTT aprova aumento de 19,8% em pedágio da BR-153 na região de Marília",
+"p": "ANTT autorizou aumento, mas determinou que a cobrança seja aplicada junto com a próxima revisão tarifária.",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/mariliaeregiao/antt-aprova-aumento-de-198-em-pedagio-da-br-153-na-regiao-de-marilia/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "03:28",
+"t": "Santos recebeu 2027 com espetáculo de fogos e praias movimentadas",
+"p": "Programação musical, horário ampliado do comércio e operação especial de segurança marcaram as comemorações da virada.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Santos"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/santos-recebeu-2027-com-espetaculo-de-fogos-e-praias-movimentadas/",
+"auto": true
+}
+]
+}
