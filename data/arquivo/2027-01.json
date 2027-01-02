@@ -3,6 +3,96 @@
 "itens": [
 {
 "d": "2027-01-01",
+"h": "23:18",
+"t": "Santa Casa de Fernandópolis celebra nascimento de Lara, a primeira bebê de 2027 no município",
+"p": "A Santa Casa de Fernandópolis comemorou nesta sexta-feira (1º) o nascimento da pequena Lara, registrada como a primeira bebê a vir ao mundo no município neste início de 2027. A chegada da recém-nascida marcou o começo do ano na maternidade da instituição hospitalar e trouxe clima de celebração para os familiares e…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/santa-casa-de-fernandopolis-celebra-nascimento-de-lara-a-primeira-bebe-de-2027-no-municipio/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "23:07",
+"t": "Câmeras da rodoviária de São Vicente auxiliam na prisão de procurado pela Justiça",
+"p": "Homem tinha mandado de prisão por roubo e foi localizado com o auxílio do programa Muralha Paulista.",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Vicente"
+],
+"src": "Boqnews",
+"u": "https://www.boqnews.com/cidades/cameras-da-rodoviaria-de-sao-vicente-auxiliam-na-prisao-de-procurado-pela-justica/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "22:31",
+"t": "Com peças feitas de madeira resgatada do mar, pães de fermentação natural e música ao vivo, feira no litoral de SP abre programação de verão de 2027",
+"p": "Madeiras trazidas pelo mar que se transformam em arte, aromas de pães artesanais, técnicas tradicionais de navegação e clássicos da música popular brasileira. Essa combinação de sabores, criatividade e tradição marcará a primeira edição de 2027 da Feira Artes e Aromas da Mata Atlântica, Sabores Caiçara, em…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/com-pecas-feitas-de-madeira-resgatada-do-mar-paes-de-fermentacao-natural-e-musica-ao-vivo-feira-no-litoral-de-sp-abre-programacao-de-verao-de-2027/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "21:48",
+"t": "Sabor de SP transforma a gastronomia em caminho para descobrir 342 municípios paulistas",
+"p": "A culinária paulista vai muito além dos pratos servidos à mesa. Ela conta histórias, preserva tradições, revela a identidade das comunidades e abre caminhos para conhecer novos destinos. É com essa proposta que o Governo de São Paulo, por meio da Secretaria de Turismo e Viagens (Setur-SP), desenvolve o Sabor de São…",
+"tema": "Geral",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/sabor-de-sp-transforma-a-gastronomia-em-caminho-para-descobrir-342-municipios-paulistas/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "21:48",
+"t": "Defesa Civil monitora ocorrência de raios e pancadas de chuva em diferentes regiões do Estado de São Paulo nesta sexta-feira (1)",
+"p": "A Defesa Civil do Estado de São Paulo acompanha, nesta sexta-feira (1), as condições meteorológicas em diferentes regiões paulistas com possibilidade de ocorrência de raios e pancadas de chuva. A combinação das altas temperaturas com a aproximação de uma frente fria favorece a formação de áreas de instabilidade,…",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/defesa-civil-monitora-ocorrencia-de-raios-e-pancadas-de-chuva-em-diferentes-regioes-do-estado-de-sao-paulo-nesta-sexta-feira-1/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "20:50",
+"t": "Santa Casa de Fernandópolis celebra nascimento de Lara, a primeira bebê de 2027 no município",
+"p": "A Santa Casa de Fernandópolis comemorou nesta sexta-feira (1º) o nascimento da pequena Lara, registrada como a primeira bebê a vir ao mundo no município neste início de 2027. A chegada da recém-nascida marcou o começo do ano na maternidade da instituição hospitalar e trouxe clima de celebração para os familiares e…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/santa-casa-de-fernandopolis-celebra-nascimento-de-lara-a-primeira-bebe-de-2027-no-municipio/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "20:03",
+"t": "Previsões para 2027 citam apagão de 72 horas no Brasil e crise de alimentos; Nostradamus vê “fogo celestial” vindo do céu e Baba Vanga aponta doença misteriosa",
+"p": "Vidente mineiro fala em apagão de 48 a 72 horas, El Niño forte e racionamento de água em 2027; Baba Vanga aponta doença que dá poderes.",
+"tema": "Água",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/mundo/previsoes-para-2027-citam-apagao-de-72-horas-no-brasil-e-crise-de-alimentos-nostradamus-ve-fogo-celestial-vindo-do-ceu-e-baba-vanga-aponta-doenca-misteriosa/",
+"auto": true
+},
+{
+"d": "2027-01-01",
 "h": "19:41",
 "t": "Multas por fogos com estampido em Ribeirão Preto podem chegar a R$ 500 mil",
 "p": "Prefeitura de Ribeirão Preto recebeu cerca de 400 denúncias na virada do ano e analisa materiais para identificar responsáveis; cinco lojas já haviam sido multadas antes do Réveillon",
@@ -13,6 +103,18 @@
 ],
 "src": "ACidade ON Ribeirão Preto",
 "u": "https://www.acidadeon.com/ribeiraopreto/politica/multas-por-fogos-com-estampido-em-ribeirao-preto-podem-chegar-a-r-500-mil/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "19:31",
+"t": "Estado evita informar prazo para concessão da Linha 10 da CPTM",
+"p": "Em meio a falhas operacionais de linhas concedidas, governo Tarcísio de Freitas prioriza investimentos na malha ferroviária existente e não apresenta calendário para construção do ramal 14-Ônix",
+"tema": "Investimentos",
+"s": "fato",
+"c": [],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377394/estado-evita-informar-prazo-para-concessao-da-linha-10-da-cptm",
 "auto": true
 },
 {
@@ -125,6 +227,18 @@
 ],
 "src": "NetCampos",
 "u": "https://www.netcampos.com/noticias/2027/01/orcamento-campos-do-jordao-2027-educacao-saude-investimentos.html",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "18:00",
+"t": "Lula sanciona LDO de 2027 e veta trecho que poupava Judiciário e Congresso de cortes extras",
+"p": "O Presidente Luiz Inácio Lula da Silva (PT) sancionou nesta quinta-feira (31/12) a LDO (Lei de Diretrizes Orçamentárias) para 2027, mas vetou um dispositivo que blindava o Judiciário e o Legislativo contra cortes orçamentários adicionais. Com a decisão presidencial, caso haja risco de descumprimento das metas…",
+"tema": "Contas públicas",
+"s": "fato",
+"c": [],
+"src": "Gazeta de S.Paulo",
+"u": "https://www.gazetasp.com.br/politica/lula-sanciona-ldo-de-2027-e-veta-trecho-que-poupava-judiciario-e-congresso-de-cortes-extras/",
 "auto": true
 },
 {
