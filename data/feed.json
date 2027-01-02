@@ -1,6 +1,6 @@
 {
-"atualizado": "2027-01-02T00:27:50-03:00",
-"novos_nesta_coleta": 9,
+"atualizado": "2027-01-02T08:27:23-03:00",
+"novos_nesta_coleta": 47,
 "fontes_ok": [
 "Agência Brasil",
 "Metrópoles São Paulo",
@@ -29,7 +29,7 @@
 "Prefeitura de Registro",
 "Prefeitura de São José dos Campos",
 "Diário Oficial (via Alesp)",
-"Diários Oficiais municipais (Querido Diário)"
+"Diários Oficiais municipais (Querido Diário, 47 cidades com edição recente)"
 ],
 "fontes_com_erro": [
 {
@@ -50,6 +50,295 @@
 }
 ],
 "itens": [
+{
+"d": "2027-01-02",
+"h": "08:25",
+"t": "Guaratinguetá recebe Festival GG gratuito com Roblox, cosplay e K-pop em 9 e 10 de janeiro",
+"p": "Buriti Shopping Guará terá competições de jogos no sábado e concursos de dança e fantasia no domingo. Inscrições para disputar prêmios são limitadas.",
+"tema": "Geral",
+"s": "fato",
+"c": [
+"Guaratinguetá",
+"Guará"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2027/01/guaratingueta-recebe-festival-gg-gratuito-com-roblox-cosplay-e-k-pop-em-9-e-10-de-janeiro.html",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "08:21",
+"t": "Ilhabela abre 50 vagas gratuitas em informática e organização de casamentos",
+"p": "Cursos da IETEC com o Senac exigem três anos de residência na ilha. Prazos de pré-inscrição terminam em 21 e 31 de janeiro.",
+"tema": "Educação",
+"s": "fato",
+"c": [
+"Ilhabela"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2027/01/ilhabela-abre-50-vagas-gratuitas-em-informatica-e-organizacao-de-casamentos.html",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "08:20",
+"t": "Isabella nasce 57 minutos depois da virada e é a primeira bebê de 2027 em São José dos Campos",
+"p": "Filha de moradores de São Francisco Xavier, a menina nasceu no Hospital Municipal Dr. José de Carvalho Florence, na madrugada de sexta-feira (1º).",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"São José dos Campos",
+"São Francisco"
+],
+"src": "NetCampos",
+"u": "https://www.netcampos.com/noticias/2027/01/isabella-nasce-57-minutos-depois-da-virada-e-e-a-primeira-bebe-de-2027-em-sao-jose-dos-campos.html",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "08:10",
+"t": "Confira a previsão do tempo para Marília neste sábado (2/1)",
+"p": "Dia será de sol e temperaturas elevadas, mas previsão indica aumento da possibilidade de chuva entre a tarde e a noite.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Marília"
+],
+"src": "Marília Notícia",
+"u": "https://marilianoticia.com.br/maisnoticias/confira-a-previsao-do-tempo-para-marilia-neste-sabado-2-1/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "08:06",
+"t": "Dupla arromba loja de conveniência e furta quase 400 maços de cigarros",
+"p": "Suspeitos aparentam ser um casal e fugiram antes da chegada da Polícia Militar",
+"tema": "Segurança",
+"s": "fato",
+"c": [
+"São José do Rio Preto"
+],
+"src": "Gazeta de Rio Preto",
+"u": "https://www.gazetaderiopreto.com.br/dupla-arromba-loja-de-conveniencia-e-furta-quase-400-macos-de-cigarros/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "08:00",
+"t": "BR7 e Prefeitura divergem e São Bernardo fica sem ônibus nas ruas",
+"p": "Empresa afirma que deixou de pagar trabalhadores por atrasos nos repasses; prefeito nega e e diz que obrigação é da concessionária",
+"tema": "Segurança",
+"s": "alerta",
+"c": [
+"São Bernardo do Campo"
+],
+"src": "Diário do Grande ABC",
+"u": "https://www.dgabc.com.br/Noticia/4377406/br7-e-prefeitura-divergem-e-sao-bernardo-fica-sem-onibus-nas-ruas-",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "07:58",
+"t": "Jundiaí amanhece com chuva e tem alerta de tempestade para o primeiro fim de semana do ano",
+"p": "Foto: Prefeitura de Jundiaí Chuva dá trégua nesta manhã, mas pode retornar à tarde e à noite; temperaturas chegam aos 30°C e há risco de rajadas de vento e granizo.",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-02-01-2027/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "07:48",
+"t": "Santos planeja incluir Diógenes no programa Ídolos Eternos após o fim do contrato",
+"p": "Raul Baretta / Santos A intenção foi anunciada pelo presidente Marcelo Teixeira durante o velório do jogador",
+"tema": "Geral",
+"s": "obra",
+"c": [
+"Jundiaí"
+],
+"src": "Tribuna de Jundiaí",
+"u": "https://tribunadejundiai.com.br/mais/esportes/santos-planeja-incluir-diogenes-no-programa-idolos-eternos-apos-o-fim-do-contrato/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "07:46",
+"t": "Rodovia Floriano Rodrigues Pinheiro tem tráfego normal na manhã deste sábado (2)",
+"p": "Tráfego segue regular nos dois sentidos entre Taubaté e Campos do Jordão, com atenção para possibilidade de neblina no trecho de serra da rodovia",
+"tema": "Transporte",
+"s": "fato",
+"c": [
+"Campos do Jordão",
+"Taubaté"
+],
+"src": "Costa Norte",
+"u": "https://costanorte.com.br/estradas/sp-123-floriano-rodrigues-pinheiro/rodovia-floriano-rodrigues-pinheiro-tem-trafego-normal-na-manha-deste-sabado-2.html",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "07:38",
+"t": "Maquiador de famosos é homem encontrado morto em frente a hospital em SP",
+"p": "Antes da morte, maquiador afirmou a familiares ter saído de balada e estar sendo \"perseguido\"; ele fez videochamada correndo no Centro de SP",
+"tema": "Saúde",
+"s": "alerta",
+"c": [],
+"src": "Metrópoles São Paulo",
+"u": "https://www.metropoles.com/sao-paulo/maquiador-de-famosos-e-homem-encontrado-morto-em-frente-a-hospital-em-sp",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "06:10",
+"t": "Ribeirão Preto chega a 36°C com previsão de chuva neste sábado (2)",
+"p": "Sensação térmica chega a 37°C e há 83% de chance de chuva à tarde e à noite em Ribeirão Preto; confira a previsão",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Ribeirão Preto"
+],
+"src": "ACidade ON Ribeirão Preto",
+"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/ribeirao-preto-chega-a-36c-com-previsao-de-chuva-neste-sabado-2/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "06:02",
+"t": "Janeiro Branco: Santa Casa de Fernandópolis reforça importância do cuidado com a saúde mental e do diálogo",
+"p": "A chegada de um novo ano marca também o início da campanha Janeiro Branco, movimento dedicado a conscientizar a população sobre a relevância dos cuidados com a saúde mental e emocional. Em alerta divulgado nesta sexta-feira (1º), a Santa Casa de Fernandópolis destaca que o período serve como um convite à reflexão…",
+"tema": "Saúde",
+"s": "fato",
+"c": [
+"Fernandópolis"
+],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/janeiro-branco-santa-casa-de-fernandopolis-reforca-importancia-do-cuidado-com-a-saude-mental-e-do-dialogo/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "06:00",
+"t": "160 novas bicicletas elétricas estão disponíveis em Praia Grande",
+"p": "Jairo Marques/Divulgação Prefeitura de Praia Grande As novas bicicletas elétricas funcionam pelo mesmo aplicativo da JET utilizado para os patinetes elétricos.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"Praia Grande"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/160-novas-bicicletas-eletricas-estao-disponiveis-em-praia-grande/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "06:00",
+"t": "Carreta Limão Doce é nova atração de verão em São Vicente",
+"p": "Divulgação/Prefeitura de São Vicente A Carreta Limão Doce percorre as ruas de São Vicente com um veículo iluminado, personagens fantasiados, acrobacias e interação com o público.",
+"tema": "Política",
+"s": "fato",
+"c": [
+"São Vicente"
+],
+"src": "Santa Portal",
+"u": "https://santaportal.com.br/baixada/carreta-limao-doce-e-nova-atracao-de-verao-em-sao-vicente/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "06:00",
+"t": "Janeiro terá calor acima da média e chuvas irregulares pelo país, aponta Inmet",
+"p": "O prognóstico climático elaborado pelo Instituto Nacional de Meteorologia (Inmet) para o mês de janeiro de 2027 aponta um cenário de calor intenso em praticamente todo o Brasil, com termômetros superando em mais de 2 °C a média histórica em trechos das regiões Norte e Nordeste. No estado de São Paulo, a atenção se…",
+"tema": "Meio ambiente",
+"s": "alerta",
+"c": [],
+"src": "Região Noroeste",
+"u": "https://regiaonoroeste.com/janeiro-tera-calor-acima-da-media-e-chuvas-irregulares-pelo-pais-aponta-inmet/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "05:58",
+"t": "Previsão do tempo hoje para União Paulista (SP): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens, mas com tempo firme",
+"p": "Previsão do tempo hoje em União Paulista g1 A previsão do tempo para este sábado (2) para União Paulista (SP) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens, mas com tempo firme. As máximas são de 34°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"União Paulista"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-uniao-paulista-sp-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "05:58",
+"t": "Previsão do tempo hoje para Valentim Gentil (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+"p": "Previsão do tempo hoje em Valentim Gentil g1 A previsão do tempo para este sábado (2) para Valentim Gentil (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Valentim Gentil"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-valentim-gentil-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva-2/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "05:58",
+"t": "Previsão do tempo hoje para Zacarias (SP): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens, mas com tempo firme",
+"p": "Previsão do tempo hoje em Zacarias g1 A previsão do tempo para este sábado (2) para Zacarias (SP) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens, mas com tempo firme. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Zacarias"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-zacarias-sp-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "05:58",
+"t": "Previsão do tempo hoje para Uchoa (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+"p": "Previsão do tempo hoje em Uchoa g1 A previsão do tempo para este sábado (2) para Uchoa (SP) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 36°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante […]",
+"tema": "Meio ambiente",
+"s": "fato",
+"c": [
+"Uchoa"
+],
+"src": "Informa Noroeste",
+"u": "https://informanoroeste.com.br/previsao-do-tempo-hoje-para-uchoa-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva/",
+"auto": true
+},
+{
+"d": "2027-01-02",
+"h": "05:39",
+"t": "‘Quem Ama Cuida’: Brigitte aponta Pilar na morte de Arthur e polícia acha vulto em vídeo no capítulo desta segunda-feira (04)",
+"p": "A atriz Isabel Teixeira encena para a novela da TV Globo",
+"tema": "Segurança",
+"s": "alerta",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/entretenimento/quem-ama-cuida-brigitte-aponta-pilar-na-morte-de-arthur-e-policia-acha-vulto-em-video-no-capitulo-desta-segunda-feira-04/",
+"auto": true
+},
+{
+"d": "2027-01-01",
+"h": "23:51",
+"t": "Família tão numerosa que precisa fretar um ônibus inteiro para tomar café na casa da avó viraliza com 3,3 milhões de visualizações",
+"p": "Um simples café na casa da avó se transformou em uma verdadeira excursão para os netos de Dona Dora. A família é tão numerosa que precisou fretar um ônibus inteiro para reunir os parentes. O registro do reencontro viralizou nas redes sociais e já acumula 3,3 milhões de visualizações. Publicado por Valdirene Coelho…",
+"tema": "Transporte",
+"s": "fato",
+"c": [],
+"src": "Diário do Litoral",
+"u": "https://www.diariodolitoral.com.br/brasil/familia-tao-numerosa-que-precisa-fretar-um-onibus-inteiro-para-tomar-cafe-na-casa-da-avo-viraliza-com-33-milhoes-de-visualizacoes/",
+"auto": true
+},
 {
 "d": "2027-01-01",
 "h": "23:18",
@@ -2847,6 +3136,42 @@
 },
 {
 "d": "2026-12-31",
+"h": "06:00",
+"t": "Itápolis: Dispõe sobre a suplementação de verbas do orçamento em vigor",
+"p": "Decreto nº 6.807, publicado no Diário Oficial do município em 31/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Itápolis"
+],
+"src": "Diário Oficial de Itápolis",
+"u": "https://data.queridodiario.ok.org.br/3522703/2026-12-31/5255931999be0ca47ff2eb581618ba0768981c73.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 6.807",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-31",
+"h": "06:00",
+"t": "Poloni: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 31/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Poloni"
+],
+"src": "Diário Oficial de Poloni",
+"u": "https://data.queridodiario.ok.org.br/3539905/2026-12-31/1f31a548d312d2cc0eede57d03bb7cb329bc9e2c.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 31/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-31",
 "h": "05:00",
 "t": "Dani Alonso e Capitão Augusto reforçam apoio a entidades de Marília para 2027",
 "p": "Recursos e iniciativas contemplam instituições de diferentes áreas, como assistência social, educação, saúde e acolhimento de pessoas em situação de vulnerabilidade.",
@@ -5122,6 +5447,258 @@
 "src": "Boqnews",
 "u": "https://www.boqnews.com/nacional/rodrigo-von-uhlendorff-assumira-a-presidencia-do-sinduscon-sp-no-bienio-2027-2028/",
 "auto": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Alto Alegre: Dispõe sobre os dias de feriados, pontos facultativos e suspensão do expediente para o exercício de 2027, no âmbito do Município de Alto Alegre e dá outras",
+"p": "Decreto nº 5.328, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Alto Alegre"
+],
+"src": "Diário Oficial de Alto Alegre",
+"u": "https://data.queridodiario.ok.org.br/3501103/2026-12-30/44fd1340c7749e2b6fd2ca684ad6ac0397dd39d9.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 5.328",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Alto Alegre: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 30/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Alto Alegre"
+],
+"src": "Diário Oficial de Alto Alegre",
+"u": "https://data.queridodiario.ok.org.br/3501103/2026-12-30/44fd1340c7749e2b6fd2ca684ad6ac0397dd39d9.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 30/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Campinas: Dispõe sobre a fixação dos preços públicos devidos à SETEC - Serviços Técnicos Gerais, pela utilização do solo público para o exercício do comér- cio em instalações não removíveis e removíveis",
+"p": "Decreto nº 24.806, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Campinas"
+],
+"src": "Diário Oficial de Campinas",
+"u": "https://data.queridodiario.ok.org.br/3509502/2026-12-30/69e33a0c84bb9f9c77c72bfd1d4f2f1474cf6c08.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 24.806",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Campinas: Aprova o Plano Diretor de Tecnologia da Informação e Comunicação da Prefeitura Municipal de Campinas para o período de 2026 a 2029",
+"p": "Decreto nº 24.807, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Campinas"
+],
+"src": "Diário Oficial de Campinas",
+"u": "https://data.queridodiario.ok.org.br/3509502/2026-12-30/69e33a0c84bb9f9c77c72bfd1d4f2f1474cf6c08.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 24.807",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Dracena: Declara luto oficial, conforme especifica",
+"p": "Decreto nº 8.267, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Dracena"
+],
+"src": "Diário Oficial de Dracena",
+"u": "https://data.queridodiario.ok.org.br/3514403/2026-12-30/688dc75b6c659bfbead45d13305597be6ccc8ed6.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.267",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Dracena: Fixa o valor da Unidade Fiscal do Município - UFM para o exercício de 2027",
+"p": "Decreto nº 8.266, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Dracena"
+],
+"src": "Diário Oficial de Dracena",
+"u": "https://data.queridodiario.ok.org.br/3514403/2026-12-30/a71f57c93b532b8c71663b73524e9ffd905587a8.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.266",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Jundiaí: Regulamenta o art. 10 da Lei Municipal nº 6.764, de 8 de dezembro de 2006, e detalha as atribuições da Divisão Florestal da Guarda Municipal de Jundiaí e a sua atuação fiscalizatória no território…",
+"p": "Decreto nº 37.093, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Jundiaí"
+],
+"src": "Diário Oficial de Jundiaí",
+"u": "https://data.queridodiario.ok.org.br/3525904/2026-12-30/bfb5ec64c78d82c6ae0b42e93854d957f19d2569.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 37.093",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Jaboticabal: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 30/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Jaboticabal"
+],
+"src": "Diário Oficial de Jaboticabal",
+"u": "https://data.queridodiario.ok.org.br/3524303/2026-12-30/71d7f39d94dc57b69a8f9d36295fbc9ef03fcc97.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 30/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Itobi: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 30/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Itobi"
+],
+"src": "Diário Oficial de Itobi",
+"u": "https://data.queridodiario.ok.org.br/3523800/2026-12-30/e34bc4f2de23c3f4d504beb586862f5780dbedce.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 30/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Macaubal: Institui o Plano Municipal de Expansão de Matrículas na Educação Infantil de Macaubal para o período de 2026 a 2029, estabelece a Comissão Permanente de Acompanhamento do CONAQUEI",
+"p": "Decreto nº 659, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Macaubal"
+],
+"src": "Diário Oficial de Macaubal",
+"u": "https://data.queridodiario.ok.org.br/3528106/2026-12-30/eb95704ad4880a2268ee87435dbb74c981b72340.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 659",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Macaubal: Dispõe sobre o recadastramento das informações funcionais dos servidores municipais ativos",
+"p": "Decreto nº 660, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Macaubal"
+],
+"src": "Diário Oficial de Macaubal",
+"u": "https://data.queridodiario.ok.org.br/3528106/2026-12-30/eb95704ad4880a2268ee87435dbb74c981b72340.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 660",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Nhandeara: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 30/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Nhandeara"
+],
+"src": "Diário Oficial de Nhandeara",
+"u": "https://data.queridodiario.ok.org.br/3532603/2026-12-30/0549dca30115ea2d491800fd0526bfb48a357d02.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 30/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Parisi: Dispõe sobre a fixação de prazos para recolhimento do Imposto Predial e Territorial Urbano do Exercício de 2027, de que trata o",
+"p": "Decreto nº 2.505, publicado no Diário Oficial do município em 30/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Parisi"
+],
+"src": "Diário Oficial de Parisi",
+"u": "https://data.queridodiario.ok.org.br/3536257/2026-12-30/97cbc4637237c15fa04d1976cf6ad70b72699007.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2.505",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-30",
+"h": "06:00",
+"t": "Parisi: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 30/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Parisi"
+],
+"src": "Diário Oficial de Parisi",
+"u": "https://data.queridodiario.ok.org.br/3536257/2026-12-30/97cbc4637237c15fa04d1976cf6ad70b72699007.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 30/12",
+"qd": true,
+"mun": true
 },
 {
 "d": "2026-12-30",
@@ -8037,6 +8614,186 @@
 "src": "Região Noroeste",
 "u": "https://regiaonoroeste.com/programa-saude-digital-paulista-resolve-mais-de-80-dos-casos-na-atencao-basica/",
 "auto": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Andradina: Fixa Preços Públicos de serviços do Cemitério Municipal e dá outras providências",
+"p": "Decreto nº 8.107, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Andradina"
+],
+"src": "Diário Oficial de Andradina",
+"u": "https://data.queridodiario.ok.org.br/3502101/2026-12-29/fc1e02d71957fca38d46a2aec3bd54fa5e5126b9.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 8.107",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Álvares Florence: Dispõe sobre a declaração de pontos facultativos",
+"p": "Decreto nº 2.940, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Álvares Florence"
+],
+"src": "Diário Oficial de Álvares Florence",
+"u": "https://data.queridodiario.ok.org.br/3501202/2026-12-29/2e34d26eae9547d20ca49a3059e04228f89db9cb.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2.940",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Igaraçu do Tietê: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 29/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Igaraçu do Tietê"
+],
+"src": "Diário Oficial de Igaraçu do Tietê",
+"u": "https://data.queridodiario.ok.org.br/3520004/2026-12-29/acb5092c3366692d2c5ac4579016e272d0477244.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 29/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Jundiaí: Dispõe sobre a execução do Orçamento-Programa do Município de Jundiaí, aprovado pela Lei Municipal nº 10.692, de 27 de novembro de 2026, para o exercício financeiro de 2027",
+"p": "Decreto nº 37.078, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Jundiaí"
+],
+"src": "Diário Oficial de Jundiaí",
+"u": "https://data.queridodiario.ok.org.br/3525904/2026-12-29/46a38289c20d74050949ac92d37bda468abfbf65.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 37.078",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Joanópolis: Declara de utilidade pública, para fins de desapropriação ou instituição de servidão administrativa",
+"p": "Decreto nº 3.430, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Joanópolis"
+],
+"src": "Diário Oficial de Joanópolis",
+"u": "https://data.queridodiario.ok.org.br/3525508/2026-12-29/c4d72a6d69b6cdc5b297c6df5185f41ce8f49ee3.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 3.430",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Macaubal: Dispõe sobre o reconhecimento da correspondência administrativa entre a Secretaria Municipal de Desenvolvimento Econômico, Turismo, Cultura, Esporte e",
+"p": "Decreto nº 657, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Macaubal"
+],
+"src": "Diário Oficial de Macaubal",
+"u": "https://data.queridodiario.ok.org.br/3528106/2026-12-29/efd4f31637fdbe30114620428079e3c6cfc899a5.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 657",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Macaubal: Altera dispositivo do Decreto Municipal nº 655, de 14 de dezembro de 2026, que dispõe sobre a nomeação dos membros do Conselho de Acompanhamento e Controle Social do FUNDEB (CACS-FUNDEB) do…",
+"p": "Decreto nº 658, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Macaubal"
+],
+"src": "Diário Oficial de Macaubal",
+"u": "https://data.queridodiario.ok.org.br/3528106/2026-12-29/efd4f31637fdbe30114620428079e3c6cfc899a5.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 658",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Nova Luzitânia: Dispõe sobre a Homologação do Processo Seletivo de Estagiários – Cadastro de Reserva",
+"p": "Decreto nº 4.726, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Nova Luzitânia"
+],
+"src": "Diário Oficial de Nova Luzitânia",
+"u": "https://data.queridodiario.ok.org.br/3533304/2026-12-29/7d69ac29aeeaa9b6f6a382a046125bec2a9497dc.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 4.726",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Poloni: prefeitura abre créditos suplementares no orçamento",
+"p": "O Diário Oficial do município de 29/12/2026 traz decreto(s) de crédito suplementar, que remanejam dinheiro entre áreas do orçamento.",
+"tema": "Contas públicas",
+"s": "decreto",
+"c": [
+"Poloni"
+],
+"src": "Diário Oficial de Poloni",
+"u": "https://data.queridodiario.ok.org.br/3539905/2026-12-29/1909640ecede05a152a4c815fe915d48272df8e7.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Créditos 29/12",
+"qd": true,
+"mun": true
+},
+{
+"d": "2026-12-29",
+"h": "06:00",
+"t": "Santa Ernestina: Dispõe sobre a atualização monetária dos valores da Taxa de Licença para Localização e Funcionamento para o exercício fiscal de 2027 e dá outras providências",
+"p": "Decreto nº 2.597, publicado no Diário Oficial do município em 29/12/2026.",
+"tema": "Decretos",
+"s": "decreto",
+"c": [
+"Santa Ernestina"
+],
+"src": "Diário Oficial de Santa Ernestina",
+"u": "https://data.queridodiario.ok.org.br/3546504/2026-12-29/42319e65379f6f66f54c0e09195c6d8f854d67db.pdf",
+"auto": true,
+"org": "Prefeitura",
+"num": "Nº 2.597",
+"qd": true,
+"mun": true
 },
 {
 "d": "2026-12-29",
@@ -54974,664 +55731,6 @@
 ],
 "src": "O Diário de Mogi",
 "u": "https://www.odiariodemogi.net.br/alto-tiete/carro-cai-em-cratera-na-avenida-italo-adami-em-itaquaquecetuba-veja-video/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "17:16",
-"t": "Fapesp, USP e Pasteur criam centro em São Paulo para estudar vírus emergentes",
-"p": "Mudanças climáticas e desmatamento expõem humanos a novos agentes; Cevir integra saúde única, nanotecnologia e 38 laboratórios pelo mundo",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Paulo"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/saude/fapesp-usp-e-pasteur-criam-centro-em-sao-paulo-para-estudar-virus-emergentes.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "17:14",
-"t": "Câmara suspende licitação de R$ 10,2 milhões para reforma do prédio",
-"p": "Concorrência eletrônica previa obras nos plenários, na cobertura, na casa de máquinas e nas fachadas do prédio da Câmara de Ribeirão",
-"tema": "Investimentos",
-"s": "obra",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/politica/camara-suspende-licitacao-de-r-102-milhoes-para-reforma-do-predio/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "17:11",
-"t": "Bertioga é a única cidade do litoral a vencer categoria do ranking ambiental do governo de SP",
-"p": "Cidade fez 97 de 100 pontos e recebeu prêmio do governo de SP nesta segunda-feira (7), em ranking que avaliou a gestão ambiental de 368 municípios",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Bertioga"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/meio-ambiente/bertioga-e-a-unica-cidade-do-litoral-a-vencer-categoria-do-ranking-ambiental-do-governo-de-sp.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "17:06",
-"t": "Secretaria da Mulher realiza a edição de dezembro do “Mercado Solidário”",
-"p": "Fotos: Rose Campos/Secom A Prefeitura de Sorocaba, por meio da Secretaria da Mulher (Semul) e em parceria com o Fundo Social de Solidariedade (FSS), realizou, nesta sexta-feira (4), a edição de dezembro do programa “Mercado Solidário”, quando foi feita a entrega de alimentos não perecíveis a famílias inscritas no…",
-"tema": "Política",
-"s": "entregue",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/secretaria-da-mulher-realiza-a-edicao-de-dezembro-do-mercado-solidario/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "17:04",
-"t": "Suspeito tenta descartar sacola com 48 porções de drogas ao ver viatura da GCM e é detido em São Vicente",
-"p": "Guardas encontraram cocaína, crack, maconha e R$82,50 em sacola às margens de um canal; homem negou envolvimento com o tráfico",
-"tema": "Segurança",
-"s": "fato",
-"c": [
-"São Vicente"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/seguranca/suspeito-tenta-descartar-sacola-com-48-porcoes-de-drogas-ao-ver-viatura-da-gcm-e-e-detido-em-sao-vicente.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "17:00",
-"t": "Unicamp desenvolve vacina contra os quatro tipos de dengue",
-"p": "Imunizante não utiliza vírus vivos e apresentou resultados positivos em testes; pesquisa está em fase pré-clínica",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/unicamp-desenvolve-vacina-contra-os-quatro-tipos-de-dengue/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:55",
-"t": "Justiça de Paulo de Faria condena homem a mais de 4 anos de prisão por golpe bancário com uso de RG falsificado",
-"p": "A Vara Única da Comarca de Paulo de Faria condenou Daniel Rodrigues de Figueiredo à pena de quatro anos, três meses e 21 dias de reclusão, em regime inicial fechado, além do pagamento de 26 dias-multa, pelos crimes de estelionato e uso de documento público falsificado. Na sentença, assinada pelo juiz Luan…",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Paulo de Faria"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/justica-de-paulo-de-faria-condena-homem-a-mais-de-4-anos-de-prisao-por-golpe-bancario-com-uso-de-rg-falsificado/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:52",
-"t": "Torneio de Xadrez reúne mais de 100 participantes no CEU das Artes do Laranjeiras",
-"p": "A Prefeitura de Sorocaba promoveu, na manhã deste domingo (6), o IX Torneio Regional de Xadrez no Centro de Esportes e Artes Unificado “Professor Flávio Vespasiano Di Giorgi” (CEU das Artes). A competição contou com 133 inscritos, entre crianças, adolescentes e adultos, e premiou os melhores colocados em cada…",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/torneio-de-xadrez-reune-mais-de-100-participantes-no-ceu-das-artes-do-laranjeiras/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:47",
-"t": "Rio Preto inicia pré-temporada de olho no acesso à Série A2 do Paulistão",
-"p": "Com a permanência do técnico João Santos, Jacaré deverá disputar três amistosos antes da estreia no Estadual; elenco será anunciado após a assinatura dos contratos",
-"tema": "Geral",
-"s": "anunciado",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/rio-preto-inicia-pre-temporada-de-olho-no-acesso-a-serie-a2-do-paulistao/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:31",
-"t": "Antonella nasce e se torna a primeira bebê do Hospital MÃE de São Vicente",
-"p": "Menina nasceu de parto normal, com 3,448 quilos, poucas horas depois do início dos atendimentos da nova maternidade; unidade também recebeu 11 pacientes transferidos",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"São Vicente"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/saovicente/moradora-de-sao-vicente-e-a-primeira-paciente-do-novo-hospital-mae.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:30",
-"t": "Robinho obtém progressão para o semiaberto após decisão judicial",
-"p": "Ex-atacante alcança requisitos para mudança de regime, com redução de 301 dias da condenação por atividades na prisão. Justiça também considera o tempo de cumprimento da pena e o comportamento carcerário",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/esportes/robinho-obtem-progressao-para-o-semiaberto-apos-decisao-judicial/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:25",
-"t": "Natal em Arujá terá parque de diversões, shows e passeios de trenzinho; confira a programação",
-"p": "Evento será realizado no estacionamento dos servidores municipais, ao lado da Praça do Coreto, na região central",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Arujá"
-],
-"src": "O Diário de Mogi",
-"u": "https://www.odiariodemogi.net.br/alto-tiete/natal-em-aruja-tera-parque-de-diversoes-shows-e-passeios-de-trenzinho-confira-a-programacao/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:09",
-"t": "Rio Preto registra 63,2 mm de chuva em 24 horas",
-"p": "Volume acumulado em dezembro já corresponde a 38,6% da média histórica para o mês",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/rio-preto-registra-632-mm-de-chuva-em-24-horas/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "16:01",
-"t": "Frente fria chega e deve derrubar temperaturas nesta semana",
-"p": "Instabilidades mantém previsão de chuva até quarta-feira (9), com possibilidade de tempestades e fortes ventos na região",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/frente-fria-chega-e-deve-derrubar-temperaturas-nesta-semana/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "15:27",
-"t": "4 bairros de Ribeirão podem ficar sem água nesta segunda",
-"p": "Manutenção da Saerp acontece na avenida Patriarca nesta segunda-feira (7), com previsão de término às 19h; fornecimento em bairros da zona Oeste volta de forma gradual",
-"tema": "Água",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/4-bairros-de-ribeirao-podem-ficar-sem-agua-nesta-segunda/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "15:12",
-"t": "Guarujá conclui obras de interligação das praias de Pitangueiras e Enseada",
-"p": "O investimento total foi de R$ 1,7 milhão, em projeto pensado de forma a recuperar e modernizar a infraestrutura urbana e turística em trecho de orla de duas das principais praias da Cidade",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Pitangueiras",
-"Guarujá"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/litoral/guaruja-conclui-obras-de-interligacao-das-praias-de-pitangueiras-e-enseada/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "15:06",
-"t": "Exposição 'Anos Luz' reúne 24 obras e celebra dez anos da Imago Escola de Artes em Santos",
-"p": "Mostra pode ser visitada a partir desta terça-feira (8), às 15h, na Galeria Nelson Penteado de Andrade; exibição durará até 30 de dezembro",
-"tema": "Educação",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/santos/exposicao-gratuita-anos-luz-reune-24-obras-e-celebra-dez-anos-da-imago-escola-de-artes-em-santos.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "15:04",
-"t": "CNL promove ações educativas em Mogi, Itanhaém e Bertioga para prevenir acidentes nas rodovias",
-"p": "Programação inclui orientações a motociclistas e motoristas sobre comportamentos de risco, com atividades previstas para dezembro nas rodovias",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Bertioga",
-"Itanhaém"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/cnl-promove-acoes-educativas-em-mogi-itanhaem-e-bertioga-para-prevenir-acidentes-nas-rodovias.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:59",
-"t": "Unimar abre processo seletivo para mestrado e doutorado em Direito com 28 vagas",
-"p": "Com mais de duas décadas de trajetória, programa oferece formação com inserção internacional e recebe inscrições até 17 de março de 2027.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/unimar-abre-processo-seletivo-para-mestrado-e-doutorado-em-direito-com-28-vagas/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:58",
-"t": "Governo de SP entrega mais três novos veículos para Fundos Sociais da região",
-"p": "Última rodada de repasses do Programa de Equipagem dos Fundos Sociais Municipais contou com um investimento de R$ 9,5 milhões para aquisição da nova frota",
-"tema": "Investimentos",
-"s": "entregue",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/governo-de-sp-entrega-mais-tres-novos-veiculos-para-fundos-sociais-da-regiao/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:53",
-"t": "Revitalização da Praça da Independência entra na reta final",
-"p": "A revitalização da Praça da Independência, no Gonzaga, em Santos, chegou a aproximadamente 90% de execução e entra, nesta semana, na etapa final dos serviços.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/cidades/revitalizacao-da-praca-da-independencia-entra-na-reta-final/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:50",
-"t": "Festival de skate terá competição gratuita em Caraguatatuba neste domingo (13)",
-"p": "Evento reúne disputas nas categorias Amador e Feminino Open, apresentações de manobras e atividades de integração na pista municipal",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Caraguatatuba"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/caraguatatuba/festival-de-skate-tera-competicao-gratuita-em-caraguatatuba-neste-domingo-13.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:39",
-"t": "GCM prende em Guarujá suspeito de envolvimento no sequestro de casal",
-"p": "Homem tinha mandado de prisão temporária e foi localizado pela Romu durante patrulhamento no bairro Morrinhos",
-"tema": "Segurança",
-"s": "alerta",
-"c": [
-"Guarujá"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/guaruja/gcm-prende-em-guaruja-suspeito-de-envolvimento-no-sequestro-de-casal.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:33",
-"t": "Temporais e alerta do Inmet colocam região em atenção no início da semana",
-"p": "Avisos meteorológicos preveem chuva forte, rajadas de vento e possibilidade de granizo",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"São José do Rio Preto"
-],
-"src": "Gazeta de Rio Preto",
-"u": "https://www.gazetaderiopreto.com.br/temporais-e-alerta-do-inmet-colocam-regiao-em-atencao-no-inicio-da-semana/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "14:11",
-"t": "Merendeiras dão prazo de 48 horas para pagamento e ameaçam entrar em greve",
-"p": "Trabalhadoras terceirizadas de Marília denunciam novos atrasos salariais e podem paralisar os serviços.",
-"tema": "Geral",
-"s": "alerta",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/merendeiras-dao-prazo-de-48-horas-para-pagamento-e-ameacam-entrar-em-greve/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "13:34",
-"t": "Chuva alaga casa, vias, desaloja família e derruba árvores",
-"p": "A chuva forte que atingiu Campinas entre domingo e a manhã desta segunda provocou alagamentos em diferentes regiões",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/chuva-alaga-casa-vias-desaloja-familia-e-derruba-arvores/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "13:12",
-"t": "Mogi-Bertioga tem interdição parcial por obras nesta segunda-feira (7)",
-"p": "Obras provocam interdição parcial entre os quilômetros 75 e 98,1, em Bertioga; trechos de Mogi das Cruzes têm tráfego normal nesta segunda-feira",
-"tema": "Investimentos",
-"s": "fato",
-"c": [
-"Mogi das Cruzes",
-"Bertioga"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/estradas/rodoviamogibertioga/mogi-bertioga-tem-interdicao-parcial-por-obras-nesta-segunda-feira-7.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "13:10",
-"t": "Chuva transforma ruas em rios em Piracicaba e Capivari",
-"p": "Transbordamento dos rios Piracicaba e Capivari causou transtornos na manhã desta segunda-feira (7)",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Piracicaba"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/piracicaba/chuva-transforma-ruas-em-rios-em-piracicaba-e-capivari/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "13:08",
-"t": "Nuvem-rolo chama atenção no céu com chegada da frente fria",
-"p": "Fenômeno foi registrado em pontos da cidade durante a chegada de uma frente fria que provocou chuvas na região",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/nuvem-rolo-chama-atencao-no-ceu-com-chegada-da-frente-fria/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "13:02",
-"t": "Princípio de incêndio em ônibus assusta passageiros; vídeo",
-"p": "Passageiros tiveram que desembarcar de ônibus da linha BRT-10 após princípio de incêndio nesta manhã (7)",
-"tema": "Transporte",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/cotidiano/principio-de-incendio-em-onibus-assusta-passageiros-video/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:57",
-"t": "Prefeitura tem 30 vagas e salários de até R$ 9,9 mil",
-"p": "Oportunidades são para a Prefeitura de Taiúva, no interior de São Paulo; inscrições devem ser realizadas de forma online",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Taiúva"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/economia/prefeitura-tem-30-vagas-e-salarios-de-ate-r-99-mil/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:54",
-"t": "Chuva de três dias supera média de junho, julho e agosto somados em Marília",
-"p": "Acumulado corresponde a quase 60% da média esperada para dezembro; chuvas provocaram danos em pontes do município.",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Marília"
-],
-"src": "Marília Notícia",
-"u": "https://marilianoticia.com.br/mariliaeregiao/chuva-de-tres-dias-supera-media-de-junho-julho-e-agosto-somados-em-marilia/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:53",
-"t": "Centro de Campinas terá debate sobre moradias e reformas",
-"p": "A revitalização do Centro de Campinas será tema de uma audiência pública na Câmara Municipal nesta sexta-feira, às 14h",
-"tema": "Habitação",
-"s": "fato",
-"c": [
-"Campinas"
-],
-"src": "ACidade ON Campinas",
-"u": "https://www.acidadeon.com/campinas/politica/centro-de-campinas-tera-debate-sobre-moradias-e-reformas/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:15",
-"t": "Sabesp reconhece problemas no abastecimento de São José dos Campos e promete obras contra baixa pressão",
-"p": "Plano de R$1,2 bilhão prevê troca de redes, reservatórios e caixa-d'água grátis para população de baixa renda; estação elevatória da zona sul deve ficar pronta em dezembro",
-"tema": "Saneamento",
-"s": "anunciado",
-"c": [
-"São José dos Campos"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/vale-do-paraiba/sabesp-reconhece-problemas-no-abastecimento-de-sao-jose-dos-campos-e-promete-obras-contra-baixa-pressao.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:08",
-"t": "Lei prevê rastreamento de ambulâncias do SAMU em Santos",
-"p": "Lei sancionada em Santos prevê monitoramento das ambulâncias em tempo real e permite que pacientes acompanhem o deslocamento da unidade enviada para o atendimento.",
-"tema": "Geral",
-"s": "anunciado",
-"c": [
-"Santos"
-],
-"src": "Boqnews",
-"u": "https://www.boqnews.com/politica/lei-preve-rastreamento-de-ambulancias-do-samu-em-santos/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:07",
-"t": "Santa Casa de Fernandopolis convida para a Rua Gastronômica das Entidades no Fernatal 2026",
-"p": "Entre os dias 14 e 23 de dezembro, a Praça da Matriz, em Fernandópolis, recebe a Rua Gastronômica das Entidades dentro da programação do Fernatal 2026. O evento reúne diversas opções culinárias e oferece ao público a oportunidade de aproveitar as festividades de fim de ano enquanto apoia instituições assistenciais…",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Fernandópolis"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/santa-casa-de-fernandopolis-convida-para-a-rua-gastronomica-das-entidades-no-fernatal-2026/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:06",
-"t": "Consultório Veterinário Móvel estará no Jardim Rodrigo na próxima semana",
-"p": "O Consultório Veterinário Móvel realizará, na próxima semana, de 14 a 18 de dezembro, das 8h30 às 14h, os atendimentos de cães e gatos de tutores de Sorocaba na UBS Rodrigo, localizada na Rua Alpheu Castro Santos, 220, no Jardim Rodrigo. As vagas são limitadas e as inscrições devem ser feitas pelo link:…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Sorocaba"
-],
-"src": "Prefeitura de Sorocaba",
-"u": "https://noticias.sorocaba.sp.gov.br/consultorio-veterinario-movel-estara-no-jardim-rodrigo-na-proxima-semana/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "12:03",
-"t": "Itanhaém oferece 72 vagas de emprego; veja os cargos disponíveis",
-"p": "Oportunidades abrangem áreas como comércio, alimentação, construção civil, manutenção e transporte; atendimento ocorre de segunda a sexta-feira",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Itanhaém"
-],
-"src": "Costa Norte",
-"u": "https://costanorte.com.br/cidades/itanhaem/itanhaem-oferece-72-vagas-de-emprego-veja-os-cargos-disponiveis.html",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:57",
-"t": "Ônibus com 29 pessoas tomba e deixa feridos em rodovia no interior de SP",
-"p": "Acidente aconteceu durante a madrugada na Rodovia Hamilton Vieira Mendes, em Cruzeiro. Ao menos 11 pessoas foram socorridas",
-"tema": "Transporte",
-"s": "alerta",
-"c": [
-"Cruzeiro"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/onibus-com-29-pessoas-tomba-e-deixa-feridos-em-rodovia-no-interior-de-sp",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:57",
-"t": "Chegada do Papai Noel marca abertura oficial do Natal Tempo de Esperança em Jales",
-"p": "A Praça Dr. Euphly Jalles recebeu moradores de Jales e visitantes de toda a região na noite desta sexta-feira (4) para a abertura oficial do Natal Tempo de Esperança 2026. Promovida pela Prefeitura, por meio da Secretaria Municipal de Cultura e Turismo, a cerimônia deu início à programação festiva de fim de ano com…",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Jales"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/chegada-do-papai-noel-marca-abertura-oficial-do-natal-tempo-de-esperanca-em-jales/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:55",
-"t": "Semana D de Combate à Dengue mobiliza agentes de saúde em Guarani d’Oeste",
-"p": "A Prefeitura de Guarani d’Oeste encerrou na última sexta-feira (4) as atividades da Semana D de Combate à Dengue. A mobilização reuniu profissionais da Estratégia Saúde da Família (ESF) e agentes comunitários, que percorreram o município em um grande arrastão de orientação preventiva contra o mosquito Aedes…",
-"tema": "Saúde",
-"s": "fato",
-"c": [
-"Guarani d'Oeste"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/semana-d-de-combate-a-dengue-mobiliza-agentes-de-saude-em-guarani-doeste/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:54",
-"t": "Ouroeste realiza 13ª Conferência Municipal dos Direitos da Criança e do Adolescente nesta terça-feira",
-"p": "A Prefeitura de Ouroeste, em parceria com a Secretaria de Promoção e Ação Social e o Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA), promove nesta terça-feira (8) a 13ª Conferência Municipal dos Direitos da Criança e do Adolescente. O evento é aberto a toda a população e acontece das 8h às 12h, […]",
-"tema": "Política",
-"s": "fato",
-"c": [
-"Ouroeste"
-],
-"src": "Região Noroeste",
-"u": "https://regiaonoroeste.com/ouroeste-realiza-13a-conferencia-municipal-dos-direitos-da-crianca-e-do-adolescente-nesta-terca-feira/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:31",
-"t": "Boa Supermercados abre 200 vagas de emprego em Jundiaí e Francisco Morato",
-"p": "Foto: Divulgação/Boa Supermercados Rede oferece oportunidades sem exigência de experiência, com contratação CLT, benefícios e estágio para jovens a partir de 16 anos.",
-"tema": "Geral",
-"s": "fato",
-"c": [
-"Francisco Morato",
-"Jundiaí"
-],
-"src": "Tribuna de Jundiaí",
-"u": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-200-vagas-emprego/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:29",
-"t": "Mulher morre após enxurrada arrastar carro no interior de São Paulo",
-"p": "Estado foi atingido por chuvas intensas entre o domingo (6/12) e esta segunda-feira (7/12). Bombeiros buscam por desaparecido em Piracicaba",
-"tema": "Meio ambiente",
-"s": "alerta",
-"c": [
-"Piracicaba"
-],
-"src": "Metrópoles São Paulo",
-"u": "https://www.metropoles.com/sao-paulo/mulher-morre-apos-enxurrada-arrastar-carro-no-interior-de-sao-paulo",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:27",
-"t": "Renúncia de governador em Alagoas levanta dúvidas sobre quem assume poder, quando novas eleições são necessárias e como funciona sucessão nos estados brasileiros",
-"p": "A renúncia do governador de Alagoas, Paulo Dantas (MDB), anunciada neste domingo (6), foi motivo de dúvidas nas redes sociais. Usuários da web se questionaram sobre o processo da sucessão nos governos estaduais em casos assim, principalmente porque Alagoas já estava sem vice-governador. A menos de um mês do fim do…",
-"tema": "Eleições",
-"s": "anunciado",
-"c": [],
-"src": "Gazeta de S.Paulo",
-"u": "https://www.gazetasp.com.br/politica/renuncia-de-governador-em-alagoas-levanta-duvidas-sobre-quem-assume-o-poder-quando-novas-eleicoes-sao-necessarias-e-como-funciona-a-sucessao-nos-estados-brasileiros/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:23",
-"t": "Voo de Ribeirão para Congonhas volta após apagão em SP",
-"p": "Aeronave da Latam decolou na manhã desta segunda-feira (7) em Ribeirão Preto, mas voo foi alternado durante o trajeto em meio aos reflexos da chuva na capital",
-"tema": "Meio ambiente",
-"s": "fato",
-"c": [
-"Ribeirão Preto"
-],
-"src": "ACidade ON Ribeirão Preto",
-"u": "https://www.acidadeon.com/ribeiraopreto/cotidiano/voo-de-ribeirao-para-congonhas-volta-apos-apagao-em-sp/",
-"auto": true
-},
-{
-"d": "2026-12-07",
-"h": "11:10",
-"t": "Para Tarcísio, economia do Brasil crescerá em 2027 perto de zero e inflação de 5,5% a 6%",
-"p": "",
-"tema": "Política",
-"s": "fato",
-"c": [],
-"src": "Diário do Grande ABC",
-"u": "https://www.dgabc.com.br/Noticia/4372816/para-tarcisio-economia-do-brasil-crescera-em-2027-perto-de-zero-e-inflacao-de-5-5-a-6-",
 "auto": true
 }
 ]
